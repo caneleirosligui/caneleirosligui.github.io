@@ -40,6 +40,13 @@
     return Number(n).toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   }
 
+  /* Pontos no mesmo arredondamento que a tela, para a diferença bater com a subtração visual. */
+  function ptsArred(n) {
+    const s = fmtPts(n);
+    if (s === "—") return null;
+    return Number(s.replace(/\./g, "").replace(",", "."));
+  }
+
   function fmtRs(n) {
     return Number(n).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
   }
@@ -194,14 +201,25 @@
         </div>`;
     }
 
+    const liderArred = tabela.reduce((max, t) => {
+      const a = ptsArred(t.pontos);
+      if (a == null) return max;
+      return max == null || a > max ? a : max;
+    }, null);
+
     const linhas = tabela.map((t) => {
       const zona = t.zona_premiacao ? " zona" : "";
       const premio = t.premio ? `<span class="premio-pos">${fmtRs(t.premio)}</span>` : "";
+      const arred = ptsArred(t.pontos);
+      const dif = (liderArred != null && arred != null) ? liderArred - arred : 0;
+      const difHtml = dif > 0
+        ? `<span class="pts-dif" aria-label="${esc(fmtPts(dif))} pontos atrás do líder">−${fmtPts(dif)}</span>`
+        : "";
       return `<li class="${zona.trim()}">
         <span class="pos">${t.posicao}º</span>
         ${escudo(t.escudo, t.nome)}
         <span><span class="time-nome">${esc(t.nome)}</span><span class="time-dono"><br>${esc(t.dono || "")}</span>${premio}</span>
-        <span class="pts-cell">${fmtPts(t.pontos)}</span>
+        <span class="meta-pts"><span class="pts-cell">${fmtPts(t.pontos)}</span>${difHtml}</span>
       </li>`;
     }).join("");
 
