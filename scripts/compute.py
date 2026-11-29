@@ -1100,7 +1100,40 @@ def pontos_do_elenco(
     pontuados: dict,
     partidas_payload: dict | None,
 ) -> tuple[float, int, int, list[dict]]:
-    """Parcial com banco e reserva de luxo.
+    """Parcial do time: (total, jogados, n_titulares, substituições)."""
+    r = escalacao_do_elenco(elenco, reservas, capitao_id, reserva_luxo_id, pontuados, partidas_payload)
+    return r["total"], r["jogados"], r["n"], r["substituicoes"]
+
+
+ORDEM_POSICAO = {1: 0, 2: 1, 3: 2, 4: 3, 5: 4, 6: 5}
+
+
+def _situacao_titular(t: dict, jogo: dict | None, conta: bool, substituido: bool) -> str:
+    st = (jogo or {}).get("status") or ""
+    if conta:
+        return "jogando" if st == "EM_ANDAMENTO" else "jogou"
+    if substituido:
+        return "substituido"
+    if jogo and jogo.get("valida") is False:
+        return "nao_valido"
+    if jogo and jogo.get("decidido"):
+        return "nao_jogou"
+    if st == "EM_ANDAMENTO":
+        return "nao_entrou"
+    return "aguardando"
+
+
+def escalacao_do_elenco(
+    elenco: list,
+    reservas: list,
+    capitao_id: int | None,
+    reserva_luxo_id: int | None,
+    pontuados: dict,
+    partidas_payload: dict | None,
+) -> dict:
+    """Parcial com banco e reserva de luxo, e a escalação jogador a jogador.
+
+    A soma de "conta" de cada atleta é o total do time (mesmas regras da parcial).
 
     (a) Titular com jogo já decidido (encerrado ou inválido) que não entrou é
         trocado pelo reserva da mesma posição, se este entrou e pontuou > 0.
@@ -1200,7 +1233,83 @@ def pontos_do_elenco(
     total = sum(contrib.values())
     jogados = len(contrib)
     n = len(titulares) or 12
-    return total, jogados, n, substituicoes
+
+    sairam = {s["sai"]["atleta_id"]: s for s in substituicoes}
+    entraram = {s["entra"]["atleta_id"]: s for s in substituicoes}
+    atletas: list[dict] = []
+
+    def item(a: dict, situacao: str, reserva: bool) -> dict:
+        aid = a["atleta_id"]
+        out = {
+            "id": aid,
+            "apelido": a.get("apelido"),
+            "pos": a.get("posicao_id"),
+            "clube": a.get("clube_id"),
+            "pts": r2(a["pontos"]) if a["entrou"] else None,
+            "conta": r2(contrib[aid]) if aid in contrib else None,
+            "situacao": situacao,
+        }
+        if capitao_efetivo is not None and aid == capitao_efetivo:
+            out["cap"] = True
+        if reserva:
+            out["reserva"] = True
+        if reserva and luxo_id is not None and aid == luxo_id:
+            out["luxo"] = True
+        if aid in sairam:
+            out["saiu_para"] = sairam[aid]["entra"]["atleta_id"]
+        if aid in entraram:
+            out["entrou_no_lugar"] = entraram[aid]["sai"]["atleta_id"]
+            out["tipo_troca"] = entraram[aid]["tipo"]
+        return out
+
+    for t in sorted(titulares, key=lambda a: ORDEM_POSICAO.get(a.get("posicao_id"), 9)):
+        jogo = jogos.get(t["clube_id"] or -1)
+        sit = _situacao_titular(t, jogo, t["atleta_id"] in contrib, t["atleta_id"] in sairam)
+        it = item(t, sit, False)
+        if jogo and jogo.get("valida") is False:
+            it["jogo_invalido"] = True
+        atletas.append(it)
+    for r in sorted(banco, key=lambda a: ORDEM_POSICAO.get(a.get("posicao_id"), 9)):
+        if r["atleta_id"] in contrib:
+            sit = "entrou"
+        else:
+            sit = "banco"
+        atletas.append(item(r, sit, True))
+    return {
+        "total": total,
+        "jogados": jogados,
+        "n": n,
+        "substituicoes": substituicoes,
+        "capitao_id": capitao_efetivo,
+        "atletas": atletas,
+    }
+
+
+def pontuados_de_payload(payload: dict) -> dict:
+    """Para rodada já encerrada: usa pontos_num/entrou_em_campo oficiais do próprio time."""
+    tabela: dict[str, dict] = {}
+    for a in list(payload.get("atletas") or []) + lista_reservas(payload):
+        if not isinstance(a, dict) or a.get("atleta_id") is None:
+            continue
+        tabela[str(int(a["atleta_id"]))] = {
+            "apelido": a.get("apelido"),
+            "clube_id": a.get("clube_id"),
+            "posicao_id": a.get("posicao_id"),
+            "pontuacao": a.get("pontos_num"),
+            "entrou_em_campo": a.get("entrou_em_campo") is True,
+        }
+    return {"atletas": tabela}
+
+
+def clubes_abreviados(*payloads: dict | None) -> dict[str, str]:
+    out: dict[str, str] = {}
+    for pl in payloads:
+        for cid, c in ((pl or {}).get("clubes") or {}).items():
+            if isinstance(c, dict):
+                nome = c.get("abreviacao") or c.get("nome")
+                if nome:
+                    out[str(cid)] = nome
+    return out
 
 
 
@@ -1253,11 +1362,77 @@ def _fechar_parciais(rows: list[dict]) -> list[dict]:
         }
         if row.get("substituicoes"):
             item["substituicoes"] = row["substituicoes"]
+        if row.get("escalacao"):
+            item["escalacao"] = row["escalacao"]
         out.append(item)
     return out
 
 
 NOTA_PARCIAIS = None
+
+
+def _escalacoes_publicadas(rodada: int) -> tuple[dict[int, list], dict]:
+    """Escalações já publicadas em data/parciais.json da mesma rodada encerrada."""
+    path = PATHS["site_data"] / "parciais.json"
+    try:
+        data = load_json(path)
+    except Exception:  # noqa: BLE001
+        return {}, {}
+    if int(data.get("rodada") or 0) != int(rodada) or data.get("em_andamento"):
+        return {}, {}
+    out = {int(t["time_id"]): t["escalacao"] for t in data.get("times") or [] if t.get("escalacao")}
+    return out, data.get("clubes") or {}
+
+
+def escalacoes_encerrada(rows: list[dict], rod: int, allow_fetch: bool) -> dict:
+    """Rodada encerrada: escalação com os pontos oficiais (pontos_num) de cada atleta.
+
+    Só anexa a escalação quando a soma bate com a pontuação oficial do time;
+    sem API, reaproveita a escalação já publicada da mesma rodada.
+    """
+    if not rod:
+        return {}
+    anteriores, clubes_ant = _escalacoes_publicadas(rod)
+    partidas = http_get_optional(f"{API_BASE}/partidas/{rod}") if allow_fetch else None
+    if partidas:
+        # Rodada encerrada: a API deixa status_transmissao_tr vazio; todo jogo já está decidido.
+        partidas = {
+            **partidas,
+            "partidas": [
+                {**pt, "status_transmissao_tr": "ENCERRADA"} for pt in (partidas.get("partidas") or [])
+            ],
+        }
+    for row in rows:
+        esc_ok = None
+        if allow_fetch and partidas:
+            time.sleep(FETCH_DELAY)
+            try:
+                payload = http_get(f"{API_BASE}/time/id/{row['time_id']}/{rod}")
+            except Exception as exc:  # noqa: BLE001
+                print(f"aviso: escalação {row['nome']} R{rod}: {exc}", file=sys.stderr)
+                payload = None
+            if payload and payload_ok(payload, row["time_id"]) and not payload_e_copia_anterior(payload, rod):
+                esc = escalacao_do_elenco(
+                    payload.get("atletas") or [],
+                    lista_reservas(payload),
+                    payload.get("capitao_id"),
+                    payload.get("reserva_luxo_id"),
+                    pontuados_de_payload(payload),
+                    partidas,
+                )
+                if almost_eq(esc["total"], row["pontos_parcial"], tol=0.02):
+                    esc_ok = esc["atletas"]
+                else:
+                    print(
+                        f"aviso: escalação {row['nome']} R{rod} soma {r2(esc['total'])}, "
+                        f"oficial {row['pontos_parcial']}; não publicada",
+                        file=sys.stderr,
+                    )
+        if esc_ok is None:
+            esc_ok = anteriores.get(int(row["time_id"]))
+        if esc_ok:
+            row["escalacao"] = esc_ok
+    return clubes_abreviados(partidas) or clubes_ant
 
 
 def compute_parciais(
@@ -1304,6 +1479,9 @@ def compute_parciais(
             row["atletas_total"] = rec.get("n_atletas") or 12
             row["atletas_jogados"] = rec.get("n_atletas_com_pontos") or 0
             row["total_geral_parcial"] = row["total_geral_oficial"]
+        clubes = escalacoes_encerrada(rows, rod, allow_fetch)
+        if clubes:
+            base_meta["clubes"] = clubes
         if mercado.get("game_over"):
             msg = "A temporada encerrou. Abaixo, o resultado da última rodada."
         elif status_id == 1:
@@ -1348,7 +1526,7 @@ def compute_parciais(
                 continue
             elenco = payload.get("atletas") or []
             cap = payload.get("capitao_id")
-            pts, jogados, n, subs = pontos_do_elenco(
+            esc = escalacao_do_elenco(
                 elenco,
                 lista_reservas(payload),
                 cap,
@@ -1356,6 +1534,8 @@ def compute_parciais(
                 pontuados or {},
                 partidas,
             )
+            pts, jogados, n, subs = esc["total"], esc["jogados"], esc["n"], esc["substituicoes"]
+            row["escalacao"] = esc["atletas"]
             row["pontos_parcial"] = pts
             row["atletas_jogados"] = jogados
             row["atletas_total"] = n or 12
@@ -1389,6 +1569,7 @@ def compute_parciais(
             msg = f"Rodada {rodada_atual} em atualização."
 
     base_meta.update({
+        "clubes": clubes_abreviados(partidas, pontuados),
         "atletas_pontuados": atletas_n,
         "jogos": jogos,
         "texto_jogos": texto_jogos(jogos),

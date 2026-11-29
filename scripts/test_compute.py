@@ -121,5 +121,99 @@ class GateTest(unittest.TestCase):
         self.assertEqual(d["modo"], "consolidar")
 
 
+def atl(aid, pos, clube, nome=None):
+    return {"atleta_id": aid, "posicao_id": pos, "clube_id": clube, "apelido": nome or f"A{aid}", "preco_num": 5}
+
+
+def pont(**kw):
+    """pont(a1=(pontos, entrou)) -> payload de /atletas/pontuados."""
+    return {"atletas": {k[1:]: {"pontuacao": v[0], "entrou_em_campo": v[1]} for k, v in kw.items()}}
+
+
+# Clubes 1x2 encerrado, 3x4 a jogar, 5x6 não válido.
+JOGOS = {"partidas": [
+    {"valida": True, "status_transmissao_tr": "ENCERRADA", "clube_casa_id": 1, "clube_visitante_id": 2, "timestamp": 1},
+    {"valida": True, "status_transmissao_tr": "CRIADA", "clube_casa_id": 3, "clube_visitante_id": 4, "timestamp": 2},
+    {"valida": False, "status_transmissao_tr": "ENCERRADA", "clube_casa_id": 5, "clube_visitante_id": 6, "timestamp": 0},
+]}
+
+
+def soma(atletas):
+    return sum(a["conta"] or 0 for a in atletas)
+
+
+class EscalacaoTest(unittest.TestCase):
+    def test_capitao_soma_igual_total(self):
+        elenco = [atl(1, 1, 1), atl(2, 5, 2), atl(3, 4, 3)]
+        r = C.escalacao_do_elenco(elenco, [], 2, None, pont(a1=(4.0, True), a2=(10.0, True)), JOGOS)
+        self.assertAlmostEqual(r["total"], 19.0)
+        self.assertAlmostEqual(soma(r["atletas"]), r["total"])
+        cap = next(a for a in r["atletas"] if a["id"] == 2)
+        self.assertTrue(cap["cap"])
+        self.assertEqual(cap["pts"], 10.0)
+        self.assertEqual(cap["conta"], 15.0)
+        espera = next(a for a in r["atletas"] if a["id"] == 3)
+        self.assertEqual(espera["situacao"], "aguardando")
+        self.assertIsNone(espera["pts"])
+        self.assertEqual(C.pontos_do_elenco(elenco, [], 2, None, pont(a1=(4.0, True), a2=(10.0, True)), JOGOS)[:3], (19.0, 2, 3))
+
+    def test_reserva_herda_capitao_e_soma_bate(self):
+        elenco = [atl(1, 5, 1), atl(2, 4, 1)]
+        banco = [atl(9, 5, 2)]
+        r = C.escalacao_do_elenco(elenco, banco, 1, None, pont(a2=(3.0, True), a9=(6.0, True)), JOGOS)
+        self.assertAlmostEqual(r["total"], 3.0 + 9.0)
+        self.assertAlmostEqual(soma(r["atletas"]), r["total"])
+        by = {a["id"]: a for a in r["atletas"]}
+        self.assertEqual(by[1]["situacao"], "substituido")
+        self.assertEqual(by[1]["saiu_para"], 9)
+        self.assertIsNone(by[1]["conta"])
+        self.assertEqual(by[9]["situacao"], "entrou")
+        self.assertTrue(by[9]["cap"])
+        self.assertEqual(by[9]["entrou_no_lugar"], 1)
+        self.assertNotIn("cap", by[1])
+
+    def test_reserva_negativo_nao_entra_e_nao_jogou(self):
+        elenco = [atl(1, 3, 1), atl(2, 3, 5)]
+        banco = [atl(9, 3, 2)]
+        r = C.escalacao_do_elenco(elenco, banco, None, None, pont(a9=(-1.0, True)), JOGOS)
+        by = {a["id"]: a for a in r["atletas"]}
+        self.assertEqual(by[1]["situacao"], "nao_jogou")
+        self.assertEqual(by[2]["situacao"], "nao_valido")
+        self.assertTrue(by[2]["jogo_invalido"])
+        self.assertNotIn("jogo_invalido", by[1])
+        self.assertEqual(by[9]["situacao"], "banco")
+        self.assertEqual(r["total"], 0)
+        self.assertEqual(soma(r["atletas"]), 0)
+
+    def test_luxo_troca_pior_sem_bracadeira(self):
+        elenco = [atl(1, 4, 1), atl(2, 4, 2), atl(3, 5, 1)]
+        banco = [atl(8, 4, 1)]
+        pts = pont(a1=(2.0, True), a2=(5.0, True), a3=(4.0, True), a8=(7.0, True))
+        r = C.escalacao_do_elenco(elenco, banco, 1, 8, pts, JOGOS)
+        self.assertAlmostEqual(r["total"], 5.0 + 4.0 + 7.0)
+        self.assertAlmostEqual(soma(r["atletas"]), r["total"])
+        by = {a["id"]: a for a in r["atletas"]}
+        self.assertEqual(by[1]["situacao"], "substituido")
+        self.assertEqual(by[1]["pts"], 2.0)
+        self.assertTrue(by[8]["luxo"])
+        self.assertEqual(by[8]["tipo_troca"], "luxo")
+        self.assertEqual(by[8]["conta"], 7.0)
+
+    def test_ordem_titulares_por_posicao_e_banco_no_fim(self):
+        elenco = [atl(1, 6, 1), atl(2, 1, 1), atl(3, 5, 1)]
+        banco = [atl(9, 1, 2)]
+        r = C.escalacao_do_elenco(elenco, banco, None, None, pont(), JOGOS)
+        self.assertEqual([a["id"] for a in r["atletas"]], [2, 3, 1, 9])
+
+    def test_rodada_encerrada_pontos_do_payload(self):
+        payload = {"atletas": [{**atl(1, 5, 1), "pontos_num": 8.0, "entrou_em_campo": True},
+                               {**atl(2, 3, 1), "pontos_num": 0, "entrou_em_campo": False}],
+                   "reservas": [{**atl(9, 3, 2), "pontos_num": 2.5, "entrou_em_campo": True}]}
+        r = C.escalacao_do_elenco(payload["atletas"], C.lista_reservas(payload), 1, None,
+                                  C.pontuados_de_payload(payload), JOGOS)
+        self.assertAlmostEqual(r["total"], 12.0 + 2.5)
+        self.assertAlmostEqual(soma(r["atletas"]), r["total"])
+
+
 if __name__ == "__main__":
     unittest.main()
