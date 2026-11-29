@@ -1,10 +1,10 @@
 {
   "rodada": 37,
-  "status_mercado": 1,
-  "status_mercado_nome": "aberto",
-  "bola_rolando": false,
+  "status_mercado": 2,
+  "status_mercado_nome": "fechado",
+  "bola_rolando": true,
   "em_andamento": false,
-  "atualizado_em": "2026-11-24T12:44:03-03:00",
+  "atualizado_em": "2026-11-28T22:32:24-03:00",
   "intervalo_atualizacao_minutos": 10,
   "capitao_fator": 1.5,
   "ultima_rodada_encerrada": 37,
@@ -18,7 +18,7 @@
     "total": 0
   },
   "texto_jogos": "",
-  "mensagem": "Não há rodada em andamento (mercado aberto). Abaixo, o resultado da rodada 37.",
+  "mensagem": "Não há rodada em andamento. Abaixo, o resultado da rodada 37.",
   "times": [
     {
       "time_id": 18046434,
