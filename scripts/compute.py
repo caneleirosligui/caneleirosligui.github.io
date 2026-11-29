@@ -188,10 +188,21 @@ def http_get_optional(url: str) -> dict | None:
 
 
 
+def payload_e_copia_anterior(payload: dict, requested_rodada: int) -> bool:
+    """A API devolve, para rodada ainda não oficial, uma cópia da rodada anterior
+    (pontos, pontos_campeonato, patrimônio e até pontos_num), com rodada_atual atrasada."""
+    rod_payload = payload.get("rodada_atual")
+    try:
+        return rod_payload is not None and int(rod_payload) < int(requested_rodada)
+    except (TypeError, ValueError):
+        return False
+
+
 def slim_from_payload(payload: dict, requested_rodada: int) -> dict:
     time_info = payload.get("time") or {}
     atletas = payload.get("atletas") or []
-    n_com_pontos = sum(
+    copia = payload_e_copia_anterior(payload, requested_rodada)
+    n_com_pontos = 0 if copia else sum(
         1
         for a in atletas
         if isinstance(a.get("pontos_num"), (int, float)) and a.get("pontos_num") != 0
@@ -199,10 +210,12 @@ def slim_from_payload(payload: dict, requested_rodada: int) -> dict:
     return {
         "requested_rodada": requested_rodada,
         "rodada_atual": payload.get("rodada_atual"),
-        "pontos": payload.get("pontos"),
-        "pontos_campeonato": payload.get("pontos_campeonato"),
-        "patrimonio": payload.get("patrimonio"),
-        "variacao_patrimonio": payload.get("variacao_patrimonio"),
+        # Cópia da rodada anterior: não guarda pontuação, para não fechar a rodada por engano.
+        "copia_rodada_anterior": copia,
+        "pontos": None if copia else payload.get("pontos"),
+        "pontos_campeonato": None if copia else payload.get("pontos_campeonato"),
+        "patrimonio": None if copia else payload.get("patrimonio"),
+        "variacao_patrimonio": None if copia else payload.get("variacao_patrimonio"),
         "capitao_id": payload.get("capitao_id"),
         "nome": time_info.get("nome"),
         "nome_cartola": time_info.get("nome_cartola"),
@@ -359,51 +372,95 @@ def load_inputs(fetch: bool = False, offline: bool = False, force_all: bool = Fa
 
 
 
+def registro_e_copia(rec: dict | None, prev: dict | None) -> bool:
+    """Registro de uma rodada que é só a cópia da anterior (rodada ainda não oficial)."""
+    if not rec:
+        return False
+    if rec.get("copia_rodada_anterior"):
+        return True
+    req = rec.get("requested_rodada")
+    rod_payload = rec.get("rodada_atual")
+    try:
+        if req is not None and rod_payload is not None and int(rod_payload) < int(req):
+            return True
+    except (TypeError, ValueError):
+        pass
+    if not prev:
+        return False
+    if rec.get("pontos") is None or rec.get("pontos_campeonato") is None:
+        return False
+    if not (
+        almost_eq(rec.get("pontos"), prev.get("pontos"), 1e-6)
+        and almost_eq(rec.get("pontos_campeonato"), prev.get("pontos_campeonato"), 1e-6)
+    ):
+        return False
+    if rec.get("patrimonio") is not None and prev.get("patrimonio") is not None:
+        return almost_eq(rec.get("patrimonio"), prev.get("patrimonio"), 1e-6)
+    return True
+
+
+def teto_encerrada(mercado: dict) -> int:
+    """Maior rodada que pode estar encerrada, pelo status do mercado (igual à leitura do gate)."""
+    rodada_atual = int(mercado.get("rodada_atual") or 0)
+    if mercado.get("game_over") or not mercado.get("status_mercado"):
+        # Fim de temporada ou cache antigo sem status: não limita.
+        return rodada_atual
+    return min(rodada_atual, ultima_encerrada_na_api(mercado))
+
+
 def scored_rounds(slim: dict, teams: list[dict], mercado: dict) -> tuple[int, int, int | None]:
-    """Retorna (rodada_atual, ultima_encerrada, rodada_parcial ou None)."""
+    """Retorna (rodada_atual, ultima_encerrada, rodada_parcial ou None).
+
+    Nunca fecha uma rodada a partir de cópia da rodada anterior, nem passa do teto dado
+    pelo mercado: aberto (1) ou fechado (2) => no máximo rodada_atual - 1.
+    """
     rodada_atual = int(mercado.get("rodada_atual") or 0)
     times = slim["times"]
+    teto = teto_encerrada(mercado)
     last = 0
     parcial = None
     for rod in range(1, rodada_atual + 1):
         n_with = 0
         n_present = 0
         stale = 0
+        n_pts = 0
         for t in teams:
-            rec = times.get(str(t["time_id"]), {}).get(str(rod))
+            tid = str(t["time_id"])
+            rec = times.get(tid, {}).get(str(rod))
             if not rec:
                 continue
             n_present += 1
+            prev = times.get(tid, {}).get(str(rod - 1)) if rod > 1 else None
+            if registro_e_copia(rec, prev):
+                stale += 1
+                continue
             if rec.get("n_atletas_com_pontos", 0) > 0:
                 n_with += 1
-            # pontos_campeonato não avança e atletas zerados => rodada ainda não pontuada
-            if rod > 1:
-                prev = times.get(str(t["time_id"]), {}).get(str(rod - 1))
-                if prev and almost_eq(rec.get("pontos_campeonato"), prev.get("pontos_campeonato"), 1e-6):
-                    if rec.get("n_atletas_com_pontos", 0) == 0:
-                        stale += 1
+            if rec.get("pontos") is not None:
+                n_pts += 1
+        if not n_present:
+            continue
+        rodada_copiada = stale >= max(1, n_present // 2)
+        if rodada_copiada:
+            # rodada ainda sem pontuação oficial (API devolveu a anterior)
+            continue
+        if rod > teto:
+            # Mercado diz que esta rodada ainda não foi consolidada. As parciais vêm de
+            # compute_parciais (pontuados + escalação), nunca do campo pontos do time.
+            continue
         if n_with >= max(1, n_present // 4):
             if rod < rodada_atual or n_with == n_present:
                 last = rod
             else:
                 # alguns times já com pontos na rodada em andamento
                 parcial = rod
-                last = rod - 1 if last == rod - 1 or last == 0 else last
-        elif rod < rodada_atual and n_present:
-            # rodada passada deveria estar encerrada; se veio vazia, ainda assim conta se pontos existe
-            # (histórico às vezes não traz atletas com pontos, mas traz o campo pontos)
-            n_pts = 0
-            for t in teams:
-                rec = times.get(str(t["time_id"]), {}).get(str(rod))
-                if rec and rec.get("pontos") is not None:
-                    n_pts += 1
-            if n_pts >= n_present * 0.9:
-                last = rod
-        elif rod == rodada_atual and stale >= n_present * 0.9:
-            # rodada atual ainda sem pontuação (campo pontos pode estar sujo com a rodada anterior)
-            pass
+        elif rod < rodada_atual and n_pts >= n_present * 0.9:
+            # histórico às vezes não traz atletas com pontos, mas traz o campo pontos
+            last = rod
     if last == 0 and rodada_atual:
-        last = max(0, rodada_atual - 1)
+        last = max(0, min(rodada_atual - 1, teto))
+    if parcial is not None and parcial <= last:
+        parcial = None
     return rodada_atual, last, parcial
 
 
@@ -1491,8 +1548,13 @@ def avaliar_gate(
     last_site: int,
     agora: datetime | None = None,
     force: bool = False,
+    parciais_ok: bool = True,
 ) -> dict:
-    """Decide se esta execução deve atualizar parciais, consolidar a rodada ou não fazer nada."""
+    """Decide se esta execução deve atualizar parciais, consolidar a rodada ou não fazer nada.
+
+    parciais_ok=False quando data/parciais.json não é da rodada em andamento (ou não está
+    marcado como em andamento); com o mercado fechado, isso força uma geração única.
+    """
     agora = agora or now_sp_dt()
     rodada = int(status.get("rodada_atual") or 0)
     last_api = ultima_encerrada_na_api(status)
@@ -1526,14 +1588,48 @@ def avaliar_gate(
             "modo": "consolidar",
             "motivo": f"a API já consolidou a rodada {last_api} e o site ainda está na {last_site}",
         }
+    if last_site > last_api and not status.get("game_over"):
+        # O site marcou como encerrada uma rodada que a API ainda não consolidou
+        # (cópia da rodada anterior). Refaz tudo para desfazer a rodada falsa.
+        return {
+            **base,
+            "modo": "consolidar",
+            "motivo": f"o site está na rodada {last_site}, mas a API só consolidou a {last_api}; corrigindo",
+        }
     if info["em_janela"]:
         motivo = "jogo em andamento" if info["em_andamento"] or status.get("bola_rolando") else "dentro da janela de um jogo (início + 2h30)"
         return {**base, "modo": "parciais", "motivo": motivo}
+    if (
+        not parciais_ok
+        and status.get("status_mercado") == 2
+        and not status.get("game_over")
+        and rodada > last_api
+    ):
+        return {
+            **base,
+            "modo": "parciais",
+            "motivo": f"rodada {rodada} em andamento e as parciais publicadas não são dela; gera uma vez",
+        }
     return {
         **base,
         "modo": "skip",
         "motivo": "fora da janela de jogos; nada a publicar até o próximo jogo ou a consolidação oficial",
     }
+
+
+def parciais_publicadas_ok(rodada_atual: int) -> bool:
+    """data/parciais.json já é da rodada em andamento e está marcado como em andamento."""
+    path = PATHS["site_data"] / "parciais.json"
+    if not path.exists():
+        return False
+    try:
+        data = load_json(path)
+    except Exception:  # noqa: BLE001
+        return False
+    try:
+        return int(data.get("rodada") or 0) == int(rodada_atual) and bool(data.get("em_andamento"))
+    except (TypeError, ValueError):
+        return False
 
 
 def consultar_gate(force: bool = False, agora: datetime | None = None) -> dict:
@@ -1546,7 +1642,8 @@ def consultar_gate(force: bool = False, agora: datetime | None = None) -> dict:
         rodada = int(status.get("rodada_atual") or 0)
         if rodada:
             partidas = http_get_optional(f"{API_BASE}/partidas/{rodada}")
-    return avaliar_gate(status, partidas, last_site, agora=agora, force=force)
+    parciais_ok = parciais_publicadas_ok(int(status.get("rodada_atual") or 0))
+    return avaliar_gate(status, partidas, last_site, agora=agora, force=force, parciais_ok=parciais_ok)
 
 
 def atualizar_so_parciais(status: dict | None = None) -> None:
@@ -1740,6 +1837,9 @@ def main(argv: list[str] | None = None) -> None:
     for name, obj in outputs.items():
         if dump_if_changed(OUT / name, obj):
             changed.append(name)
+    if parciais is not None and parciais.get("em_andamento") and not (fetch and not offline):
+        # Sem API (--offline) não há parciais ao vivo; não sobrescreve as publicadas.
+        parciais = None
     if parciais is not None:
         # Com a rodada em andamento, grava sempre para o horário de atualização avançar.
         dest = OUT / "parciais.json"
