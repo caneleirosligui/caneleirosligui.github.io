@@ -3,7 +3,7 @@
     "rodada_atual": 37,
     "status_mercado": 2,
     "temporada": 2026,
-    "bola_rolando": false,
+    "bola_rolando": true,
     "mercado_pos_rodada": false,
     "fechamento": {
       "dia": 28,
