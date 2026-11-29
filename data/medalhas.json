@@ -1,5 +1,5 @@
 {
-  "rodada_referencia": 37,
+  "rodada_referencia": 36,
   "quadro": [
     {
       "posicao": 1,
@@ -33,22 +33,22 @@
     },
     {
       "posicao": 4,
-      "time_id": 13979075,
-      "nome": "Hysterical Dog",
-      "dono": "Renato",
-      "ouro": 3,
-      "prata": 2,
-      "bronze": 2,
-      "campeao": false
-    },
-    {
-      "posicao": 5,
       "time_id": 14773279,
       "nome": "Bom Vasco F.C.",
       "dono": "Marcelo B Jagger",
       "ouro": 3,
       "prata": 2,
       "bronze": 0,
+      "campeao": false
+    },
+    {
+      "posicao": 5,
+      "time_id": 13979075,
+      "nome": "Hysterical Dog",
+      "dono": "Renato",
+      "ouro": 3,
+      "prata": 1,
+      "bronze": 2,
       "campeao": false
     },
     {
@@ -83,16 +83,6 @@
     },
     {
       "posicao": 9,
-      "time_id": 133633,
-      "nome": "Lusa Cruzmaltina J.R",
-      "dono": "Juninho (Raimundo)",
-      "ouro": 2,
-      "prata": 1,
-      "bronze": 0,
-      "campeao": false
-    },
-    {
-      "posicao": 10,
       "time_id": 1280429,
       "nome": "C.R.Fabio1982",
       "dono": "Fábio",
@@ -102,7 +92,7 @@
       "campeao": false
     },
     {
-      "posicao": 11,
+      "posicao": 10,
       "time_id": 4981831,
       "nome": "Cruzmaltinus",
       "dono": "Wilson",
@@ -112,7 +102,7 @@
       "campeao": false
     },
     {
-      "posicao": 12,
+      "posicao": 11,
       "time_id": 25906859,
       "nome": "Albus SEP Ousado 2",
       "dono": "Luis Didi",
@@ -122,7 +112,7 @@
       "campeao": false
     },
     {
-      "posicao": 13,
+      "posicao": 12,
       "time_id": 114758,
       "nome": "CWB - BSB",
       "dono": "Marcelo Botelho",
@@ -132,7 +122,7 @@
       "campeao": false
     },
     {
-      "posicao": 14,
+      "posicao": 13,
       "time_id": 8895226,
       "nome": "CoelhoBsb",
       "dono": "Michael",
@@ -142,7 +132,7 @@
       "campeao": false
     },
     {
-      "posicao": 15,
+      "posicao": 14,
       "time_id": 13912141,
       "nome": "Luigi F.G.C.",
       "dono": "Luigi",
@@ -152,10 +142,20 @@
       "campeao": false
     },
     {
-      "posicao": 16,
+      "posicao": 15,
       "time_id": 14413433,
       "nome": "Canucs",
       "dono": "Marcelo Paz",
+      "ouro": 1,
+      "prata": 1,
+      "bronze": 0,
+      "campeao": false
+    },
+    {
+      "posicao": 16,
+      "time_id": 133633,
+      "nome": "Lusa Cruzmaltina J.R",
+      "dono": "Juninho (Raimundo)",
       "ouro": 1,
       "prata": 1,
       "bronze": 0,
@@ -258,7 +258,7 @@
       "dono": "Alan",
       "ouro": 0,
       "prata": 1,
-      "bronze": 3,
+      "bronze": 2,
       "campeao": false
     },
     {
@@ -1270,32 +1270,6 @@
       ]
     },
     "36": {
-      "ouro": [
-        {
-          "time_id": 133633,
-          "nome": "Lusa Cruzmaltina J.R",
-          "dono": "Juninho (Raimundo)",
-          "pontos": 89.71
-        }
-      ],
-      "prata": [
-        {
-          "time_id": 13979075,
-          "nome": "Hysterical Dog",
-          "dono": "Renato",
-          "pontos": 88.8599
-        }
-      ],
-      "bronze": [
-        {
-          "time_id": 13944149,
-          "nome": "ALANFEC1918",
-          "dono": "Alan",
-          "pontos": 88.23
-        }
-      ]
-    },
-    "37": {
       "ouro": [
         {
           "time_id": 133633,

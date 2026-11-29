@@ -1,5 +1,5 @@
 {
-  "rodada_referencia": 37,
+  "rodada_referencia": 36,
   "pontos": 145.4902,
   "vencedores": [
     {
@@ -440,18 +440,6 @@
     },
     {
       "rodada": 36,
-      "pontos": 89.71,
-      "times": [
-        {
-          "time_id": 133633,
-          "nome": "Lusa Cruzmaltina J.R",
-          "dono": "Juninho (Raimundo)",
-          "pontos": 89.71
-        }
-      ]
-    },
-    {
-      "rodada": 37,
       "pontos": 89.71,
       "times": [
         {
