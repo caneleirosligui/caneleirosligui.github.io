@@ -436,7 +436,7 @@
     const porRodada = (parciais.times || []).slice().sort((a, b) => (a.posicao_rodada || 99) - (b.posicao_rodada || 99));
     const lisRodada = porRodada.map((t) => {
       const total = t.atletas_total || 12;
-      return `<li>
+      return `<li${t.escalacao && t.escalacao.length ? ' class="tem-escalacao"' : ""}${attrsLinhaTime(t, "r")}>
         <span class="pos">${t.posicao_rodada}º</span>
         ${escudo(t.escudo || escudos[t.time_id], t.nome)}
         <span><span class="time-nome">${esc(t.nome)}</span><span class="time-dono"><br>${esc(t.dono || "")}</span></span>
@@ -448,7 +448,8 @@
     const lisGeral = porGeral.map((t) => {
       const zona = t.zona_premiacao ? " zona" : "";
       const v = rotuloVariacao(parciais.em_andamento ? t.variacao : 0);
-      return `<li class="${zona.trim()}">
+      const cls = [zona.trim(), t.escalacao && t.escalacao.length ? "tem-escalacao" : ""].filter(Boolean).join(" ");
+      return `<li class="${cls}"${attrsLinhaTime(t, "g")}>
         <span class="pos">${t.posicao_parcial}º</span>
         <span class="variacao ${v.cls}" title="${esc(v.label)}" aria-label="${esc(v.label)}">${v.txt}</span>
         ${escudo(t.escudo || escudos[t.time_id], t.nome)}
@@ -462,14 +463,145 @@
       : `Pontos da rodada ${esc(parciais.rodada)}`;
     const tituloGeral = parciais.em_andamento ? "Classificação parcial" : "Classificação geral";
 
+    const temEscalacao = (parciais.times || []).some((t) => Array.isArray(t.escalacao) && t.escalacao.length);
+    const dica = temEscalacao ? `<p class="dica-escalacao">Toque num time para ver a escalação.</p>` : "";
     dest.innerHTML = `
       <h2>Parciais</h2>
       <div class="nota-parciais">${linhasInfo}</div>
+      ${dica}
       <h3>${tituloRodada}</h3>
       <ol class="lista-parciais lista-classif card">${lisRodada}</ol>
       <h3>${tituloGeral}</h3>
       <ol class="lista-parciais lista-geral-parcial lista-classif card">${lisGeral}</ol>
     `;
+    ligarEscalacoes(dest, parciais);
+  }
+
+  /* Escalação ao tocar num time das parciais */
+  const POSICOES = { 1: "GOL", 2: "LAT", 3: "ZAG", 4: "MEI", 5: "ATA", 6: "TEC" };
+
+  function attrsLinhaTime(t, lista) {
+    if (!Array.isArray(t.escalacao) || !t.escalacao.length) return "";
+    const id = `esc-${lista}-${t.time_id}`;
+    return ` data-time="${esc(t.time_id)}" data-painel="${id}" tabindex="0" role="button" aria-expanded="false" aria-controls="${id}" aria-label="${esc(t.nome)}: ver escalação"`;
+  }
+
+  function situacaoTexto(a, nomes) {
+    const outro = (id) => nomes[id] || "";
+    switch (a.situacao) {
+      case "jogou": return "";
+      case "jogando": return "Em campo";
+      case "aguardando": return "Ainda não jogou";
+      case "nao_entrou": return "Jogo em andamento, não entrou";
+      case "nao_jogou": return "Não entrou em campo";
+      case "nao_valido": return "Jogo não válido";
+      case "substituido": {
+        const quem = a.saiu_para ? `saiu para ${outro(a.saiu_para)}` : "substituído";
+        if (a.pts !== null && a.pts !== undefined) return `Pontuou menos, ${quem}`;
+        return `${a.jogo_invalido ? "Jogo não válido" : "Não jogou"}, ${quem}`;
+      }
+      case "entrou":
+        return a.tipo_troca === "luxo"
+          ? `Reserva de luxo, entrou no lugar de ${outro(a.entrou_no_lugar)}`
+          : `Entrou no lugar de ${outro(a.entrou_no_lugar)}`;
+      case "banco": {
+        const tipo = a.luxo ? "Reserva de luxo" : "Reserva";
+        return a.pts !== null && a.pts !== undefined ? `${tipo}, não entrou no time` : tipo;
+      }
+      default: return "";
+    }
+  }
+
+  function linhaAtleta(a, clubes, nomes, fator) {
+    const conta = a.conta !== null && a.conta !== undefined;
+    const temPts = a.pts !== null && a.pts !== undefined;
+    let pts;
+    if (conta) pts = fmtPts(a.conta);
+    else if (temPts) pts = fmtPts(a.pts);
+    else pts = "—";
+    const capExtra = a.cap && conta && temPts ? a.conta - a.pts : 0;
+    const tags = [
+      a.cap ? `<span class="tag-cap" title="Capitão (${String(fator).replace(".", ",")}×)" aria-label="capitão">C</span>` : "",
+      a.luxo ? `<span class="tag-luxo" title="Reserva de luxo" aria-label="reserva de luxo">L</span>` : "",
+    ].join("");
+    const clube = clubes[a.clube] || "";
+    const sit = situacaoTexto(a, nomes);
+    const capTxt = capExtra ? `Capitão: ${fmtPts(a.pts)} + ${fmtPts(capExtra)}` : "";
+    const sub = [clube, capTxt, sit].filter(Boolean).map(esc).join(" · ");
+    const cls = ["atl", `sit-${a.situacao}`, conta ? "conta" : "nao-conta"].join(" ");
+    return `<li class="${cls}">
+      <span class="atl-pos">${esc(POSICOES[a.pos] || "")}</span>
+      <span class="atl-nome"><span class="atl-apelido">${esc(a.apelido || "")}</span>${tags}<span class="atl-sub">${sub}</span></span>
+      <span class="atl-pts">${pts}</span>
+    </li>`;
+  }
+
+  function painelEscalacao(t, parciais, id) {
+    const clubes = parciais.clubes || {};
+    const nomes = {};
+    t.escalacao.forEach((a) => { nomes[a.id] = a.apelido; });
+    const fator = parciais.capitao_fator || 1.5;
+    const titulares = t.escalacao.filter((a) => !a.reserva);
+    const banco = t.escalacao.filter((a) => a.reserva);
+    const linhas = (arr) => arr.map((a) => linhaAtleta(a, clubes, nomes, fator)).join("");
+    const rotulo = parciais.em_andamento ? `Parcial da rodada ${esc(parciais.rodada)}` : `Rodada ${esc(parciais.rodada)}`;
+    return `<li class="escalacao-li" id="${id}">
+      <div class="escalacao">
+        <div class="esc-topo">
+          <span class="esc-titulo">${esc(t.nome)}<span class="esc-rod">${rotulo}</span></span>
+          <button type="button" class="esc-fechar" data-fechar="${id}" aria-label="Fechar escalação">Fechar ✕</button>
+        </div>
+        <ul class="lista-atl">${linhas(titulares)}</ul>
+        ${banco.length ? `<p class="esc-banco">Banco</p><ul class="lista-atl banco">${linhas(banco)}</ul>` : ""}
+        <p class="esc-total"><span>Total${parciais.em_andamento ? " parcial" : ""}</span><span class="pts-cell">${fmtPts(t.pontos_parcial)}</span></p>
+      </div>
+    </li>`;
+  }
+
+  function fecharEscalacoes(dest) {
+    dest.querySelectorAll(".escalacao-li").forEach((el) => el.remove());
+    dest.querySelectorAll("li.tem-escalacao.aberto").forEach((el) => {
+      el.classList.remove("aberto");
+      el.setAttribute("aria-expanded", "false");
+    });
+  }
+
+  function alternarEscalacao(dest, li, parciais) {
+    const jaAberto = li.classList.contains("aberto");
+    fecharEscalacoes(dest);
+    if (jaAberto) return;
+    const t = (parciais.times || []).find((x) => String(x.time_id) === li.dataset.time);
+    if (!t) return;
+    li.insertAdjacentHTML("afterend", painelEscalacao(t, parciais, li.dataset.painel));
+    li.classList.add("aberto");
+    li.setAttribute("aria-expanded", "true");
+    const painel = li.nextElementSibling;
+    if (painel && painel.scrollIntoView) {
+      const r = painel.getBoundingClientRect();
+      if (r.bottom > window.innerHeight) painel.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    }
+  }
+
+  function ligarEscalacoes(dest, parciais) {
+    dest.onclick = (e) => {
+      const fechar = e.target.closest("[data-fechar]");
+      if (fechar) {
+        const li = dest.querySelector(`li.tem-escalacao[data-painel="${fechar.dataset.fechar}"]`);
+        fecharEscalacoes(dest);
+        if (li) li.focus({ preventScroll: true });
+        return;
+      }
+      const li = e.target.closest("li.tem-escalacao");
+      if (li) alternarEscalacao(dest, li, parciais);
+    };
+    dest.onkeydown = (e) => {
+      if (e.key === "Escape") { fecharEscalacoes(dest); return; }
+      const li = e.target.closest && e.target.closest("li.tem-escalacao");
+      if (li && e.target === li && (e.key === "Enter" || e.key === " ")) {
+        e.preventDefault();
+        alternarEscalacao(dest, li, parciais);
+      }
+    };
   }
 
   function atualizarMenuCopas(dados) {
