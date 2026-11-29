@@ -2,22 +2,22 @@
   "rodada": 37,
   "status_mercado": 2,
   "status_mercado_nome": "fechado",
-  "bola_rolando": true,
+  "bola_rolando": false,
   "em_andamento": true,
-  "atualizado_em": "2026-11-29T17:57:34-03:00",
+  "atualizado_em": "2026-11-29T18:08:52-03:00",
   "intervalo_atualizacao_minutos": 10,
   "capitao_fator": 1.5,
   "ultima_rodada_encerrada": 36,
   "nota": null,
   "atletas_pontuados": 116,
   "jogos": {
-    "encerrados": 1,
-    "em_andamento": 5,
+    "encerrados": 3,
+    "em_andamento": 3,
     "a_jogar": 1,
     "nao_validos": 3,
     "total": 10
   },
-  "texto_jogos": "Jogos da rodada: 1 encerrado, 5 em andamento, 1 a jogar. 3 jogos não válidos nesta rodada.",
+  "texto_jogos": "Jogos da rodada: 3 encerrados, 3 em andamento, 1 a jogar. 3 jogos não válidos nesta rodada.",
   "mensagem": "Rodada 37 em andamento.",
   "times": [
     {
@@ -25,14 +25,14 @@
       "nome": "FLASTAR FC",
       "dono": "Amauri",
       "escudo": "https://s2-cartola.glbimg.com/g2MztGrMsh4OyjgDM8eZ85NJ19k=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/de/22/02/00aaf1bb21-6c66-465b-ba30-964f0603e3de20260113172202",
-      "pontos_parcial": 61.61,
+      "pontos_parcial": 63.07,
       "atletas_jogados": 6,
       "atletas_total": 12,
       "total_geral_oficial": 3183.0156,
-      "total_geral_parcial": 3244.6256,
+      "total_geral_parcial": 3246.0856,
       "posicao_oficial": 1,
       "posicao_parcial": 1,
-      "posicao_rodada": 13,
+      "posicao_rodada": 14,
       "variacao": 0,
       "zona_premiacao": true,
       "escalacao": [
@@ -79,25 +79,7 @@
           "clube": 262,
           "pts": 0.5,
           "conta": 0.5,
-          "situacao": "jogando"
-        },
-        {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogando"
-        },
-        {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
-          "clube": 262,
-          "pts": 6.6,
-          "conta": 6.6,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 68685,
@@ -109,14 +91,31 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 94583,
-          "apelido": "Pedro",
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
+        },
+        {
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
+          "clube": 262,
+          "pts": 6.6,
+          "conta": 6.6,
+          "situacao": "jogou"
+        },
+        {
+          "id": 98873,
+          "apelido": "Samuel Lino",
           "pos": 5,
           "clube": 262,
-          "pts": 11.5,
-          "conta": 17.25,
-          "situacao": "jogando",
-          "cap": true
+          "pts": 9.7,
+          "conta": 9.7,
+          "situacao": "jogou"
         },
         {
           "id": 118844,
@@ -128,22 +127,23 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 98873,
-          "apelido": "Samuel Lino",
+          "id": 94583,
+          "apelido": "Pedro",
           "pos": 5,
           "clube": 262,
-          "pts": 9.7,
-          "conta": 9.7,
-          "situacao": "jogando"
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
+          "cap": true
         },
         {
           "id": 88963,
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
-          "pts": 5.66,
-          "conta": 5.66,
-          "situacao": "jogando"
+          "pts": 5.92,
+          "conta": 5.92,
+          "situacao": "jogou"
         },
         {
           "id": 124264,
@@ -203,14 +203,14 @@
       "nome": "MarkPlay FC",
       "dono": "Marquinhos",
       "escudo": "https://s2-cartola.glbimg.com/wmOGOb5Q5I7KxE2ZrYkQRX7kwxM=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/54/22/35/009cbf33b8-2b22-4544-9c25-50c73a57345420260122132235",
-      "pontos_parcial": 51.96,
+      "pontos_parcial": 53.02,
       "atletas_jogados": 6,
       "atletas_total": 12,
       "total_geral_oficial": 3166.1406,
-      "total_geral_parcial": 3218.1006,
+      "total_geral_parcial": 3219.1606,
       "posicao_oficial": 2,
       "posicao_parcial": 2,
-      "posicao_rodada": 19,
+      "posicao_rodada": 21,
       "variacao": 0,
       "zona_premiacao": true,
       "escalacao": [
@@ -224,15 +224,6 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 96591,
-          "apelido": "Renan Lodi",
-          "pos": 2,
-          "clube": 282,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 105531,
           "apelido": "Matheus Bidu",
           "pos": 2,
@@ -240,6 +231,15 @@
           "pts": null,
           "conta": null,
           "situacao": "nao_entrou"
+        },
+        {
+          "id": 96591,
+          "apelido": "Renan Lodi",
+          "pos": 2,
+          "clube": 282,
+          "pts": null,
+          "conta": null,
+          "situacao": "aguardando"
         },
         {
           "id": 78248,
@@ -257,7 +257,16 @@
           "clube": 262,
           "pts": 0.5,
           "conta": 0.5,
-          "situacao": "jogando"
+          "situacao": "jogou"
+        },
+        {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
         },
         {
           "id": 68685,
@@ -269,31 +278,22 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogando"
-        },
-        {
           "id": 90703,
           "apelido": "Matheuzinho",
           "pos": 4,
           "clube": 287,
           "pts": 2.7,
           "conta": 2.7,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 94583,
           "apelido": "Pedro",
           "pos": 5,
           "clube": 262,
-          "pts": 11.5,
-          "conta": 11.5,
-          "situacao": "jogando"
+          "pts": 12.3,
+          "conta": 12.3,
+          "situacao": "jogou"
         },
         {
           "id": 98873,
@@ -302,7 +302,7 @@
           "clube": 262,
           "pts": 9.7,
           "conta": 9.7,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 118844,
@@ -319,9 +319,9 @@
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
-          "pts": 5.66,
-          "conta": 5.66,
-          "situacao": "jogando"
+          "pts": 5.92,
+          "conta": 5.92,
+          "situacao": "jogou"
         },
         {
           "id": 124264,
@@ -381,14 +381,14 @@
       "nome": "MauroGalodoido",
       "dono": "Mauro",
       "escudo": "https://s2-cartola.glbimg.com/ukII-x1blJp0gB8m3yC__-ipqHE=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/f3/19/17/005cf60c98-25bf-4493-b95a-9556b1ecfaf320260116181917",
-      "pontos_parcial": 68.41,
+      "pontos_parcial": 69.87,
       "atletas_jogados": 6,
       "atletas_total": 12,
       "total_geral_oficial": 3141.2344,
-      "total_geral_parcial": 3209.6444,
+      "total_geral_parcial": 3211.1044,
       "posicao_oficial": 4,
       "posicao_parcial": 3,
-      "posicao_rodada": 7,
+      "posicao_rodada": 10,
       "variacao": 1,
       "zona_premiacao": true,
       "substituicoes": [
@@ -422,6 +422,15 @@
           "jogo_invalido": true
         },
         {
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
           "id": 96591,
           "apelido": "Renan Lodi",
           "pos": 2,
@@ -431,10 +440,10 @@
           "situacao": "aguardando"
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
-          "clube": 264,
+          "id": 92182,
+          "apelido": "Juninho",
+          "pos": 3,
+          "clube": 285,
           "pts": null,
           "conta": null,
           "situacao": "nao_entrou"
@@ -449,13 +458,13 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 92182,
-          "apelido": "Juninho",
-          "pos": 3,
-          "clube": 285,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
         },
         {
           "id": 68685,
@@ -467,22 +476,32 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogando"
-        },
-        {
           "id": 105436,
           "apelido": "Carrascal",
           "pos": 4,
           "clube": 262,
           "pts": 6.6,
           "conta": 6.6,
-          "situacao": "jogando"
+          "situacao": "jogou"
+        },
+        {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
+          "cap": true
+        },
+        {
+          "id": 98873,
+          "apelido": "Samuel Lino",
+          "pos": 5,
+          "clube": 262,
+          "pts": 9.7,
+          "conta": 9.7,
+          "situacao": "jogou"
         },
         {
           "id": 101960,
@@ -494,32 +513,13 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 98873,
-          "apelido": "Samuel Lino",
-          "pos": 5,
-          "clube": 262,
-          "pts": 9.7,
-          "conta": 9.7,
-          "situacao": "jogando"
-        },
-        {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
-          "clube": 262,
-          "pts": 11.5,
-          "conta": 17.25,
-          "situacao": "jogando",
-          "cap": true
-        },
-        {
           "id": 88963,
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
-          "pts": 5.66,
-          "conta": 5.66,
-          "situacao": "jogando"
+          "pts": 5.92,
+          "conta": 5.92,
+          "situacao": "jogou"
         },
         {
           "id": 91101,
@@ -581,14 +581,14 @@
       "nome": "Hysterical Dog",
       "dono": "Renato",
       "escudo": "https://s2-cartola.glbimg.com/_ffgFO0zA_iQOMn1pV9l8HsGBgs=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_svg_163/escudo/f9/17/25/005a9b1e7c-b7f1-4ce7-96a9-52d96c3112f920200721191725",
-      "pontos_parcial": 59.95,
+      "pontos_parcial": 61.15,
       "atletas_jogados": 5,
       "atletas_total": 12,
       "total_geral_oficial": 3137.0156,
-      "total_geral_parcial": 3196.9656,
+      "total_geral_parcial": 3198.1656,
       "posicao_oficial": 5,
       "posicao_parcial": 4,
-      "posicao_rodada": 14,
+      "posicao_rodada": 16,
       "variacao": 1,
       "zona_premiacao": true,
       "escalacao": [
@@ -599,7 +599,16 @@
           "clube": 262,
           "pts": 4.5,
           "conta": 4.5,
-          "situacao": "jogando"
+          "situacao": "jogou"
+        },
+        {
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
         },
         {
           "id": 101727,
@@ -611,9 +620,9 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
+          "id": 78248,
+          "apelido": "Gustavo Henrique",
+          "pos": 3,
           "clube": 264,
           "pts": null,
           "conta": null,
@@ -629,22 +638,13 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 78248,
-          "apelido": "Gustavo Henrique",
-          "pos": 3,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 105436,
-          "apelido": "Carrascal",
+          "id": 63007,
+          "apelido": "Neymar",
           "pos": 4,
-          "clube": 262,
-          "pts": 6.6,
-          "conta": 6.6,
-          "situacao": "jogando"
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
         },
         {
           "id": 68685,
@@ -656,32 +656,13 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
+          "id": 105436,
+          "apelido": "Carrascal",
           "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogando"
-        },
-        {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
           "clube": 262,
-          "pts": 11.5,
-          "conta": 17.25,
-          "situacao": "jogando",
-          "cap": true
-        },
-        {
-          "id": 98873,
-          "apelido": "Samuel Lino",
-          "pos": 5,
-          "clube": 262,
-          "pts": 9.7,
-          "conta": 9.7,
-          "situacao": "jogando"
+          "pts": 6.6,
+          "conta": 6.6,
+          "situacao": "jogou"
         },
         {
           "id": 118844,
@@ -691,6 +672,25 @@
           "pts": null,
           "conta": null,
           "situacao": "nao_entrou"
+        },
+        {
+          "id": 98873,
+          "apelido": "Samuel Lino",
+          "pos": 5,
+          "clube": 262,
+          "pts": 9.7,
+          "conta": 9.7,
+          "situacao": "jogou"
+        },
+        {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
+          "cap": true
         },
         {
           "id": 86787,
@@ -759,11 +759,11 @@
       "nome": "Bom Vasco F.C.",
       "dono": "Marcelo B Jagger",
       "escudo": "https://s2-cartola.glbimg.com/yTL1FH77NEaPkupBzP3KfBfA8e8=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/ee/34/51/0026a84bab-6369-44d2-8875-c3798132cfee20260113133451",
-      "pontos_parcial": 43.2,
+      "pontos_parcial": 44.0,
       "atletas_jogados": 4,
       "atletas_total": 12,
       "total_geral_oficial": 3146.7188,
-      "total_geral_parcial": 3189.9188,
+      "total_geral_parcial": 3190.7188,
       "posicao_oficial": 3,
       "posicao_parcial": 5,
       "posicao_rodada": 25,
@@ -781,15 +781,6 @@
           "jogo_invalido": true
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
           "id": 96591,
           "apelido": "Renan Lodi",
           "pos": 2,
@@ -799,9 +790,9 @@
           "situacao": "aguardando"
         },
         {
-          "id": 78248,
-          "apelido": "Gustavo Henrique",
-          "pos": 3,
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
           "clube": 264,
           "pts": null,
           "conta": null,
@@ -817,6 +808,33 @@
           "situacao": "nao_entrou"
         },
         {
+          "id": 78248,
+          "apelido": "Gustavo Henrique",
+          "pos": 3,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
+          "clube": 262,
+          "pts": 6.6,
+          "conta": 6.6,
+          "situacao": "jogou"
+        },
+        {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
+        },
+        {
           "id": 68685,
           "apelido": "Alan Patrick",
           "pos": 4,
@@ -826,22 +844,13 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogando"
-        },
-        {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
           "clube": 262,
-          "pts": 6.6,
-          "conta": 6.6,
-          "situacao": "jogando"
+          "pts": 12.3,
+          "conta": 12.3,
+          "situacao": "jogou"
         },
         {
           "id": 83257,
@@ -850,7 +859,7 @@
           "clube": 277,
           "pts": 3.2,
           "conta": 3.2,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 118844,
@@ -861,15 +870,6 @@
           "conta": null,
           "situacao": "nao_entrou",
           "cap": true
-        },
-        {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
-          "clube": 262,
-          "pts": 11.5,
-          "conta": 11.5,
-          "situacao": "jogando"
         },
         {
           "id": 87211,
@@ -934,19 +934,218 @@
       ]
     },
     {
+      "time_id": 222961,
+      "nome": "Bocó H7 FC",
+      "dono": "Hugo",
+      "escudo": "https://s2-cartola.glbimg.com/1p6D5s0cLw7wM8CfnRtQ_SE2_R0=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/fe/37/51/00b5d29339-2f0e-42e4-b91f-c7483a9f76fe20260119183751",
+      "pontos_parcial": 93.27,
+      "atletas_jogados": 12,
+      "atletas_total": 12,
+      "total_geral_oficial": 3092.125,
+      "total_geral_parcial": 3185.395,
+      "posicao_oficial": 8,
+      "posicao_parcial": 6,
+      "posicao_rodada": 1,
+      "variacao": 2,
+      "zona_premiacao": false,
+      "substituicoes": [
+        {
+          "tipo": "reserva",
+          "sai": {
+            "atleta_id": 99552,
+            "apelido": "Rossi",
+            "posicao_id": 1,
+            "pontos": 0.0
+          },
+          "entra": {
+            "atleta_id": 103183,
+            "apelido": "Andrew",
+            "posicao_id": 1,
+            "pontos": 4.5
+          },
+          "capitao_herdado": false
+        }
+      ],
+      "escalacao": [
+        {
+          "id": 99552,
+          "apelido": "Rossi",
+          "pos": 1,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "substituido",
+          "saiu_para": 103183
+        },
+        {
+          "id": 88393,
+          "apelido": "Ayrton Lucas",
+          "pos": 2,
+          "clube": 262,
+          "pts": 1.3,
+          "conta": 1.3,
+          "situacao": "jogou"
+        },
+        {
+          "id": 96870,
+          "apelido": "Emerson Royal",
+          "pos": 2,
+          "clube": 262,
+          "pts": 5.4,
+          "conta": 5.4,
+          "situacao": "jogou"
+        },
+        {
+          "id": 97900,
+          "apelido": "Vitão",
+          "pos": 3,
+          "clube": 262,
+          "pts": 1.2,
+          "conta": 1.2,
+          "situacao": "jogou"
+        },
+        {
+          "id": 97867,
+          "apelido": "Léo Ortiz",
+          "pos": 3,
+          "clube": 262,
+          "pts": 0.5,
+          "conta": 0.5,
+          "situacao": "jogou"
+        },
+        {
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
+          "clube": 262,
+          "pts": 6.6,
+          "conta": 6.6,
+          "situacao": "jogou"
+        },
+        {
+          "id": 87863,
+          "apelido": "Arrascaeta",
+          "pos": 4,
+          "clube": 262,
+          "pts": 0.5,
+          "conta": 0.5,
+          "situacao": "jogou"
+        },
+        {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
+        },
+        {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
+          "cap": true
+        },
+        {
+          "id": 98873,
+          "apelido": "Samuel Lino",
+          "pos": 5,
+          "clube": 262,
+          "pts": 9.7,
+          "conta": 9.7,
+          "situacao": "jogou"
+        },
+        {
+          "id": 130209,
+          "apelido": "Renê",
+          "pos": 5,
+          "clube": 287,
+          "pts": 17.3,
+          "conta": 17.3,
+          "situacao": "jogou"
+        },
+        {
+          "id": 88963,
+          "apelido": "Leonardo Jardim",
+          "pos": 6,
+          "clube": 262,
+          "pts": 5.92,
+          "conta": 5.92,
+          "situacao": "jogou"
+        },
+        {
+          "id": 103183,
+          "apelido": "Andrew",
+          "pos": 1,
+          "clube": 262,
+          "pts": 4.5,
+          "conta": 4.5,
+          "situacao": "entrou",
+          "reserva": true,
+          "entrou_no_lugar": 99552,
+          "tipo_troca": "reserva"
+        },
+        {
+          "id": 98720,
+          "apelido": "Angileri",
+          "pos": 2,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "banco",
+          "reserva": true
+        },
+        {
+          "id": 69783,
+          "apelido": "Danilo",
+          "pos": 3,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "banco",
+          "reserva": true
+        },
+        {
+          "id": 68685,
+          "apelido": "Alan Patrick",
+          "pos": 4,
+          "clube": 285,
+          "pts": null,
+          "conta": null,
+          "situacao": "banco",
+          "reserva": true
+        },
+        {
+          "id": 83257,
+          "apelido": "Gabriel",
+          "pos": 5,
+          "clube": 277,
+          "pts": 3.2,
+          "conta": null,
+          "situacao": "banco",
+          "reserva": true,
+          "luxo": true
+        }
+      ]
+    },
+    {
       "time_id": 13988691,
       "nome": "Big Head Mengão",
       "dono": "Flávio Henrique",
       "escudo": "https://s2-cartola.glbimg.com/3UuqoLB8Pofp-JCFAaDAkB6j3rY=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/c4/28/51/008f0fc10b-24bd-4a11-a022-36a1deda3fc420260113212851",
-      "pontos_parcial": 72.01,
+      "pontos_parcial": 74.27,
       "atletas_jogados": 7,
       "atletas_total": 12,
       "total_geral_oficial": 3098.5312,
-      "total_geral_parcial": 3170.5412,
+      "total_geral_parcial": 3172.8012,
       "posicao_oficial": 6,
-      "posicao_parcial": 6,
-      "posicao_rodada": 3,
-      "variacao": 0,
+      "posicao_parcial": 7,
+      "posicao_rodada": 6,
+      "variacao": -1,
       "zona_premiacao": false,
       "escalacao": [
         {
@@ -983,7 +1182,7 @@
           "clube": 262,
           "pts": 0.5,
           "conta": 0.5,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 78248,
@@ -1001,16 +1200,16 @@
           "clube": 277,
           "pts": 21.9,
           "conta": 21.9,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 94930,
           "apelido": "Lucas Paquetá",
           "pos": 4,
           "clube": 262,
-          "pts": 10.4,
-          "conta": 10.4,
-          "situacao": "jogando"
+          "pts": 11.2,
+          "conta": 11.2,
+          "situacao": "jogou"
         },
         {
           "id": 105436,
@@ -1019,7 +1218,7 @@
           "clube": 262,
           "pts": 6.6,
           "conta": 6.6,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 98873,
@@ -1028,7 +1227,7 @@
           "clube": 262,
           "pts": 9.7,
           "conta": 9.7,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 118844,
@@ -1044,9 +1243,9 @@
           "apelido": "Pedro",
           "pos": 5,
           "clube": 262,
-          "pts": 11.5,
-          "conta": 17.25,
-          "situacao": "jogando",
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
           "cap": true
         },
         {
@@ -1054,9 +1253,9 @@
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
-          "pts": 5.66,
-          "conta": 5.66,
-          "situacao": "jogando"
+          "pts": 5.92,
+          "conta": 5.92,
+          "situacao": "jogou"
         },
         {
           "id": 98333,
@@ -1112,196 +1311,18 @@
       ]
     },
     {
-      "time_id": 222961,
-      "nome": "Bocó H7 FC",
-      "dono": "Hugo",
-      "escudo": "https://s2-cartola.glbimg.com/1p6D5s0cLw7wM8CfnRtQ_SE2_R0=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/fe/37/51/00b5d29339-2f0e-42e4-b91f-c7483a9f76fe20260119183751",
-      "pontos_parcial": 78.41,
-      "atletas_jogados": 11,
-      "atletas_total": 12,
-      "total_geral_oficial": 3092.125,
-      "total_geral_parcial": 3170.535,
-      "posicao_oficial": 8,
-      "posicao_parcial": 7,
-      "posicao_rodada": 1,
-      "variacao": 1,
-      "zona_premiacao": false,
-      "escalacao": [
-        {
-          "id": 99552,
-          "apelido": "Rossi",
-          "pos": 1,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 96870,
-          "apelido": "Emerson Royal",
-          "pos": 2,
-          "clube": 262,
-          "pts": 5.4,
-          "conta": 5.4,
-          "situacao": "jogando"
-        },
-        {
-          "id": 88393,
-          "apelido": "Ayrton Lucas",
-          "pos": 2,
-          "clube": 262,
-          "pts": 1.3,
-          "conta": 1.3,
-          "situacao": "jogando"
-        },
-        {
-          "id": 97867,
-          "apelido": "Léo Ortiz",
-          "pos": 3,
-          "clube": 262,
-          "pts": 0.5,
-          "conta": 0.5,
-          "situacao": "jogando"
-        },
-        {
-          "id": 97900,
-          "apelido": "Vitão",
-          "pos": 3,
-          "clube": 262,
-          "pts": 0.0,
-          "conta": 0.0,
-          "situacao": "jogando"
-        },
-        {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogando"
-        },
-        {
-          "id": 87863,
-          "apelido": "Arrascaeta",
-          "pos": 4,
-          "clube": 262,
-          "pts": 0.5,
-          "conta": 0.5,
-          "situacao": "jogando"
-        },
-        {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
-          "clube": 262,
-          "pts": 6.6,
-          "conta": 6.6,
-          "situacao": "jogando"
-        },
-        {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
-          "clube": 262,
-          "pts": 11.5,
-          "conta": 17.25,
-          "situacao": "jogando",
-          "cap": true
-        },
-        {
-          "id": 130209,
-          "apelido": "Renê",
-          "pos": 5,
-          "clube": 287,
-          "pts": 9.6,
-          "conta": 9.6,
-          "situacao": "jogando"
-        },
-        {
-          "id": 98873,
-          "apelido": "Samuel Lino",
-          "pos": 5,
-          "clube": 262,
-          "pts": 9.7,
-          "conta": 9.7,
-          "situacao": "jogando"
-        },
-        {
-          "id": 88963,
-          "apelido": "Leonardo Jardim",
-          "pos": 6,
-          "clube": 262,
-          "pts": 5.66,
-          "conta": 5.66,
-          "situacao": "jogando"
-        },
-        {
-          "id": 103183,
-          "apelido": "Andrew",
-          "pos": 1,
-          "clube": 262,
-          "pts": 4.5,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true
-        },
-        {
-          "id": 98720,
-          "apelido": "Angileri",
-          "pos": 2,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true
-        },
-        {
-          "id": 69783,
-          "apelido": "Danilo",
-          "pos": 3,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true
-        },
-        {
-          "id": 68685,
-          "apelido": "Alan Patrick",
-          "pos": 4,
-          "clube": 285,
-          "pts": null,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true
-        },
-        {
-          "id": 83257,
-          "apelido": "Gabriel",
-          "pos": 5,
-          "clube": 277,
-          "pts": 3.2,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true,
-          "luxo": true
-        }
-      ]
-    },
-    {
       "time_id": 13912141,
       "nome": "Luigi F.G.C.",
       "dono": "Luigi",
       "escudo": "https://s2-cartola.glbimg.com/5jStnMdqIVsQkEzF4ZFTG-Ejc8s=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_svg_100/escudo/39/45/09/00f693fbb2-1b36-4376-85a8-724aaeca0b3920180322124509",
-      "pontos_parcial": 59.31,
+      "pontos_parcial": 60.77,
       "atletas_jogados": 6,
       "atletas_total": 12,
       "total_geral_oficial": 3098.0625,
-      "total_geral_parcial": 3157.3725,
+      "total_geral_parcial": 3158.8325,
       "posicao_oficial": 7,
       "posicao_parcial": 8,
-      "posicao_rodada": 16,
+      "posicao_rodada": 17,
       "variacao": -1,
       "zona_premiacao": false,
       "escalacao": [
@@ -1339,7 +1360,7 @@
           "clube": 262,
           "pts": 0.5,
           "conta": 0.5,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 78248,
@@ -1357,16 +1378,7 @@
           "clube": 277,
           "pts": 21.9,
           "conta": 21.9,
-          "situacao": "jogando"
-        },
-        {
-          "id": 68685,
-          "apelido": "Alan Patrick",
-          "pos": 4,
-          "clube": 285,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
+          "situacao": "jogou"
         },
         {
           "id": 107231,
@@ -1378,13 +1390,32 @@
           "situacao": "jogou"
         },
         {
+          "id": 68685,
+          "apelido": "Alan Patrick",
+          "pos": 4,
+          "clube": 285,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
           "id": 98873,
           "apelido": "Samuel Lino",
           "pos": 5,
           "clube": 262,
           "pts": 9.7,
           "conta": 9.7,
-          "situacao": "jogando"
+          "situacao": "jogou"
+        },
+        {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
+          "cap": true
         },
         {
           "id": 101960,
@@ -1396,23 +1427,13 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
-          "clube": 262,
-          "pts": 11.5,
-          "conta": 17.25,
-          "situacao": "jogando",
-          "cap": true
-        },
-        {
           "id": 88963,
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
-          "pts": 5.66,
-          "conta": 5.66,
-          "situacao": "jogando"
+          "pts": 5.92,
+          "conta": 5.92,
+          "situacao": "jogou"
         },
         {
           "id": 72018,
@@ -1472,14 +1493,14 @@
       "nome": "Rangel Madrid CF",
       "dono": "Fábio Rangel",
       "escudo": "https://s2-cartola.glbimg.com/2HFvF_mZfHE4uQF2dRIRtzdpdtI=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/66/38/10/00154ee3d9-f196-4ab4-9209-8a36d741cb6620260114073810",
-      "pontos_parcial": 68.91,
+      "pontos_parcial": 71.57,
       "atletas_jogados": 8,
       "atletas_total": 12,
       "total_geral_oficial": 3057.2344,
-      "total_geral_parcial": 3126.1444,
+      "total_geral_parcial": 3128.8044,
       "posicao_oficial": 11,
       "posicao_parcial": 9,
-      "posicao_rodada": 6,
+      "posicao_rodada": 9,
       "variacao": 2,
       "zona_premiacao": false,
       "substituicoes": [
@@ -1513,15 +1534,6 @@
           "jogo_invalido": true
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
           "id": 78445,
           "apelido": "Renê",
           "pos": 2,
@@ -1532,22 +1544,49 @@
           "jogo_invalido": true
         },
         {
-          "id": 97867,
-          "apelido": "Léo Ortiz",
-          "pos": 3,
-          "clube": 262,
-          "pts": 0.5,
-          "conta": 0.5,
-          "situacao": "jogando"
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
         },
         {
           "id": 97900,
           "apelido": "Vitão",
           "pos": 3,
           "clube": 262,
-          "pts": 0.0,
-          "conta": 0.0,
-          "situacao": "jogando"
+          "pts": 1.2,
+          "conta": 1.2,
+          "situacao": "jogou"
+        },
+        {
+          "id": 97867,
+          "apelido": "Léo Ortiz",
+          "pos": 3,
+          "clube": 262,
+          "pts": 0.5,
+          "conta": 0.5,
+          "situacao": "jogou"
+        },
+        {
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
+          "clube": 262,
+          "pts": 6.6,
+          "conta": 6.6,
+          "situacao": "jogou"
+        },
+        {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
         },
         {
           "id": 68685,
@@ -1559,31 +1598,13 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogando"
-        },
-        {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
-          "clube": 262,
-          "pts": 6.6,
-          "conta": 6.6,
-          "situacao": "jogando"
-        },
-        {
           "id": 94583,
           "apelido": "Pedro",
           "pos": 5,
           "clube": 262,
-          "pts": 11.5,
-          "conta": 17.25,
-          "situacao": "jogando",
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
           "cap": true
         },
         {
@@ -1602,16 +1623,16 @@
           "clube": 262,
           "pts": 9.7,
           "conta": 9.7,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 88963,
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
-          "pts": 5.66,
-          "conta": 5.66,
-          "situacao": "jogando"
+          "pts": 5.92,
+          "conta": 5.92,
+          "situacao": "jogou"
         },
         {
           "id": 91101,
@@ -1673,11 +1694,11 @@
       "nome": "CoelhoBsb",
       "dono": "Michael",
       "escudo": "https://s2-cartola.glbimg.com/v5avCF5Ls1yqeLGa_FoCYs_03N0=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/68/47/22/00fa7222a9-6ba1-479a-b2c0-7c3c8d40046820260113224722",
-      "pontos_parcial": 51.91,
+      "pontos_parcial": 53.37,
       "atletas_jogados": 5,
       "atletas_total": 12,
       "total_geral_oficial": 3074.2188,
-      "total_geral_parcial": 3126.1288,
+      "total_geral_parcial": 3127.5888,
       "posicao_oficial": 10,
       "posicao_parcial": 10,
       "posicao_rodada": 20,
@@ -1694,8 +1715,8 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
+          "id": 101727,
+          "apelido": "Matheuzinho",
           "pos": 2,
           "clube": 264,
           "pts": null,
@@ -1703,8 +1724,8 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 101727,
-          "apelido": "Matheuzinho",
+          "id": 105531,
+          "apelido": "Matheus Bidu",
           "pos": 2,
           "clube": 264,
           "pts": null,
@@ -1718,7 +1739,7 @@
           "clube": 262,
           "pts": 0.5,
           "conta": 0.5,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 78248,
@@ -1730,6 +1751,15 @@
           "situacao": "nao_entrou"
         },
         {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
+        },
+        {
           "id": 68685,
           "apelido": "Alan Patrick",
           "pos": 4,
@@ -1739,31 +1769,13 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogando"
-        },
-        {
           "id": 105436,
           "apelido": "Carrascal",
           "pos": 4,
           "clube": 262,
           "pts": 6.6,
           "conta": 6.6,
-          "situacao": "jogando"
-        },
-        {
-          "id": 118844,
-          "apelido": "Kaio César",
-          "pos": 5,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
+          "situacao": "jogou"
         },
         {
           "id": 101960,
@@ -1775,13 +1787,22 @@
           "situacao": "nao_entrou"
         },
         {
+          "id": 118844,
+          "apelido": "Kaio César",
+          "pos": 5,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
           "id": 94583,
           "apelido": "Pedro",
           "pos": 5,
           "clube": 262,
-          "pts": 11.5,
-          "conta": 17.25,
-          "situacao": "jogando",
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
           "cap": true
         },
         {
@@ -1789,9 +1810,9 @@
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
-          "pts": 5.66,
-          "conta": 5.66,
-          "situacao": "jogando"
+          "pts": 5.92,
+          "conta": 5.92,
+          "situacao": "jogou"
         },
         {
           "id": 99552,
@@ -1818,7 +1839,7 @@
           "apelido": "Vitão",
           "pos": 3,
           "clube": 262,
-          "pts": 0.0,
+          "pts": 1.2,
           "conta": null,
           "situacao": "banco",
           "reserva": true
@@ -1851,14 +1872,14 @@
       "nome": "CWB - BSB",
       "dono": "Marcelo Botelho",
       "escudo": "https://s2-cartola.glbimg.com/c3caKu-GEeZx7VSW1kKlhZW8PTo=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/50/24/15/002e7b641c-a574-4e2f-b88d-7203375c255020260113132415",
-      "pontos_parcial": 71.21,
+      "pontos_parcial": 80.37,
       "atletas_jogados": 7,
       "atletas_total": 12,
       "total_geral_oficial": 3046.3594,
-      "total_geral_parcial": 3117.5694,
+      "total_geral_parcial": 3126.7294,
       "posicao_oficial": 12,
       "posicao_parcial": 11,
-      "posicao_rodada": 4,
+      "posicao_rodada": 2,
       "variacao": 1,
       "zona_premiacao": false,
       "escalacao": [
@@ -1867,6 +1888,15 @@
           "apelido": "Weverton",
           "pos": 1,
           "clube": 284,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
+          "clube": 264,
           "pts": null,
           "conta": null,
           "situacao": "nao_entrou"
@@ -1881,13 +1911,13 @@
           "situacao": "aguardando"
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
+          "id": 97867,
+          "apelido": "Léo Ortiz",
+          "pos": 3,
+          "clube": 262,
+          "pts": 0.5,
+          "conta": 0.5,
+          "situacao": "jogou"
         },
         {
           "id": 78248,
@@ -1899,33 +1929,6 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 97867,
-          "apelido": "Léo Ortiz",
-          "pos": 3,
-          "clube": 262,
-          "pts": 0.5,
-          "conta": 0.5,
-          "situacao": "jogando"
-        },
-        {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
-          "clube": 262,
-          "pts": 6.6,
-          "conta": 6.6,
-          "situacao": "jogando"
-        },
-        {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogando"
-        },
-        {
           "id": 68685,
           "apelido": "Alan Patrick",
           "pos": 4,
@@ -1935,14 +1938,22 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
+        },
+        {
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
           "clube": 262,
-          "pts": 11.5,
-          "conta": 17.25,
-          "situacao": "jogando",
-          "cap": true
+          "pts": 6.6,
+          "conta": 6.6,
+          "situacao": "jogou"
         },
         {
           "id": 98873,
@@ -1951,25 +1962,35 @@
           "clube": 262,
           "pts": 9.7,
           "conta": 9.7,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 130209,
           "apelido": "Renê",
           "pos": 5,
           "clube": 287,
-          "pts": 9.6,
-          "conta": 9.6,
-          "situacao": "jogando"
+          "pts": 17.3,
+          "conta": 17.3,
+          "situacao": "jogou"
+        },
+        {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
+          "cap": true
         },
         {
           "id": 88963,
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
-          "pts": 5.66,
-          "conta": 5.66,
-          "situacao": "jogando"
+          "pts": 5.92,
+          "conta": 5.92,
+          "situacao": "jogou"
         },
         {
           "id": 91101,
@@ -2029,11 +2050,11 @@
       "nome": "ALANFEC1918",
       "dono": "Alan",
       "escudo": "https://s2-cartola.glbimg.com/hMir50DNLFQ7QO2d8cNdJk85GOg=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/a7/37/51/0096807f06-1bb0-4382-a13e-6ae27afd0ba720260113113751",
-      "pontos_parcial": 37.7,
+      "pontos_parcial": 38.5,
       "atletas_jogados": 3,
       "atletas_total": 12,
       "total_geral_oficial": 3078.2188,
-      "total_geral_parcial": 3115.9188,
+      "total_geral_parcial": 3116.7188,
       "posicao_oficial": 9,
       "posicao_parcial": 12,
       "posicao_rodada": 26,
@@ -2086,12 +2107,12 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 107231,
-          "apelido": "Danilo",
+          "id": 63007,
+          "apelido": "Neymar",
           "pos": 4,
-          "clube": 263,
-          "pts": 4.3,
-          "conta": 4.3,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
           "situacao": "jogou"
         },
         {
@@ -2104,22 +2125,13 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
+          "id": 107231,
+          "apelido": "Danilo",
           "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogando"
-        },
-        {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
-          "clube": 262,
-          "pts": 11.5,
-          "conta": 11.5,
-          "situacao": "jogando"
+          "clube": 263,
+          "pts": 4.3,
+          "conta": 4.3,
+          "situacao": "jogou"
         },
         {
           "id": 118844,
@@ -2139,6 +2151,15 @@
           "pts": null,
           "conta": null,
           "situacao": "nao_entrou"
+        },
+        {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": 12.3,
+          "conta": 12.3,
+          "situacao": "jogou"
         },
         {
           "id": 86787,
@@ -2207,22 +2228,50 @@
       "nome": "Hangoover Meus Ovos",
       "dono": "Arthur",
       "escudo": "https://s2-cartola.glbimg.com/YlNjCIRrxAcTPCoK9pv13qPCxeI=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_3/escudo/dc/58/44/00a2dd4183-a2b1-44cd-b9af-a248f37b48dc20260125165844",
-      "pontos_parcial": 55.95,
-      "atletas_jogados": 5,
+      "pontos_parcial": 61.65,
+      "atletas_jogados": 6,
       "atletas_total": 12,
       "total_geral_oficial": 3018.1094,
-      "total_geral_parcial": 3074.0594,
+      "total_geral_parcial": 3079.7594,
       "posicao_oficial": 13,
       "posicao_parcial": 13,
-      "posicao_rodada": 18,
+      "posicao_rodada": 15,
       "variacao": 0,
       "zona_premiacao": false,
+      "substituicoes": [
+        {
+          "tipo": "reserva",
+          "sai": {
+            "atleta_id": 99552,
+            "apelido": "Rossi",
+            "posicao_id": 1,
+            "pontos": 0.0
+          },
+          "entra": {
+            "atleta_id": 103183,
+            "apelido": "Andrew",
+            "posicao_id": 1,
+            "pontos": 4.5
+          },
+          "capitao_herdado": false
+        }
+      ],
       "escalacao": [
         {
           "id": 99552,
           "apelido": "Rossi",
           "pos": 1,
           "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "substituido",
+          "saiu_para": 103183
+        },
+        {
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
+          "clube": 264,
           "pts": null,
           "conta": null,
           "situacao": "nao_entrou"
@@ -2237,22 +2286,13 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
           "id": 97867,
           "apelido": "Léo Ortiz",
           "pos": 3,
           "clube": 262,
           "pts": 0.5,
           "conta": 0.5,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 92182,
@@ -2270,7 +2310,16 @@
           "clube": 277,
           "pts": 21.9,
           "conta": 21.9,
-          "situacao": "jogando"
+          "situacao": "jogou"
+        },
+        {
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
+          "clube": 262,
+          "pts": 6.6,
+          "conta": 6.6,
+          "situacao": "jogou"
         },
         {
           "id": 68685,
@@ -2282,22 +2331,23 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
-          "clube": 262,
-          "pts": 6.6,
-          "conta": 6.6,
-          "situacao": "jogando"
-        },
-        {
           "id": 98873,
           "apelido": "Samuel Lino",
           "pos": 5,
           "clube": 262,
           "pts": 9.7,
           "conta": 9.7,
-          "situacao": "jogando"
+          "situacao": "jogou"
+        },
+        {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
+          "cap": true
         },
         {
           "id": 118844,
@@ -2307,16 +2357,6 @@
           "pts": null,
           "conta": null,
           "situacao": "nao_entrou"
-        },
-        {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
-          "clube": 262,
-          "pts": 11.5,
-          "conta": 17.25,
-          "situacao": "jogando",
-          "cap": true
         },
         {
           "id": 86787,
@@ -2333,9 +2373,11 @@
           "pos": 1,
           "clube": 262,
           "pts": 4.5,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true
+          "conta": 4.5,
+          "situacao": "entrou",
+          "reserva": true,
+          "entrou_no_lugar": 99552,
+          "tipo_troca": "reserva"
         },
         {
           "id": 107093,
@@ -2385,16 +2427,34 @@
       "nome": "C.R.Fabio1982",
       "dono": "Fábio",
       "escudo": "https://s2-cartola.glbimg.com/2EqrCWfSj8JIEnnQWsiqOiGWuR4=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/e9/38/37/0032bd5ebc-d507-456c-9f5d-4377437757e920260122143837",
-      "pontos_parcial": 62.31,
-      "atletas_jogados": 6,
+      "pontos_parcial": 65.77,
+      "atletas_jogados": 7,
       "atletas_total": 12,
       "total_geral_oficial": 2987.4062,
-      "total_geral_parcial": 3049.7162,
+      "total_geral_parcial": 3053.1762,
       "posicao_oficial": 14,
       "posicao_parcial": 14,
       "posicao_rodada": 12,
       "variacao": 0,
       "zona_premiacao": false,
+      "substituicoes": [
+        {
+          "tipo": "reserva",
+          "sai": {
+            "atleta_id": 83528,
+            "apelido": "Léo Pereira",
+            "posicao_id": 3,
+            "pontos": 0.0
+          },
+          "entra": {
+            "atleta_id": 97900,
+            "apelido": "Vitão",
+            "posicao_id": 3,
+            "pontos": 1.2
+          },
+          "capitao_herdado": false
+        }
+      ],
       "escalacao": [
         {
           "id": 71631,
@@ -2430,7 +2490,7 @@
           "clube": 262,
           "pts": 0.5,
           "conta": 0.5,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 83528,
@@ -2439,16 +2499,17 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "nao_entrou"
+          "situacao": "substituido",
+          "saiu_para": 97900
         },
         {
           "id": 94930,
           "apelido": "Lucas Paquetá",
           "pos": 4,
           "clube": 262,
-          "pts": 10.4,
-          "conta": 10.4,
-          "situacao": "jogando"
+          "pts": 11.2,
+          "conta": 11.2,
+          "situacao": "jogou"
         },
         {
           "id": 105436,
@@ -2457,7 +2518,7 @@
           "clube": 262,
           "pts": 6.6,
           "conta": 6.6,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 63007,
@@ -2466,7 +2527,7 @@
           "clube": 277,
           "pts": 21.9,
           "conta": 21.9,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 118844,
@@ -2491,9 +2552,9 @@
           "apelido": "Pedro",
           "pos": 5,
           "clube": 262,
-          "pts": 11.5,
-          "conta": 17.25,
-          "situacao": "jogando",
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
           "cap": true
         },
         {
@@ -2501,9 +2562,9 @@
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
-          "pts": 5.66,
-          "conta": 5.66,
-          "situacao": "jogando"
+          "pts": 5.92,
+          "conta": 5.92,
+          "situacao": "jogou"
         },
         {
           "id": 101574,
@@ -2530,10 +2591,12 @@
           "apelido": "Vitão",
           "pos": 3,
           "clube": 262,
-          "pts": 0.0,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true
+          "pts": 1.2,
+          "conta": 1.2,
+          "situacao": "entrou",
+          "reserva": true,
+          "entrou_no_lugar": 83528,
+          "tipo_troca": "reserva"
         },
         {
           "id": 124552,
@@ -2563,14 +2626,14 @@
       "nome": "Bebasso FC",
       "dono": "Fábio Rabello",
       "escudo": "https://s2-cartola.glbimg.com/VCF113m67SyrHi1jVR81cvlOpv8=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_3/escudo/d5/08/12/00ecb0a0c5-364b-48ee-bc7a-9d9b5f4625d520260125110812",
-      "pontos_parcial": 75.71,
+      "pontos_parcial": 76.17,
       "atletas_jogados": 8,
       "atletas_total": 12,
       "total_geral_oficial": 2945.0156,
-      "total_geral_parcial": 3020.7256,
+      "total_geral_parcial": 3021.1856,
       "posicao_oficial": 18,
       "posicao_parcial": 15,
-      "posicao_rodada": 2,
+      "posicao_rodada": 3,
       "variacao": 3,
       "zona_premiacao": false,
       "escalacao": [
@@ -2579,18 +2642,9 @@
           "apelido": "Diógenes",
           "pos": 1,
           "clube": 277,
-          "pts": 4.2,
-          "conta": 4.2,
-          "situacao": "jogando"
-        },
-        {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
+          "pts": 3.2,
+          "conta": 3.2,
+          "situacao": "jogou"
         },
         {
           "id": 107093,
@@ -2602,13 +2656,13 @@
           "situacao": "jogou"
         },
         {
-          "id": 97867,
-          "apelido": "Léo Ortiz",
-          "pos": 3,
-          "clube": 262,
-          "pts": 0.5,
-          "conta": 0.5,
-          "situacao": "jogando"
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
         },
         {
           "id": 78248,
@@ -2620,6 +2674,24 @@
           "situacao": "nao_entrou"
         },
         {
+          "id": 97867,
+          "apelido": "Léo Ortiz",
+          "pos": 3,
+          "clube": 262,
+          "pts": 0.5,
+          "conta": 0.5,
+          "situacao": "jogou"
+        },
+        {
+          "id": 99440,
+          "apelido": "Baralhas",
+          "pos": 4,
+          "clube": 287,
+          "pts": 14.2,
+          "conta": 14.2,
+          "situacao": "jogou"
+        },
+        {
           "id": 68685,
           "apelido": "Alan Patrick",
           "pos": 4,
@@ -2629,22 +2701,23 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 99440,
-          "apelido": "Baralhas",
-          "pos": 4,
-          "clube": 287,
-          "pts": 14.2,
-          "conta": 14.2,
-          "situacao": "jogando"
-        },
-        {
           "id": 63007,
           "apelido": "Neymar",
           "pos": 4,
           "clube": 277,
           "pts": 21.9,
           "conta": 21.9,
-          "situacao": "jogando"
+          "situacao": "jogou"
+        },
+        {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
+          "cap": true
         },
         {
           "id": 98873,
@@ -2653,7 +2726,7 @@
           "clube": 262,
           "pts": 9.7,
           "conta": 9.7,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 118844,
@@ -2665,23 +2738,13 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
-          "clube": 262,
-          "pts": 11.5,
-          "conta": 17.25,
-          "situacao": "jogando",
-          "cap": true
-        },
-        {
           "id": 88963,
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
-          "pts": 5.66,
-          "conta": 5.66,
-          "situacao": "jogando"
+          "pts": 5.92,
+          "conta": 5.92,
+          "situacao": "jogou"
         },
         {
           "id": 103183,
@@ -2708,7 +2771,7 @@
           "apelido": "Vitão",
           "pos": 3,
           "clube": 262,
-          "pts": 0.0,
+          "pts": 1.2,
           "conta": null,
           "situacao": "banco",
           "reserva": true
@@ -2728,185 +2791,7 @@
           "apelido": "Renê",
           "pos": 5,
           "clube": 287,
-          "pts": 9.6,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true,
-          "luxo": true
-        }
-      ]
-    },
-    {
-      "time_id": 4981831,
-      "nome": "Cruzmaltinus",
-      "dono": "Wilson",
-      "escudo": "https://s2-cartola.glbimg.com/721pdFY-BG1uigmxpk_9BquRVfA=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/14/20/25/000922a40d-6f87-4a5d-879d-4588dca8431420260121202025",
-      "pontos_parcial": 48.71,
-      "atletas_jogados": 4,
-      "atletas_total": 12,
-      "total_geral_oficial": 2964.9219,
-      "total_geral_parcial": 3013.6319,
-      "posicao_oficial": 16,
-      "posicao_parcial": 16,
-      "posicao_rodada": 22,
-      "variacao": 0,
-      "zona_premiacao": false,
-      "escalacao": [
-        {
-          "id": 99552,
-          "apelido": "Rossi",
-          "pos": 1,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 106708,
-          "apelido": "Igor Formiga",
-          "pos": 2,
-          "clube": 2305,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 78248,
-          "apelido": "Gustavo Henrique",
-          "pos": 3,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 83528,
-          "apelido": "Léo Pereira",
-          "pos": 3,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogando"
-        },
-        {
-          "id": 68685,
-          "apelido": "Alan Patrick",
-          "pos": 4,
-          "clube": 285,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
-          "clube": 262,
-          "pts": 6.6,
-          "conta": 6.6,
-          "situacao": "jogando"
-        },
-        {
-          "id": 98873,
-          "apelido": "Samuel Lino",
-          "pos": 5,
-          "clube": 262,
-          "pts": 9.7,
-          "conta": 14.55,
-          "situacao": "jogando",
-          "cap": true
-        },
-        {
-          "id": 101960,
-          "apelido": "Vitinho",
-          "pos": 5,
-          "clube": 285,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 118844,
-          "apelido": "Kaio César",
-          "pos": 5,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 88963,
-          "apelido": "Leonardo Jardim",
-          "pos": 6,
-          "clube": 262,
-          "pts": 5.66,
-          "conta": 5.66,
-          "situacao": "jogando"
-        },
-        {
-          "id": 51413,
-          "apelido": "Walter",
-          "pos": 1,
-          "clube": 2305,
-          "pts": null,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true
-        },
-        {
-          "id": 78850,
-          "apelido": "Reinaldo",
-          "pos": 2,
-          "clube": 2305,
-          "pts": null,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true
-        },
-        {
-          "id": 92182,
-          "apelido": "Juninho",
-          "pos": 3,
-          "clube": 285,
-          "pts": null,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true
-        },
-        {
-          "id": 77510,
-          "apelido": "Fred",
-          "pos": 4,
-          "clube": 282,
-          "pts": null,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true
-        },
-        {
-          "id": 138941,
-          "apelido": "Bruno Duarte",
-          "pos": 5,
-          "clube": 267,
-          "pts": null,
+          "pts": 17.3,
           "conta": null,
           "situacao": "banco",
           "reserva": true,
@@ -2919,15 +2804,15 @@
       "nome": "FOX AVENGERS",
       "dono": "Flávio Abreu",
       "escudo": "https://s2-cartola.glbimg.com/-Wj-bLhm62utA4OT1x-VnJYSJHg=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/59/06/28/005d3b3a48-adfa-40f9-99aa-b8b068c94b5920260113200628",
-      "pontos_parcial": 63.71,
+      "pontos_parcial": 72.47,
       "atletas_jogados": 10,
       "atletas_total": 12,
       "total_geral_oficial": 2947.125,
-      "total_geral_parcial": 3010.835,
+      "total_geral_parcial": 3019.595,
       "posicao_oficial": 17,
-      "posicao_parcial": 17,
-      "posicao_rodada": 9,
-      "variacao": 0,
+      "posicao_parcial": 16,
+      "posicao_rodada": 7,
+      "variacao": 1,
       "zona_premiacao": false,
       "escalacao": [
         {
@@ -2937,7 +2822,7 @@
           "clube": 287,
           "pts": -1.7,
           "conta": -1.7,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 107093,
@@ -2958,22 +2843,22 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 83528,
-          "apelido": "Léo Pereira",
-          "pos": 3,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
           "id": 97867,
           "apelido": "Léo Ortiz",
           "pos": 3,
           "clube": 262,
           "pts": 0.5,
           "conta": 0.5,
-          "situacao": "jogando"
+          "situacao": "jogou"
+        },
+        {
+          "id": 83528,
+          "apelido": "Léo Pereira",
+          "pos": 3,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_jogou"
         },
         {
           "id": 105436,
@@ -2982,16 +2867,7 @@
           "clube": 262,
           "pts": 6.6,
           "conta": 6.6,
-          "situacao": "jogando"
-        },
-        {
-          "id": 99440,
-          "apelido": "Baralhas",
-          "pos": 4,
-          "clube": 287,
-          "pts": 14.2,
-          "conta": 14.2,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 87863,
@@ -3000,16 +2876,16 @@
           "clube": 262,
           "pts": 0.5,
           "conta": 0.5,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
-          "clube": 262,
-          "pts": 11.5,
-          "conta": 11.5,
-          "situacao": "jogando"
+          "id": 99440,
+          "apelido": "Baralhas",
+          "pos": 4,
+          "clube": 287,
+          "pts": 14.2,
+          "conta": 14.2,
+          "situacao": "jogou"
         },
         {
           "id": 98873,
@@ -3018,7 +2894,7 @@
           "clube": 262,
           "pts": 9.7,
           "conta": 14.55,
-          "situacao": "jogando",
+          "situacao": "jogou",
           "cap": true
         },
         {
@@ -3026,18 +2902,27 @@
           "apelido": "Renê",
           "pos": 5,
           "clube": 287,
-          "pts": 9.6,
-          "conta": 9.6,
-          "situacao": "jogando"
+          "pts": 17.3,
+          "conta": 17.3,
+          "situacao": "jogou"
+        },
+        {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": 12.3,
+          "conta": 12.3,
+          "situacao": "jogou"
         },
         {
           "id": 88963,
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
-          "pts": 5.66,
-          "conta": 5.66,
-          "situacao": "jogando"
+          "pts": 5.92,
+          "conta": 5.92,
+          "situacao": "jogou"
         },
         {
           "id": 99552,
@@ -3084,6 +2969,184 @@
           "apelido": "Lucas Barbosa",
           "pos": 5,
           "clube": 280,
+          "pts": null,
+          "conta": null,
+          "situacao": "banco",
+          "reserva": true,
+          "luxo": true
+        }
+      ]
+    },
+    {
+      "time_id": 4981831,
+      "nome": "Cruzmaltinus",
+      "dono": "Wilson",
+      "escudo": "https://s2-cartola.glbimg.com/721pdFY-BG1uigmxpk_9BquRVfA=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/14/20/25/000922a40d-6f87-4a5d-879d-4588dca8431420260121202025",
+      "pontos_parcial": 48.97,
+      "atletas_jogados": 4,
+      "atletas_total": 12,
+      "total_geral_oficial": 2964.9219,
+      "total_geral_parcial": 3013.8919,
+      "posicao_oficial": 16,
+      "posicao_parcial": 17,
+      "posicao_rodada": 22,
+      "variacao": -1,
+      "zona_premiacao": false,
+      "escalacao": [
+        {
+          "id": 99552,
+          "apelido": "Rossi",
+          "pos": 1,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_jogou"
+        },
+        {
+          "id": 106708,
+          "apelido": "Igor Formiga",
+          "pos": 2,
+          "clube": 2305,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 78248,
+          "apelido": "Gustavo Henrique",
+          "pos": 3,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 83528,
+          "apelido": "Léo Pereira",
+          "pos": 3,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_jogou"
+        },
+        {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
+        },
+        {
+          "id": 68685,
+          "apelido": "Alan Patrick",
+          "pos": 4,
+          "clube": 285,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
+          "clube": 262,
+          "pts": 6.6,
+          "conta": 6.6,
+          "situacao": "jogou"
+        },
+        {
+          "id": 98873,
+          "apelido": "Samuel Lino",
+          "pos": 5,
+          "clube": 262,
+          "pts": 9.7,
+          "conta": 14.55,
+          "situacao": "jogou",
+          "cap": true
+        },
+        {
+          "id": 101960,
+          "apelido": "Vitinho",
+          "pos": 5,
+          "clube": 285,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 118844,
+          "apelido": "Kaio César",
+          "pos": 5,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 88963,
+          "apelido": "Leonardo Jardim",
+          "pos": 6,
+          "clube": 262,
+          "pts": 5.92,
+          "conta": 5.92,
+          "situacao": "jogou"
+        },
+        {
+          "id": 51413,
+          "apelido": "Walter",
+          "pos": 1,
+          "clube": 2305,
+          "pts": null,
+          "conta": null,
+          "situacao": "banco",
+          "reserva": true
+        },
+        {
+          "id": 78850,
+          "apelido": "Reinaldo",
+          "pos": 2,
+          "clube": 2305,
+          "pts": null,
+          "conta": null,
+          "situacao": "banco",
+          "reserva": true
+        },
+        {
+          "id": 92182,
+          "apelido": "Juninho",
+          "pos": 3,
+          "clube": 285,
+          "pts": null,
+          "conta": null,
+          "situacao": "banco",
+          "reserva": true
+        },
+        {
+          "id": 77510,
+          "apelido": "Fred",
+          "pos": 4,
+          "clube": 282,
+          "pts": null,
+          "conta": null,
+          "situacao": "banco",
+          "reserva": true
+        },
+        {
+          "id": 138941,
+          "apelido": "Bruno Duarte",
+          "pos": 5,
+          "clube": 267,
           "pts": null,
           "conta": null,
           "situacao": "banco",
@@ -3172,15 +3235,6 @@
           "situacao": "jogou"
         },
         {
-          "id": 107231,
-          "apelido": "Danilo",
-          "pos": 4,
-          "clube": 263,
-          "pts": 4.3,
-          "conta": 4.3,
-          "situacao": "jogou"
-        },
-        {
           "id": 109987,
           "apelido": "Medina",
           "pos": 4,
@@ -3199,6 +3253,15 @@
           "situacao": "jogou"
         },
         {
+          "id": 107231,
+          "apelido": "Danilo",
+          "pos": 4,
+          "clube": 263,
+          "pts": 4.3,
+          "conta": 4.3,
+          "situacao": "jogou"
+        },
+        {
           "id": 141400,
           "apelido": "Huguinho",
           "pos": 4,
@@ -3209,6 +3272,15 @@
           "saiu_para": 90588
         },
         {
+          "id": 111831,
+          "apelido": "Matheus Martins",
+          "pos": 5,
+          "clube": 263,
+          "pts": 3.3,
+          "conta": 3.3,
+          "situacao": "jogou"
+        },
+        {
           "id": 84042,
           "apelido": "Tiquinho Soares",
           "pos": 5,
@@ -3217,15 +3289,6 @@
           "conta": 3.6,
           "situacao": "jogou",
           "cap": true
-        },
-        {
-          "id": 111831,
-          "apelido": "Matheus Martins",
-          "pos": 5,
-          "clube": 263,
-          "pts": 3.3,
-          "conta": 3.3,
-          "situacao": "jogou"
         },
         {
           "id": 45125,
@@ -3296,16 +3359,34 @@
       "nome": "Albus SEP Ousado 2",
       "dono": "Luis Didi",
       "escudo": "https://s2-cartola.glbimg.com/d_vnHtp_qbKmHCUrMulMiAeQ4_o=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/40/44/56/0058e7ba94-4328-4914-8c43-71cebf2cc84020260115144456",
-      "pontos_parcial": 67.21,
-      "atletas_jogados": 9,
+      "pontos_parcial": 74.37,
+      "atletas_jogados": 10,
       "atletas_total": 12,
       "total_geral_oficial": 2922.4219,
-      "total_geral_parcial": 2989.6319,
+      "total_geral_parcial": 2996.7919,
       "posicao_oficial": 21,
       "posicao_parcial": 19,
-      "posicao_rodada": 8,
+      "posicao_rodada": 5,
       "variacao": 2,
       "zona_premiacao": false,
+      "substituicoes": [
+        {
+          "tipo": "reserva",
+          "sai": {
+            "atleta_id": 99552,
+            "apelido": "Rossi",
+            "posicao_id": 1,
+            "pontos": 0.0
+          },
+          "entra": {
+            "atleta_id": 103183,
+            "apelido": "Andrew",
+            "posicao_id": 1,
+            "pontos": 4.5
+          },
+          "capitao_herdado": false
+        }
+      ],
       "escalacao": [
         {
           "id": 99552,
@@ -3314,16 +3395,8 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 88393,
-          "apelido": "Ayrton Lucas",
-          "pos": 2,
-          "clube": 262,
-          "pts": 1.3,
-          "conta": 1.3,
-          "situacao": "jogando"
+          "situacao": "substituido",
+          "saiu_para": 103183
         },
         {
           "id": 105531,
@@ -3335,22 +3408,31 @@
           "situacao": "nao_entrou"
         },
         {
+          "id": 88393,
+          "apelido": "Ayrton Lucas",
+          "pos": 2,
+          "clube": 262,
+          "pts": 1.3,
+          "conta": 1.3,
+          "situacao": "jogou"
+        },
+        {
           "id": 97867,
           "apelido": "Léo Ortiz",
           "pos": 3,
           "clube": 262,
           "pts": 0.5,
           "conta": 0.5,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 97900,
           "apelido": "Vitão",
           "pos": 3,
           "clube": 262,
-          "pts": 0.0,
-          "conta": 0.0,
-          "situacao": "jogando"
+          "pts": 1.2,
+          "conta": 1.2,
+          "situacao": "jogou"
         },
         {
           "id": 63007,
@@ -3359,7 +3441,16 @@
           "clube": 277,
           "pts": 21.9,
           "conta": 21.9,
-          "situacao": "jogando"
+          "situacao": "jogou"
+        },
+        {
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
+          "clube": 262,
+          "pts": 6.6,
+          "conta": 6.6,
+          "situacao": "jogou"
         },
         {
           "id": 107231,
@@ -3371,22 +3462,13 @@
           "situacao": "jogou"
         },
         {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
-          "clube": 262,
-          "pts": 6.6,
-          "conta": 6.6,
-          "situacao": "jogando"
-        },
-        {
           "id": 98873,
           "apelido": "Samuel Lino",
           "pos": 5,
           "clube": 262,
           "pts": 9.7,
           "conta": 9.7,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 118844,
@@ -3402,9 +3484,9 @@
           "apelido": "Pedro",
           "pos": 5,
           "clube": 262,
-          "pts": 11.5,
-          "conta": 17.25,
-          "situacao": "jogando",
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
           "cap": true
         },
         {
@@ -3412,9 +3494,9 @@
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
-          "pts": 5.66,
-          "conta": 5.66,
-          "situacao": "jogando"
+          "pts": 5.92,
+          "conta": 5.92,
+          "situacao": "jogou"
         },
         {
           "id": 103183,
@@ -3422,9 +3504,11 @@
           "pos": 1,
           "clube": 262,
           "pts": 4.5,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true
+          "conta": 4.5,
+          "situacao": "entrou",
+          "reserva": true,
+          "entrou_no_lugar": 99552,
+          "tipo_troca": "reserva"
         },
         {
           "id": 99213,
@@ -3461,7 +3545,7 @@
           "apelido": "Renê",
           "pos": 5,
           "clube": 287,
-          "pts": 9.6,
+          "pts": 17.3,
           "conta": null,
           "situacao": "banco",
           "reserva": true,
@@ -3529,7 +3613,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "nao_entrou"
+          "situacao": "nao_jogou"
         },
         {
           "id": 68685,
@@ -3547,7 +3631,7 @@
           "clube": 277,
           "pts": 21.9,
           "conta": 21.9,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 117632,
@@ -3565,7 +3649,7 @@
           "clube": 262,
           "pts": 9.7,
           "conta": 14.55,
-          "situacao": "jogando",
+          "situacao": "jogou",
           "cap": true
         },
         {
@@ -3692,6 +3776,15 @@
           "situacao": "aguardando"
         },
         {
+          "id": 100842,
+          "apelido": "Ruan",
+          "pos": 3,
+          "clube": 282,
+          "pts": null,
+          "conta": null,
+          "situacao": "aguardando"
+        },
+        {
           "id": 78248,
           "apelido": "Gustavo Henrique",
           "pos": 3,
@@ -3701,9 +3794,9 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 100842,
-          "apelido": "Ruan",
-          "pos": 3,
+          "id": 77510,
+          "apelido": "Fred",
+          "pos": 4,
           "clube": 282,
           "pts": null,
           "conta": null,
@@ -3716,16 +3809,7 @@
           "clube": 277,
           "pts": 0.7,
           "conta": 0.7,
-          "situacao": "jogando"
-        },
-        {
-          "id": 77510,
-          "apelido": "Fred",
-          "pos": 4,
-          "clube": 282,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
+          "situacao": "jogou"
         },
         {
           "id": 63007,
@@ -3734,8 +3818,17 @@
           "clube": 277,
           "pts": 21.9,
           "conta": 32.85,
-          "situacao": "jogando",
+          "situacao": "jogou",
           "cap": true
+        },
+        {
+          "id": 100652,
+          "apelido": "Yuri Alberto",
+          "pos": 5,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
         },
         {
           "id": 98909,
@@ -3749,15 +3842,6 @@
         {
           "id": 118844,
           "apelido": "Kaio César",
-          "pos": 5,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 100652,
-          "apelido": "Yuri Alberto",
           "pos": 5,
           "clube": 264,
           "pts": null,
@@ -3831,14 +3915,14 @@
       "nome": "Flagunner20",
       "dono": "Tarek",
       "escudo": "https://s2-cartola.glbimg.com/abHKX6mpOXE9JJcPx5yhsJ8KZKA=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/31/35/52/00cff91b49-33f3-4668-b689-913cb31c083120260120113552",
-      "pontos_parcial": 56.65,
+      "pontos_parcial": 57.85,
       "atletas_jogados": 5,
       "atletas_total": 12,
       "total_geral_oficial": 2820.2656,
-      "total_geral_parcial": 2876.9156,
+      "total_geral_parcial": 2878.1156,
       "posicao_oficial": 22,
       "posicao_parcial": 22,
-      "posicao_rodada": 17,
+      "posicao_rodada": 19,
       "variacao": 0,
       "zona_premiacao": false,
       "escalacao": [
@@ -3885,25 +3969,7 @@
           "clube": 262,
           "pts": 0.5,
           "conta": 0.5,
-          "situacao": "jogando"
-        },
-        {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogando"
-        },
-        {
-          "id": 68685,
-          "apelido": "Alan Patrick",
-          "pos": 4,
-          "clube": 285,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
+          "situacao": "jogou"
         },
         {
           "id": 117632,
@@ -3915,13 +3981,31 @@
           "situacao": "nao_entrou"
         },
         {
+          "id": 68685,
+          "apelido": "Alan Patrick",
+          "pos": 4,
+          "clube": 285,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
+        },
+        {
           "id": 94583,
           "apelido": "Pedro",
           "pos": 5,
           "clube": 262,
-          "pts": 11.5,
-          "conta": 17.25,
-          "situacao": "jogando",
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
           "cap": true
         },
         {
@@ -3931,7 +4015,7 @@
           "clube": 262,
           "pts": 9.7,
           "conta": 9.7,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 118844,
@@ -3996,7 +4080,7 @@
           "apelido": "Renê",
           "pos": 5,
           "clube": 287,
-          "pts": 9.6,
+          "pts": 17.3,
           "conta": null,
           "situacao": "banco",
           "reserva": true,
@@ -4009,14 +4093,14 @@
       "nome": "FLABRASCHER",
       "dono": "Rômulo",
       "escudo": "https://s2-cartola.glbimg.com/WbocnixS2FvHnEBKIE2MShQFzbk=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_3/escudo/a6/33/49/0052c97434-d8cf-448c-b637-b607ea04f9a620260125193349",
-      "pontos_parcial": 63.05,
+      "pontos_parcial": 63.85,
       "atletas_jogados": 6,
       "atletas_total": 12,
       "total_geral_oficial": 2810.3281,
-      "total_geral_parcial": 2873.3781,
+      "total_geral_parcial": 2874.1781,
       "posicao_oficial": 24,
       "posicao_parcial": 23,
-      "posicao_rodada": 11,
+      "posicao_rodada": 13,
       "variacao": 1,
       "zona_premiacao": false,
       "escalacao": [
@@ -4024,6 +4108,15 @@
           "id": 101574,
           "apelido": "Hugo Souza",
           "pos": 1,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 101727,
+          "apelido": "Matheuzinho",
+          "pos": 2,
           "clube": 264,
           "pts": null,
           "conta": null,
@@ -4039,22 +4132,13 @@
           "situacao": "aguardando"
         },
         {
-          "id": 101727,
-          "apelido": "Matheuzinho",
-          "pos": 2,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
           "id": 97867,
           "apelido": "Léo Ortiz",
           "pos": 3,
           "clube": 262,
           "pts": 0.5,
           "conta": 0.5,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 100842,
@@ -4072,7 +4156,7 @@
           "clube": 262,
           "pts": 4.2,
           "conta": 4.2,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 63007,
@@ -4081,7 +4165,7 @@
           "clube": 277,
           "pts": 21.9,
           "conta": 32.85,
-          "situacao": "jogando",
+          "situacao": "jogou",
           "cap": true
         },
         {
@@ -4094,6 +4178,15 @@
           "situacao": "jogou"
         },
         {
+          "id": 98873,
+          "apelido": "Samuel Lino",
+          "pos": 5,
+          "clube": 262,
+          "pts": 9.7,
+          "conta": 9.7,
+          "situacao": "jogou"
+        },
+        {
           "id": 118844,
           "apelido": "Kaio César",
           "pos": 5,
@@ -4103,22 +4196,13 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 98873,
-          "apelido": "Samuel Lino",
-          "pos": 5,
-          "clube": 262,
-          "pts": 9.7,
-          "conta": 9.7,
-          "situacao": "jogando"
-        },
-        {
           "id": 94583,
           "apelido": "Pedro",
           "pos": 5,
           "clube": 262,
-          "pts": 11.5,
-          "conta": 11.5,
-          "situacao": "jogando"
+          "pts": 12.3,
+          "conta": 12.3,
+          "situacao": "jogou"
         },
         {
           "id": 92747,
@@ -4208,6 +4292,15 @@
           "situacao": "nao_entrou"
         },
         {
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
           "id": 96591,
           "apelido": "Renan Lodi",
           "pos": 2,
@@ -4217,9 +4310,9 @@
           "situacao": "aguardando"
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
+          "id": 78248,
+          "apelido": "Gustavo Henrique",
+          "pos": 3,
           "clube": 264,
           "pts": null,
           "conta": null,
@@ -4235,9 +4328,9 @@
           "situacao": "aguardando"
         },
         {
-          "id": 78248,
-          "apelido": "Gustavo Henrique",
-          "pos": 3,
+          "id": 117910,
+          "apelido": "Breno Bidon",
+          "pos": 4,
           "clube": 264,
           "pts": null,
           "conta": null,
@@ -4262,13 +4355,14 @@
           "situacao": "aguardando"
         },
         {
-          "id": 117910,
-          "apelido": "Breno Bidon",
-          "pos": 4,
-          "clube": 264,
+          "id": 116706,
+          "apelido": "Andrés Gómez",
+          "pos": 5,
+          "clube": 267,
           "pts": null,
           "conta": null,
-          "situacao": "nao_entrou"
+          "situacao": "aguardando",
+          "cap": true
         },
         {
           "id": 105563,
@@ -4278,16 +4372,6 @@
           "pts": null,
           "conta": null,
           "situacao": "nao_entrou"
-        },
-        {
-          "id": 116706,
-          "apelido": "Andrés Gómez",
-          "pos": 5,
-          "clube": 267,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando",
-          "cap": true
         },
         {
           "id": 118844,
@@ -4365,14 +4449,14 @@
       "nome": "Lusa Cruzmaltina J.R",
       "dono": "Juninho (Raimundo)",
       "escudo": "https://s2-cartola.glbimg.com/i8cbfAnKhc4rPaGYr8To9UPfIjA=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_3/escudo/5e/20/46/00414f48be-8961-4829-8b16-ab6fa170db5e20260123232046",
-      "pontos_parcial": 70.85,
+      "pontos_parcial": 72.05,
       "atletas_jogados": 6,
       "atletas_total": 12,
       "total_geral_oficial": 2742.7656,
-      "total_geral_parcial": 2813.6156,
+      "total_geral_parcial": 2814.8156,
       "posicao_oficial": 25,
       "posicao_parcial": 25,
-      "posicao_rodada": 5,
+      "posicao_rodada": 8,
       "variacao": 0,
       "zona_premiacao": false,
       "escalacao": [
@@ -4404,15 +4488,6 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 97867,
-          "apelido": "Léo Ortiz",
-          "pos": 3,
-          "clube": 262,
-          "pts": 0.5,
-          "conta": 0.5,
-          "situacao": "jogando"
-        },
-        {
           "id": 78248,
           "apelido": "Gustavo Henrique",
           "pos": 3,
@@ -4420,6 +4495,24 @@
           "pts": null,
           "conta": null,
           "situacao": "nao_entrou"
+        },
+        {
+          "id": 97867,
+          "apelido": "Léo Ortiz",
+          "pos": 3,
+          "clube": 262,
+          "pts": 0.5,
+          "conta": 0.5,
+          "situacao": "jogou"
+        },
+        {
+          "id": 99440,
+          "apelido": "Baralhas",
+          "pos": 4,
+          "clube": 287,
+          "pts": 14.2,
+          "conta": 14.2,
+          "situacao": "jogou"
         },
         {
           "id": 68685,
@@ -4437,25 +4530,16 @@
           "clube": 277,
           "pts": 21.9,
           "conta": 21.9,
-          "situacao": "jogando"
-        },
-        {
-          "id": 99440,
-          "apelido": "Baralhas",
-          "pos": 4,
-          "clube": 287,
-          "pts": 14.2,
-          "conta": 14.2,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 94583,
           "apelido": "Pedro",
           "pos": 5,
           "clube": 262,
-          "pts": 11.5,
-          "conta": 17.25,
-          "situacao": "jogando",
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
           "cap": true
         },
         {
@@ -4465,7 +4549,7 @@
           "clube": 262,
           "pts": 9.7,
           "conta": 9.7,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 118844,
@@ -4543,16 +4627,34 @@
       "nome": "Taiada na Pelada FC",
       "dono": "Samuel",
       "escudo": "https://s2-cartola.glbimg.com/iM4Eudjiuo00Na1PKtKJ4vHOfKM=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_3/escudo/c1/12/27/008d7f6ee6-5dad-49c3-bf94-c708baff20c120260127161227",
-      "pontos_parcial": 63.21,
-      "atletas_jogados": 6,
+      "pontos_parcial": 75.67,
+      "atletas_jogados": 7,
       "atletas_total": 12,
       "total_geral_oficial": 2717.2031,
-      "total_geral_parcial": 2780.4131,
+      "total_geral_parcial": 2792.8731,
       "posicao_oficial": 26,
       "posicao_parcial": 26,
-      "posicao_rodada": 10,
+      "posicao_rodada": 4,
       "variacao": 0,
       "zona_premiacao": false,
+      "substituicoes": [
+        {
+          "tipo": "reserva",
+          "sai": {
+            "atleta_id": 99552,
+            "apelido": "Rossi",
+            "posicao_id": 1,
+            "pontos": 0.0
+          },
+          "entra": {
+            "atleta_id": 103183,
+            "apelido": "Andrew",
+            "posicao_id": 1,
+            "pontos": 4.5
+          },
+          "capitao_herdado": false
+        }
+      ],
       "escalacao": [
         {
           "id": 99552,
@@ -4561,16 +4663,8 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
+          "situacao": "substituido",
+          "saiu_para": 103183
         },
         {
           "id": 96591,
@@ -4582,13 +4676,13 @@
           "situacao": "aguardando"
         },
         {
-          "id": 115537,
-          "apelido": "Marcos Victor",
-          "pos": 3,
-          "clube": 265,
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
+          "clube": 264,
           "pts": null,
           "conta": null,
-          "situacao": "nao_jogou"
+          "situacao": "nao_entrou"
         },
         {
           "id": 130307,
@@ -4600,22 +4694,13 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 84735,
-          "apelido": "Jorginho",
-          "pos": 4,
-          "clube": 262,
-          "pts": 4.9,
-          "conta": 4.9,
-          "situacao": "jogando"
-        },
-        {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogando"
+          "id": 115537,
+          "apelido": "Marcos Victor",
+          "pos": 3,
+          "clube": 265,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_jogou"
         },
         {
           "id": 105436,
@@ -4624,7 +4709,25 @@
           "clube": 262,
           "pts": 6.6,
           "conta": 6.6,
-          "situacao": "jogando"
+          "situacao": "jogou"
+        },
+        {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
+        },
+        {
+          "id": 84735,
+          "apelido": "Jorginho",
+          "pos": 4,
+          "clube": 262,
+          "pts": 4.9,
+          "conta": 4.9,
+          "situacao": "jogou"
         },
         {
           "id": 127871,
@@ -4642,7 +4745,7 @@
           "clube": 262,
           "pts": 9.7,
           "conta": 14.55,
-          "situacao": "jogando",
+          "situacao": "jogou",
           "cap": true
         },
         {
@@ -4650,18 +4753,18 @@
           "apelido": "Renê",
           "pos": 5,
           "clube": 287,
-          "pts": 9.6,
-          "conta": 9.6,
-          "situacao": "jogando"
+          "pts": 17.3,
+          "conta": 17.3,
+          "situacao": "jogou"
         },
         {
           "id": 88963,
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
-          "pts": 5.66,
-          "conta": 5.66,
-          "situacao": "jogando"
+          "pts": 5.92,
+          "conta": 5.92,
+          "situacao": "jogou"
         },
         {
           "id": 103183,
@@ -4669,9 +4772,11 @@
           "pos": 1,
           "clube": 262,
           "pts": 4.5,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true
+          "conta": 4.5,
+          "situacao": "entrou",
+          "reserva": true,
+          "entrou_no_lugar": 99552,
+          "tipo_troca": "reserva"
         },
         {
           "id": 78850,
@@ -4717,197 +4822,19 @@
       ]
     },
     {
-      "time_id": 360448,
-      "nome": "RGiovanella FC",
-      "dono": "Rafael Giovanella",
-      "escudo": "https://s2-cartola.glbimg.com/9PjU3CH82AkF1_-Saf_OHvnPdZY=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/ce/39/39/004a9dd78c-8563-40bb-9ec9-5854e711d8ce20260121093939",
-      "pontos_parcial": 45.75,
-      "atletas_jogados": 4,
-      "atletas_total": 12,
-      "total_geral_oficial": 2692.3438,
-      "total_geral_parcial": 2738.0938,
-      "posicao_oficial": 27,
-      "posicao_parcial": 27,
-      "posicao_rodada": 23,
-      "variacao": 0,
-      "zona_premiacao": false,
-      "escalacao": [
-        {
-          "id": 71631,
-          "apelido": "Weverton",
-          "pos": 1,
-          "clube": 284,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 107093,
-          "apelido": "Luciano Juba",
-          "pos": 2,
-          "clube": 265,
-          "pts": 2.3,
-          "conta": 2.3,
-          "situacao": "jogou"
-        },
-        {
-          "id": 94968,
-          "apelido": "Juninho Capixaba",
-          "pos": 2,
-          "clube": 280,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 83528,
-          "apelido": "Léo Pereira",
-          "pos": 3,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 130307,
-          "apelido": "Wallace",
-          "pos": 3,
-          "clube": 284,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogando"
-        },
-        {
-          "id": 107231,
-          "apelido": "Danilo",
-          "pos": 4,
-          "clube": 263,
-          "pts": 4.3,
-          "conta": 4.3,
-          "situacao": "jogou"
-        },
-        {
-          "id": 124552,
-          "apelido": "Lescano",
-          "pos": 4,
-          "clube": 267,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 112886,
-          "apelido": "Lucas Barbosa",
-          "pos": 5,
-          "clube": 280,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
-          "clube": 262,
-          "pts": 11.5,
-          "conta": 17.25,
-          "situacao": "jogando",
-          "cap": true
-        },
-        {
-          "id": 142004,
-          "apelido": "Amuzu",
-          "pos": 5,
-          "clube": 284,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 41929,
-          "apelido": "Renato Gaúcho",
-          "pos": 6,
-          "clube": 284,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 91101,
-          "apelido": "Ronaldo",
-          "pos": 1,
-          "clube": 265,
-          "pts": 7.3,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true
-        },
-        {
-          "id": 91706,
-          "apelido": "Marlon",
-          "pos": 2,
-          "clube": 284,
-          "pts": null,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true
-        },
-        {
-          "id": 110750,
-          "apelido": "Gustavo Marques",
-          "pos": 3,
-          "clube": 280,
-          "pts": null,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true
-        },
-        {
-          "id": 68685,
-          "apelido": "Alan Patrick",
-          "pos": 4,
-          "clube": 285,
-          "pts": null,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true
-        },
-        {
-          "id": 70360,
-          "apelido": "Eduardo Sasha",
-          "pos": 5,
-          "clube": 280,
-          "pts": null,
-          "conta": null,
-          "situacao": "banco",
-          "reserva": true,
-          "luxo": true
-        }
-      ]
-    },
-    {
       "time_id": 2055,
       "nome": "Tricolor Bahia",
       "dono": "Rodrigo Silva",
       "escudo": "https://s2-cartola.glbimg.com/hW-aGfVOaQdv1seZSdLXrfjWJ_k=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/7b/36/47/007077b85c-1d5c-4bd8-aecc-f7cc4d13037b20260113173647",
-      "pontos_parcial": 59.95,
+      "pontos_parcial": 67.65,
       "atletas_jogados": 5,
       "atletas_total": 12,
       "total_geral_oficial": 2672.9219,
-      "total_geral_parcial": 2732.8719,
+      "total_geral_parcial": 2740.5719,
       "posicao_oficial": 30,
-      "posicao_parcial": 28,
-      "posicao_rodada": 15,
-      "variacao": 2,
+      "posicao_parcial": 27,
+      "posicao_rodada": 11,
+      "variacao": 3,
       "zona_premiacao": false,
       "substituicoes": [
         {
@@ -4958,19 +4885,19 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 130307,
-          "apelido": "Wallace",
+          "id": 78248,
+          "apelido": "Gustavo Henrique",
           "pos": 3,
-          "clube": 284,
+          "clube": 264,
           "pts": null,
           "conta": null,
           "situacao": "nao_entrou"
         },
         {
-          "id": 78248,
-          "apelido": "Gustavo Henrique",
+          "id": 130307,
+          "apelido": "Wallace",
           "pos": 3,
-          "clube": 264,
+          "clube": 284,
           "pts": null,
           "conta": null,
           "situacao": "nao_entrou"
@@ -4982,7 +4909,7 @@
           "clube": 262,
           "pts": 6.6,
           "conta": 6.6,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 63007,
@@ -4991,7 +4918,7 @@
           "clube": 277,
           "pts": 21.9,
           "conta": 21.9,
-          "situacao": "jogando"
+          "situacao": "jogou"
         },
         {
           "id": 68685,
@@ -5003,25 +4930,6 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 98873,
-          "apelido": "Samuel Lino",
-          "pos": 5,
-          "clube": 262,
-          "pts": 9.7,
-          "conta": 14.55,
-          "situacao": "jogando",
-          "cap": true
-        },
-        {
-          "id": 130209,
-          "apelido": "Renê",
-          "pos": 5,
-          "clube": 287,
-          "pts": 9.6,
-          "conta": 9.6,
-          "situacao": "jogando"
-        },
-        {
           "id": 118844,
           "apelido": "Kaio César",
           "pos": 5,
@@ -5029,6 +4937,25 @@
           "pts": null,
           "conta": null,
           "situacao": "nao_entrou"
+        },
+        {
+          "id": 130209,
+          "apelido": "Renê",
+          "pos": 5,
+          "clube": 287,
+          "pts": 17.3,
+          "conta": 17.3,
+          "situacao": "jogou"
+        },
+        {
+          "id": 98873,
+          "apelido": "Samuel Lino",
+          "pos": 5,
+          "clube": 262,
+          "pts": 9.7,
+          "conta": 14.55,
+          "situacao": "jogou",
+          "cap": true
         },
         {
           "id": 39850,
@@ -5095,18 +5022,196 @@
       ]
     },
     {
+      "time_id": 360448,
+      "nome": "RGiovanella FC",
+      "dono": "Rafael Giovanella",
+      "escudo": "https://s2-cartola.glbimg.com/9PjU3CH82AkF1_-Saf_OHvnPdZY=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/ce/39/39/004a9dd78c-8563-40bb-9ec9-5854e711d8ce20260121093939",
+      "pontos_parcial": 46.95,
+      "atletas_jogados": 4,
+      "atletas_total": 12,
+      "total_geral_oficial": 2692.3438,
+      "total_geral_parcial": 2739.2938,
+      "posicao_oficial": 27,
+      "posicao_parcial": 28,
+      "posicao_rodada": 23,
+      "variacao": -1,
+      "zona_premiacao": false,
+      "escalacao": [
+        {
+          "id": 71631,
+          "apelido": "Weverton",
+          "pos": 1,
+          "clube": 284,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 94968,
+          "apelido": "Juninho Capixaba",
+          "pos": 2,
+          "clube": 280,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 107093,
+          "apelido": "Luciano Juba",
+          "pos": 2,
+          "clube": 265,
+          "pts": 2.3,
+          "conta": 2.3,
+          "situacao": "jogou"
+        },
+        {
+          "id": 130307,
+          "apelido": "Wallace",
+          "pos": 3,
+          "clube": 284,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 83528,
+          "apelido": "Léo Pereira",
+          "pos": 3,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_jogou"
+        },
+        {
+          "id": 107231,
+          "apelido": "Danilo",
+          "pos": 4,
+          "clube": 263,
+          "pts": 4.3,
+          "conta": 4.3,
+          "situacao": "jogou"
+        },
+        {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
+        },
+        {
+          "id": 124552,
+          "apelido": "Lescano",
+          "pos": 4,
+          "clube": 267,
+          "pts": null,
+          "conta": null,
+          "situacao": "aguardando"
+        },
+        {
+          "id": 112886,
+          "apelido": "Lucas Barbosa",
+          "pos": 5,
+          "clube": 280,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 142004,
+          "apelido": "Amuzu",
+          "pos": 5,
+          "clube": 284,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
+          "cap": true
+        },
+        {
+          "id": 41929,
+          "apelido": "Renato Gaúcho",
+          "pos": 6,
+          "clube": 284,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 91101,
+          "apelido": "Ronaldo",
+          "pos": 1,
+          "clube": 265,
+          "pts": 7.3,
+          "conta": null,
+          "situacao": "banco",
+          "reserva": true
+        },
+        {
+          "id": 91706,
+          "apelido": "Marlon",
+          "pos": 2,
+          "clube": 284,
+          "pts": null,
+          "conta": null,
+          "situacao": "banco",
+          "reserva": true
+        },
+        {
+          "id": 110750,
+          "apelido": "Gustavo Marques",
+          "pos": 3,
+          "clube": 280,
+          "pts": null,
+          "conta": null,
+          "situacao": "banco",
+          "reserva": true
+        },
+        {
+          "id": 68685,
+          "apelido": "Alan Patrick",
+          "pos": 4,
+          "clube": 285,
+          "pts": null,
+          "conta": null,
+          "situacao": "banco",
+          "reserva": true
+        },
+        {
+          "id": 70360,
+          "apelido": "Eduardo Sasha",
+          "pos": 5,
+          "clube": 280,
+          "pts": null,
+          "conta": null,
+          "situacao": "banco",
+          "reserva": true,
+          "luxo": true
+        }
+      ]
+    },
+    {
       "time_id": 13981183,
       "nome": "FielMetal",
       "dono": "Rafael Candelária",
       "escudo": "https://s2-cartola.glbimg.com/TnD-OSPBMtFzDoxRarR-3FMVNwg=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/8e/13/10/003511f198-80fd-437c-8c85-14cd34f3ff8e20260118151310",
-      "pontos_parcial": 50.6,
+      "pontos_parcial": 58.3,
       "atletas_jogados": 5,
       "atletas_total": 12,
       "total_geral_oficial": 2675.625,
-      "total_geral_parcial": 2726.225,
+      "total_geral_parcial": 2733.925,
       "posicao_oficial": 29,
       "posicao_parcial": 29,
-      "posicao_rodada": 21,
+      "posicao_rodada": 18,
       "variacao": 0,
       "zona_premiacao": false,
       "escalacao": [
@@ -5138,6 +5243,15 @@
           "situacao": "nao_entrou"
         },
         {
+          "id": 78248,
+          "apelido": "Gustavo Henrique",
+          "pos": 3,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
           "id": 141131,
           "apelido": "Vitão",
           "pos": 3,
@@ -5147,13 +5261,22 @@
           "situacao": "aguardando"
         },
         {
-          "id": 78248,
-          "apelido": "Gustavo Henrique",
-          "pos": 3,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
+          "id": 99440,
+          "apelido": "Baralhas",
+          "pos": 4,
+          "clube": 287,
+          "pts": 14.2,
+          "conta": 14.2,
+          "situacao": "jogou"
+        },
+        {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
         },
         {
           "id": 107231,
@@ -5165,24 +5288,6 @@
           "situacao": "jogou"
         },
         {
-          "id": 99440,
-          "apelido": "Baralhas",
-          "pos": 4,
-          "clube": 287,
-          "pts": 14.2,
-          "conta": 14.2,
-          "situacao": "jogando"
-        },
-        {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogando"
-        },
-        {
           "id": 98909,
           "apelido": "Cuello",
           "pos": 5,
@@ -5190,15 +5295,6 @@
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
-        },
-        {
-          "id": 130209,
-          "apelido": "Renê",
-          "pos": 5,
-          "clube": 287,
-          "pts": 9.6,
-          "conta": 9.6,
-          "situacao": "jogando"
         },
         {
           "id": 118844,
@@ -5209,6 +5305,15 @@
           "conta": null,
           "situacao": "nao_entrou",
           "cap": true
+        },
+        {
+          "id": 130209,
+          "apelido": "Renê",
+          "pos": 5,
+          "clube": 287,
+          "pts": 17.3,
+          "conta": 17.3,
+          "situacao": "jogou"
         },
         {
           "id": 86787,
@@ -5334,13 +5439,13 @@
           "situacao": "jogou"
         },
         {
-          "id": 99520,
-          "apelido": "Ziyech",
+          "id": 107231,
+          "apelido": "Danilo",
           "pos": 4,
           "clube": 263,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_jogou"
+          "pts": 4.3,
+          "conta": 4.3,
+          "situacao": "jogou"
         },
         {
           "id": 63289,
@@ -5352,13 +5457,13 @@
           "situacao": "jogou"
         },
         {
-          "id": 107231,
-          "apelido": "Danilo",
+          "id": 99520,
+          "apelido": "Ziyech",
           "pos": 4,
           "clube": 263,
-          "pts": 4.3,
-          "conta": 4.3,
-          "situacao": "jogou"
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_jogou"
         },
         {
           "id": 92171,
@@ -5370,6 +5475,15 @@
           "situacao": "jogou"
         },
         {
+          "id": 111831,
+          "apelido": "Matheus Martins",
+          "pos": 5,
+          "clube": 263,
+          "pts": 3.3,
+          "conta": 3.3,
+          "situacao": "jogou"
+        },
+        {
           "id": 84042,
           "apelido": "Tiquinho Soares",
           "pos": 5,
@@ -5378,15 +5492,6 @@
           "conta": 3.6,
           "situacao": "jogou",
           "cap": true
-        },
-        {
-          "id": 111831,
-          "apelido": "Matheus Martins",
-          "pos": 5,
-          "clube": 263,
-          "pts": 3.3,
-          "conta": 3.3,
-          "situacao": "jogou"
         },
         {
           "id": 45125,
@@ -5476,15 +5581,6 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 106708,
-          "apelido": "Igor Formiga",
-          "pos": 2,
-          "clube": 2305,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
           "id": 97899,
           "apelido": "Matheus Bahia",
           "pos": 2,
@@ -5494,9 +5590,9 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 97460,
-          "apelido": "João Victor",
-          "pos": 3,
+          "id": 106708,
+          "apelido": "Igor Formiga",
+          "pos": 2,
           "clube": 2305,
           "pts": null,
           "conta": null,
@@ -5512,10 +5608,10 @@
           "situacao": "nao_entrou"
         },
         {
-          "id": 117632,
-          "apelido": "Garro",
-          "pos": 4,
-          "clube": 264,
+          "id": 97460,
+          "apelido": "João Victor",
+          "pos": 3,
+          "clube": 2305,
           "pts": null,
           "conta": null,
           "situacao": "nao_entrou"
@@ -5539,10 +5635,28 @@
           "situacao": "jogou"
         },
         {
+          "id": 117632,
+          "apelido": "Garro",
+          "pos": 4,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
           "id": 101960,
           "apelido": "Vitinho",
           "pos": 5,
           "clube": 285,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 118844,
+          "apelido": "Kaio César",
+          "pos": 5,
+          "clube": 264,
           "pts": null,
           "conta": null,
           "situacao": "nao_entrou"
@@ -5556,15 +5670,6 @@
           "conta": null,
           "situacao": "nao_entrou",
           "cap": true
-        },
-        {
-          "id": 118844,
-          "apelido": "Kaio César",
-          "pos": 5,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
         },
         {
           "id": 86787,
@@ -5633,11 +5738,11 @@
       "nome": "Time do Cuné",
       "dono": "Cuné",
       "escudo": "https://s2-cartola.glbimg.com/PKUhydSaIxHTyNIAlJzMj9tAObU=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_3/escudo/16/31/45/00feab9a1f-2813-4049-8cfb-c1ac22d92b1620260124183145",
-      "pontos_parcial": 12.0,
+      "pontos_parcial": 12.8,
       "atletas_jogados": 2,
       "atletas_total": 12,
       "total_geral_oficial": 2314.625,
-      "total_geral_parcial": 2326.625,
+      "total_geral_parcial": 2327.425,
       "posicao_oficial": 32,
       "posicao_parcial": 32,
       "posicao_rodada": 31,
@@ -5694,6 +5799,15 @@
           "jogo_invalido": true
         },
         {
+          "id": 87863,
+          "apelido": "Arrascaeta",
+          "pos": 4,
+          "clube": 262,
+          "pts": 0.5,
+          "conta": 0.5,
+          "situacao": "jogou"
+        },
+        {
           "id": 96610,
           "apelido": "Matheus Pereira",
           "pos": 4,
@@ -5702,15 +5816,6 @@
           "conta": null,
           "situacao": "nao_valido",
           "jogo_invalido": true
-        },
-        {
-          "id": 87863,
-          "apelido": "Arrascaeta",
-          "pos": 4,
-          "clube": 262,
-          "pts": 0.5,
-          "conta": 0.5,
-          "situacao": "jogando"
         },
         {
           "id": 141160,
@@ -5723,24 +5828,13 @@
           "jogo_invalido": true
         },
         {
-          "id": 103445,
-          "apelido": "Kaio Jorge",
-          "pos": 5,
-          "clube": 283,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_valido",
-          "cap": true,
-          "jogo_invalido": true
-        },
-        {
           "id": 94583,
           "apelido": "Pedro",
           "pos": 5,
           "clube": 262,
-          "pts": 11.5,
-          "conta": 11.5,
-          "situacao": "jogando"
+          "pts": 12.3,
+          "conta": 12.3,
+          "situacao": "jogou"
         },
         {
           "id": 116706,
@@ -5750,6 +5844,17 @@
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
+        },
+        {
+          "id": 103445,
+          "apelido": "Kaio Jorge",
+          "pos": 5,
+          "clube": 283,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_valido",
+          "cap": true,
+          "jogo_invalido": true
         },
         {
           "id": 127273,
@@ -5810,6 +5915,15 @@
           "jogo_invalido": true
         },
         {
+          "id": 130307,
+          "apelido": "Wallace",
+          "pos": 3,
+          "clube": 284,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
           "id": 71684,
           "apelido": "Gustavo Gómez",
           "pos": 3,
@@ -5820,17 +5934,8 @@
           "jogo_invalido": true
         },
         {
-          "id": 130307,
-          "apelido": "Wallace",
-          "pos": 3,
-          "clube": 284,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
-        },
-        {
-          "id": 89274,
-          "apelido": "Andreas Pereira",
+          "id": 105647,
+          "apelido": "Maurício",
           "pos": 4,
           "clube": 275,
           "pts": null,
@@ -5839,8 +5944,8 @@
           "jogo_invalido": true
         },
         {
-          "id": 105647,
-          "apelido": "Maurício",
+          "id": 89274,
+          "apelido": "Andreas Pereira",
           "pos": 4,
           "clube": 275,
           "pts": null,
@@ -5859,6 +5964,15 @@
           "jogo_invalido": true
         },
         {
+          "id": 143193,
+          "apelido": "Viveros",
+          "pos": 5,
+          "clube": 293,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
           "id": 113103,
           "apelido": "Flaco López",
           "pos": 5,
@@ -5868,15 +5982,6 @@
           "situacao": "nao_valido",
           "cap": true,
           "jogo_invalido": true
-        },
-        {
-          "id": 143193,
-          "apelido": "Viveros",
-          "pos": 5,
-          "clube": 293,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_entrou"
         },
         {
           "id": 114802,
@@ -5964,13 +6069,13 @@
           "jogo_invalido": true
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
+          "id": 98517,
+          "apelido": "Jean Lucas",
           "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogando"
+          "clube": 265,
+          "pts": 2.0,
+          "conta": 2.0,
+          "situacao": "jogou"
         },
         {
           "id": 107231,
@@ -5983,12 +6088,12 @@
           "cap": true
         },
         {
-          "id": 98517,
-          "apelido": "Jean Lucas",
+          "id": 63007,
+          "apelido": "Neymar",
           "pos": 4,
-          "clube": 265,
-          "pts": 2.0,
-          "conta": 2.0,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
           "situacao": "jogou"
         },
         {
@@ -6095,15 +6200,6 @@
           "jogo_invalido": true
         },
         {
-          "id": 142279,
-          "apelido": "Nuno Moreira",
-          "pos": 4,
-          "clube": 267,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 93790,
           "apelido": "Marlon Freitas",
           "pos": 4,
@@ -6112,6 +6208,15 @@
           "conta": null,
           "situacao": "nao_valido",
           "jogo_invalido": true
+        },
+        {
+          "id": 142279,
+          "apelido": "Nuno Moreira",
+          "pos": 4,
+          "clube": 267,
+          "pts": null,
+          "conta": null,
+          "situacao": "aguardando"
         },
         {
           "id": 71123,
