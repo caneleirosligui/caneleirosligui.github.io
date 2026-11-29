@@ -3,32 +3,98 @@ name: Atualizar pontuações da liga
 on:
   workflow_dispatch:
   schedule:
-    # A cada 10 minutos; o script só publica quando há jogo ou resultado novo.
+    # A cada 10 minutos. O GitHub costuma atrasar muito esse agendamento neste
+    # repositório; por isso, com jogo rolando, o job fica em loop de 10 em 10 min.
     - cron: "*/10 * * * *"
 
 permissions:
   contents: write
 
+concurrency:
+  group: atualizar-liga
+  cancel-in-progress: false
+
 jobs:
   atualizar:
     runs-on: ubuntu-latest
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Instalar dependências
         run: pip install -r scripts/requirements.txt
-      - name: Buscar API e gerar JSONs
-        run: python scripts/compute.py --fetch
-      - name: Publicar data/
+      - name: Atualizar enquanto houver jogo
+        env:
+          TZ: America/Sao_Paulo
         run: |
+          set -u
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          if git diff --staged --quiet; then
-            echo "Sem mudanças"
-          else
+          # Folga antes do limite de 6h do runner.
+          limite=$((SECONDS + 320 * 60))
+
+          deve_continuar() {
+            local out="$1"
+            local hoje
+            hoje="$(date +%Y-%m-%d)"
+            if grep -q "modo=parciais" "$out"; then
+              return 0
+            fi
+            if grep -q "modo=consolidar" "$out"; then
+              return 0
+            fi
+            # Fora da janela, mas ainda tem jogo hoje: espera o próximo.
+            if grep -o "próxima=[^·]*" "$out" | grep -q "$hoje"; then
+              return 0
+            fi
+            return 1
+          }
+
+          publicar() {
+            git add data
+            if git diff --staged --quiet; then
+              echo "Sem mudanças"
+              return 0
+            fi
             git commit -m "Atualiza pontuações da Caneleiros Ligui"
-            git push
-          fi
+            for i in 1 2 3; do
+              if git pull --rebase --autostash origin main && git push origin HEAD:main; then
+                return 0
+              fi
+              echo "push falhou (tentativa $i); tentando de novo"
+              sleep 5
+            done
+            echo "não conseguiu publicar esta rodada do loop" >&2
+            return 1
+          }
+
+          while true; do
+            git fetch origin main
+            git checkout -B main origin/main
+            out="$(mktemp)"
+            if ! python scripts/compute.py --fetch > "$out" 2>&1; then
+              cat "$out" >&2
+              echo "compute.py falhou" >&2
+              modo_falha=1
+            else
+              modo_falha=0
+              cat "$out"
+            fi
+            if [ "$modo_falha" -eq 0 ]; then
+              publicar || true
+            fi
+            if [ "$SECONDS" -ge "$limite" ]; then
+              echo "tempo do job esgotado; o próximo agendamento continua"
+              break
+            fi
+            if [ "$modo_falha" -eq 0 ] && ! deve_continuar "$out"; then
+              echo "fora da janela de jogos e sem próximo jogo hoje; encerrando"
+              break
+            fi
+            echo "aguardando 10 minutos"
+            sleep 600
+          done
