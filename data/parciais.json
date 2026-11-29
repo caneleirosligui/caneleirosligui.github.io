@@ -4,7 +4,7 @@
   "status_mercado_nome": "fechado",
   "bola_rolando": false,
   "em_andamento": true,
-  "atualizado_em": "2026-11-29T09:44:50-03:00",
+  "atualizado_em": "2026-11-29T15:12:06-03:00",
   "intervalo_atualizacao_minutos": 10,
   "capitao_fator": 1.5,
   "ultima_rodada_encerrada": 36,
@@ -12,12 +12,12 @@
   "atletas_pontuados": 52,
   "jogos": {
     "encerrados": 1,
-    "em_andamento": 0,
-    "a_jogar": 6,
+    "em_andamento": 2,
+    "a_jogar": 4,
     "nao_validos": 3,
     "total": 10
   },
-  "texto_jogos": "Jogos da rodada: 1 encerrado, 6 a jogar. 3 jogos não válidos nesta rodada.",
+  "texto_jogos": "Jogos da rodada: 1 encerrado, 2 em andamento, 4 a jogar. 3 jogos não válidos nesta rodada.",
   "mensagem": "Rodada 37 em andamento.",
   "times": [
     {
@@ -79,7 +79,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 105436,
@@ -88,7 +88,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 68685,
@@ -106,7 +106,7 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 94583,
@@ -115,7 +115,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
+          "situacao": "nao_entrou",
           "cap": true
         },
         {
@@ -125,7 +125,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 118844,
@@ -143,7 +143,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 124264,
@@ -242,19 +242,19 @@
           "situacao": "aguardando"
         },
         {
-          "id": 78248,
-          "apelido": "Gustavo Henrique",
-          "pos": 3,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 97867,
           "apelido": "Léo Ortiz",
           "pos": 3,
           "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 78248,
+          "apelido": "Gustavo Henrique",
+          "pos": 3,
+          "clube": 264,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -266,7 +266,7 @@
           "clube": 287,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 68685,
@@ -284,7 +284,25 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 98873,
+          "apelido": "Samuel Lino",
+          "pos": 5,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
         },
         {
           "id": 118844,
@@ -297,31 +315,13 @@
           "cap": true
         },
         {
-          "id": 98873,
-          "apelido": "Samuel Lino",
-          "pos": 5,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 88963,
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 124264,
@@ -464,7 +464,16 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
         },
         {
           "id": 68685,
@@ -476,22 +485,13 @@
           "situacao": "aguardando"
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 94583,
           "apelido": "Pedro",
           "pos": 5,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
+          "situacao": "nao_entrou",
           "cap": true
         },
         {
@@ -501,7 +501,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 101960,
@@ -519,7 +519,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 91101,
@@ -603,15 +603,6 @@
           "jogo_invalido": true
         },
         {
-          "id": 96591,
-          "apelido": "Renan Lodi",
-          "pos": 2,
-          "clube": 282,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 105531,
           "apelido": "Matheus Bidu",
           "pos": 2,
@@ -621,10 +612,10 @@
           "situacao": "aguardando"
         },
         {
-          "id": 92182,
-          "apelido": "Juninho",
-          "pos": 3,
-          "clube": 285,
+          "id": 96591,
+          "apelido": "Renan Lodi",
+          "pos": 2,
+          "clube": 282,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -639,10 +630,10 @@
           "situacao": "aguardando"
         },
         {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
-          "clube": 262,
+          "id": 92182,
+          "apelido": "Juninho",
+          "pos": 3,
+          "clube": 285,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -663,16 +654,16 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 83257,
@@ -681,7 +672,7 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 118844,
@@ -692,6 +683,15 @@
           "conta": null,
           "situacao": "aguardando",
           "cap": true
+        },
+        {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
         },
         {
           "id": 87211,
@@ -778,6 +778,15 @@
           "clube": 262,
           "pts": null,
           "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
           "situacao": "aguardando"
         },
         {
@@ -790,9 +799,9 @@
           "situacao": "aguardando"
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
+          "id": 78248,
+          "apelido": "Gustavo Henrique",
+          "pos": 3,
           "clube": 264,
           "pts": null,
           "conta": null,
@@ -808,19 +817,10 @@
           "situacao": "aguardando"
         },
         {
-          "id": 78248,
-          "apelido": "Gustavo Henrique",
-          "pos": 3,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 105436,
-          "apelido": "Carrascal",
+          "id": 68685,
+          "apelido": "Alan Patrick",
           "pos": 4,
-          "clube": 262,
+          "clube": 285,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -832,13 +832,31 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
-          "id": 68685,
-          "apelido": "Alan Patrick",
+          "id": 105436,
+          "apelido": "Carrascal",
           "pos": 4,
-          "clube": 285,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 98873,
+          "apelido": "Samuel Lino",
+          "pos": 5,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 118844,
+          "apelido": "Kaio César",
+          "pos": 5,
+          "clube": 264,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -850,26 +868,8 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
+          "situacao": "nao_entrou",
           "cap": true
-        },
-        {
-          "id": 98873,
-          "apelido": "Samuel Lino",
-          "pos": 5,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 118844,
-          "apelido": "Kaio César",
-          "pos": 5,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
         },
         {
           "id": 86787,
@@ -959,19 +959,19 @@
           "situacao": "aguardando"
         },
         {
-          "id": 106708,
-          "apelido": "Igor Formiga",
+          "id": 105531,
+          "apelido": "Matheus Bidu",
           "pos": 2,
-          "clube": 2305,
+          "clube": 264,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
+          "id": 106708,
+          "apelido": "Igor Formiga",
           "pos": 2,
-          "clube": 264,
+          "clube": 2305,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -992,6 +992,24 @@
           "clube": 262,
           "pts": null,
           "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 68685,
+          "apelido": "Alan Patrick",
+          "pos": 4,
+          "clube": 285,
+          "pts": null,
+          "conta": null,
           "situacao": "aguardando"
         },
         {
@@ -1004,41 +1022,13 @@
           "situacao": "jogou"
         },
         {
-          "id": 68685,
-          "apelido": "Alan Patrick",
-          "pos": 4,
-          "clube": 285,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando",
-          "cap": true
-        },
-        {
           "id": 98873,
           "apelido": "Samuel Lino",
           "pos": 5,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 101960,
@@ -1050,13 +1040,23 @@
           "situacao": "aguardando"
         },
         {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou",
+          "cap": true
+        },
+        {
           "id": 88963,
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 72018,
@@ -1170,25 +1170,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 94930,
@@ -1197,26 +1179,25 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
-          "cap": true
-        },
-        {
-          "id": 98873,
-          "apelido": "Samuel Lino",
-          "pos": 5,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 118844,
@@ -1228,13 +1209,32 @@
           "situacao": "aguardando"
         },
         {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou",
+          "cap": true
+        },
+        {
+          "id": 98873,
+          "apelido": "Samuel Lino",
+          "pos": 5,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
           "id": 88963,
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 98333,
@@ -1312,7 +1312,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 96870,
@@ -1321,7 +1321,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 88393,
@@ -1330,7 +1330,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 97867,
@@ -1339,7 +1339,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 97900,
@@ -1348,7 +1348,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 105436,
@@ -1357,7 +1357,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 63007,
@@ -1366,7 +1366,7 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 87863,
@@ -1375,7 +1375,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 94583,
@@ -1384,7 +1384,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
+          "situacao": "nao_entrou",
           "cap": true
         },
         {
@@ -1394,7 +1394,7 @@
           "clube": 287,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 98873,
@@ -1403,7 +1403,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 88963,
@@ -1412,7 +1412,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 103183,
@@ -1493,15 +1493,6 @@
           "situacao": "aguardando"
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 101727,
           "apelido": "Matheuzinho",
           "pos": 2,
@@ -1511,9 +1502,9 @@
           "situacao": "aguardando"
         },
         {
-          "id": 78248,
-          "apelido": "Gustavo Henrique",
-          "pos": 3,
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
           "clube": 264,
           "pts": null,
           "conta": null,
@@ -1529,19 +1520,10 @@
           "situacao": "aguardando"
         },
         {
-          "id": 68685,
-          "apelido": "Alan Patrick",
-          "pos": 4,
-          "clube": 285,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
+          "id": 78248,
+          "apelido": "Gustavo Henrique",
+          "pos": 3,
+          "clube": 264,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -1556,14 +1538,22 @@
           "situacao": "jogou"
         },
         {
-          "id": 118844,
-          "apelido": "Kaio César",
-          "pos": 5,
-          "clube": 264,
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
-          "cap": true
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 68685,
+          "apelido": "Alan Patrick",
+          "pos": 4,
+          "clube": 285,
+          "pts": null,
+          "conta": null,
+          "situacao": "aguardando"
         },
         {
           "id": 100652,
@@ -1581,7 +1571,17 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 118844,
+          "apelido": "Kaio César",
+          "pos": 5,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "aguardando",
+          "cap": true
         },
         {
           "id": 86787,
@@ -1689,28 +1689,19 @@
           "situacao": "aguardando"
         },
         {
-          "id": 78248,
-          "apelido": "Gustavo Henrique",
-          "pos": 3,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 97867,
           "apelido": "Léo Ortiz",
           "pos": 3,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
-          "clube": 262,
+          "id": 78248,
+          "apelido": "Gustavo Henrique",
+          "pos": 3,
+          "clube": 264,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -1722,7 +1713,7 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 68685,
@@ -1734,14 +1725,13 @@
           "situacao": "aguardando"
         },
         {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
-          "cap": true
+          "situacao": "nao_entrou"
         },
         {
           "id": 101960,
@@ -1762,13 +1752,23 @@
           "situacao": "aguardando"
         },
         {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou",
+          "cap": true
+        },
+        {
           "id": 88963,
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 99552,
@@ -1894,7 +1894,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 97867,
@@ -1903,16 +1903,16 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
-          "id": 105436,
-          "apelido": "Carrascal",
+          "id": 63007,
+          "apelido": "Neymar",
           "pos": 4,
-          "clube": 262,
+          "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 68685,
@@ -1924,13 +1924,13 @@
           "situacao": "aguardando"
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
+          "id": 105436,
+          "apelido": "Carrascal",
           "pos": 4,
-          "clube": 277,
+          "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 94583,
@@ -1939,7 +1939,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
+          "situacao": "nao_entrou",
           "cap": true
         },
         {
@@ -1949,7 +1949,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 118844,
@@ -1967,7 +1967,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 91101,
@@ -2050,15 +2050,6 @@
           "situacao": "aguardando"
         },
         {
-          "id": 99213,
-          "apelido": "Puma Rodríguez",
-          "pos": 2,
-          "clube": 267,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 105531,
           "apelido": "Matheus Bidu",
           "pos": 2,
@@ -2068,10 +2059,10 @@
           "situacao": "aguardando"
         },
         {
-          "id": 78248,
-          "apelido": "Gustavo Henrique",
-          "pos": 3,
-          "clube": 264,
+          "id": 99213,
+          "apelido": "Puma Rodríguez",
+          "pos": 2,
+          "clube": 267,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -2083,22 +2074,13 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
-          "clube": 262,
+          "id": 78248,
+          "apelido": "Gustavo Henrique",
+          "pos": 3,
+          "clube": 264,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -2113,23 +2095,31 @@
           "situacao": "aguardando"
         },
         {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
           "id": 98873,
           "apelido": "Samuel Lino",
           "pos": 5,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando",
-          "cap": true
+          "situacao": "nao_entrou"
         },
         {
           "id": 130209,
@@ -2138,7 +2128,17 @@
           "clube": 287,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou",
+          "cap": true
         },
         {
           "id": 88963,
@@ -2147,7 +2147,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 91101,
@@ -2225,7 +2225,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 101727,
@@ -2261,7 +2261,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 105436,
@@ -2270,16 +2270,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 68685,
@@ -2291,13 +2282,22 @@
           "situacao": "aguardando"
         },
         {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
           "id": 94583,
           "apelido": "Pedro",
           "pos": 5,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
+          "situacao": "nao_entrou",
           "cap": true
         },
         {
@@ -2307,7 +2307,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 118844,
@@ -2424,6 +2424,15 @@
           "situacao": "jogou"
         },
         {
+          "id": 91158,
+          "apelido": "Kaio",
+          "pos": 3,
+          "clube": 263,
+          "pts": 2.0,
+          "conta": 2.0,
+          "situacao": "jogou"
+        },
+        {
           "id": 111412,
           "apelido": "Arthur Chaves",
           "pos": 3,
@@ -2433,12 +2442,12 @@
           "situacao": "jogou"
         },
         {
-          "id": 91158,
-          "apelido": "Kaio",
-          "pos": 3,
+          "id": 141400,
+          "apelido": "Huguinho",
+          "pos": 4,
           "clube": 263,
-          "pts": 2.0,
-          "conta": 2.0,
+          "pts": -0.6,
+          "conta": -0.6,
           "situacao": "jogou"
         },
         {
@@ -2469,12 +2478,12 @@
           "situacao": "jogou"
         },
         {
-          "id": 141400,
-          "apelido": "Huguinho",
-          "pos": 4,
+          "id": 111831,
+          "apelido": "Matheus Martins",
+          "pos": 5,
           "clube": 263,
-          "pts": -0.6,
-          "conta": -0.6,
+          "pts": 3.3,
+          "conta": 3.3,
           "situacao": "jogou"
         },
         {
@@ -2486,15 +2495,6 @@
           "conta": 3.6,
           "situacao": "jogou",
           "cap": true
-        },
-        {
-          "id": 111831,
-          "apelido": "Matheus Martins",
-          "pos": 5,
-          "clube": 263,
-          "pts": 3.3,
-          "conta": 3.3,
-          "situacao": "jogou"
         },
         {
           "id": 45125,
@@ -2608,7 +2608,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 83528,
@@ -2617,16 +2617,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 94930,
-          "apelido": "Lucas Paquetá",
-          "pos": 4,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 63007,
@@ -2635,7 +2626,16 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 94930,
+          "apelido": "Lucas Paquetá",
+          "pos": 4,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
         },
         {
           "id": 105436,
@@ -2644,7 +2644,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 118844,
@@ -2671,7 +2671,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
+          "situacao": "nao_entrou",
           "cap": true
         },
         {
@@ -2681,7 +2681,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 101574,
@@ -2759,16 +2759,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 106708,
-          "apelido": "Igor Formiga",
-          "pos": 2,
-          "clube": 2305,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 105531,
@@ -2780,10 +2771,10 @@
           "situacao": "aguardando"
         },
         {
-          "id": 83528,
-          "apelido": "Léo Pereira",
-          "pos": 3,
-          "clube": 262,
+          "id": 106708,
+          "apelido": "Igor Formiga",
+          "pos": 2,
+          "clube": 2305,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -2798,13 +2789,13 @@
           "situacao": "aguardando"
         },
         {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
+          "id": 83528,
+          "apelido": "Léo Pereira",
+          "pos": 3,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 63007,
@@ -2813,7 +2804,7 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 68685,
@@ -2823,6 +2814,15 @@
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
+        },
+        {
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
         },
         {
           "id": 101960,
@@ -2840,7 +2840,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
+          "situacao": "nao_entrou",
           "cap": true
         },
         {
@@ -2859,7 +2859,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 51413,
@@ -2937,16 +2937,7 @@
           "clube": 287,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 107093,
@@ -2958,13 +2949,22 @@
           "situacao": "jogou"
         },
         {
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "aguardando"
+        },
+        {
           "id": 83528,
           "apelido": "Léo Pereira",
           "pos": 3,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 97867,
@@ -2973,25 +2973,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 99440,
-          "apelido": "Baralhas",
-          "pos": 4,
-          "clube": 287,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 87863,
-          "apelido": "Arrascaeta",
-          "pos": 4,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 105436,
@@ -3000,7 +2982,25 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 87863,
+          "apelido": "Arrascaeta",
+          "pos": 4,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 99440,
+          "apelido": "Baralhas",
+          "pos": 4,
+          "clube": 287,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
         },
         {
           "id": 94583,
@@ -3009,7 +3009,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 98873,
@@ -3018,7 +3018,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
+          "situacao": "nao_entrou",
           "cap": true
         },
         {
@@ -3028,7 +3028,7 @@
           "clube": 287,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 88963,
@@ -3037,7 +3037,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 99552,
@@ -3115,7 +3115,7 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 105531,
@@ -3142,7 +3142,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 78248,
@@ -3160,7 +3160,7 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 99440,
@@ -3169,7 +3169,7 @@
           "clube": 287,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 68685,
@@ -3187,7 +3187,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 118844,
@@ -3205,7 +3205,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
+          "situacao": "nao_entrou",
           "cap": true
         },
         {
@@ -3215,7 +3215,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 103183,
@@ -3330,7 +3330,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 63007,
@@ -3339,7 +3339,7 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 68685,
@@ -3360,19 +3360,19 @@
           "situacao": "aguardando"
         },
         {
-          "id": 118844,
-          "apelido": "Kaio César",
+          "id": 98909,
+          "apelido": "Cuello",
           "pos": 5,
-          "clube": 264,
+          "clube": 282,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
         },
         {
-          "id": 98909,
-          "apelido": "Cuello",
+          "id": 118844,
+          "apelido": "Kaio César",
           "pos": 5,
-          "clube": 282,
+          "clube": 264,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -3384,7 +3384,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
+          "situacao": "nao_entrou",
           "cap": true
         },
         {
@@ -3517,7 +3517,7 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 77510,
@@ -3535,7 +3535,7 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
+          "situacao": "nao_entrou",
           "cap": true
         },
         {
@@ -3650,7 +3650,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 105531,
@@ -3668,7 +3668,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 97867,
@@ -3677,7 +3677,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 97900,
@@ -3686,7 +3686,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 63007,
@@ -3695,7 +3695,7 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 107231,
@@ -3713,16 +3713,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 98873,
-          "apelido": "Samuel Lino",
-          "pos": 5,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 118844,
@@ -3734,13 +3725,22 @@
           "situacao": "aguardando"
         },
         {
+          "id": 98873,
+          "apelido": "Samuel Lino",
+          "pos": 5,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
           "id": 94583,
           "apelido": "Pedro",
           "pos": 5,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
+          "situacao": "nao_entrou",
           "cap": true
         },
         {
@@ -3750,7 +3750,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 103183,
@@ -3855,13 +3855,31 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 92182,
           "apelido": "Juninho",
           "pos": 3,
           "clube": 285,
+          "pts": null,
+          "conta": null,
+          "situacao": "aguardando"
+        },
+        {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 117632,
+          "apelido": "Garro",
+          "pos": 4,
+          "clube": 264,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -3876,22 +3894,13 @@
           "situacao": "aguardando"
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
+          "id": 98873,
+          "apelido": "Samuel Lino",
+          "pos": 5,
+          "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 117632,
-          "apelido": "Garro",
-          "pos": 4,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 118844,
@@ -3903,22 +3912,13 @@
           "situacao": "aguardando"
         },
         {
-          "id": 98873,
-          "apelido": "Samuel Lino",
-          "pos": 5,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 94583,
           "apelido": "Pedro",
           "pos": 5,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
+          "situacao": "nao_entrou",
           "cap": true
         },
         {
@@ -4072,6 +4072,15 @@
           "situacao": "aguardando"
         },
         {
+          "id": 118844,
+          "apelido": "Kaio César",
+          "pos": 5,
+          "clube": 264,
+          "pts": null,
+          "conta": null,
+          "situacao": "aguardando"
+        },
+        {
           "id": 116706,
           "apelido": "Andrés Gómez",
           "pos": 5,
@@ -4086,15 +4095,6 @@
           "apelido": "Carlos Vinícius",
           "pos": 5,
           "clube": 284,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 118844,
-          "apelido": "Kaio César",
-          "pos": 5,
-          "clube": 264,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -4205,15 +4205,6 @@
           "situacao": "aguardando"
         },
         {
-          "id": 97867,
-          "apelido": "Léo Ortiz",
-          "pos": 3,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 100842,
           "apelido": "Ruan",
           "pos": 3,
@@ -4223,13 +4214,22 @@
           "situacao": "aguardando"
         },
         {
+          "id": 97867,
+          "apelido": "Léo Ortiz",
+          "pos": 3,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
           "id": 63007,
           "apelido": "Neymar",
           "pos": 4,
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
+          "situacao": "nao_entrou",
           "cap": true
         },
         {
@@ -4239,7 +4239,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 107231,
@@ -4251,15 +4251,6 @@
           "situacao": "jogou"
         },
         {
-          "id": 98873,
-          "apelido": "Samuel Lino",
-          "pos": 5,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 118844,
           "apelido": "Kaio César",
           "pos": 5,
@@ -4269,13 +4260,22 @@
           "situacao": "aguardando"
         },
         {
+          "id": 98873,
+          "apelido": "Samuel Lino",
+          "pos": 5,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
           "id": 94583,
           "apelido": "Pedro",
           "pos": 5,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 92747,
@@ -4365,15 +4365,6 @@
           "situacao": "jogou"
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 96591,
           "apelido": "Renan Lodi",
           "pos": 2,
@@ -4383,10 +4374,10 @@
           "situacao": "aguardando"
         },
         {
-          "id": 97867,
-          "apelido": "Léo Ortiz",
-          "pos": 3,
-          "clube": 262,
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
+          "clube": 264,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -4401,13 +4392,31 @@
           "situacao": "aguardando"
         },
         {
+          "id": 97867,
+          "apelido": "Léo Ortiz",
+          "pos": 3,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
           "id": 99440,
           "apelido": "Baralhas",
           "pos": 4,
           "clube": 287,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 68685,
@@ -4419,13 +4428,14 @@
           "situacao": "aguardando"
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou",
+          "cap": true
         },
         {
           "id": 98873,
@@ -4434,7 +4444,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 118844,
@@ -4444,16 +4454,6 @@
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
-        },
-        {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando",
-          "cap": true
         },
         {
           "id": 104027,
@@ -4579,13 +4579,13 @@
           "situacao": "jogou"
         },
         {
-          "id": 99520,
-          "apelido": "Ziyech",
+          "id": 63289,
+          "apelido": "Edenílson",
           "pos": 4,
           "clube": 263,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_jogou"
+          "pts": 0.5,
+          "conta": 0.5,
+          "situacao": "jogou"
         },
         {
           "id": 107231,
@@ -4597,13 +4597,13 @@
           "situacao": "jogou"
         },
         {
-          "id": 63289,
-          "apelido": "Edenílson",
+          "id": 99520,
+          "apelido": "Ziyech",
           "pos": 4,
           "clube": 263,
-          "pts": 0.5,
-          "conta": 0.5,
-          "situacao": "jogou"
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_jogou"
         },
         {
           "id": 84042,
@@ -4718,6 +4718,15 @@
           "clube": 262,
           "pts": null,
           "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 96591,
+          "apelido": "Renan Lodi",
+          "pos": 2,
+          "clube": 282,
+          "pts": null,
+          "conta": null,
           "situacao": "aguardando"
         },
         {
@@ -4725,15 +4734,6 @@
           "apelido": "Matheus Bidu",
           "pos": 2,
           "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 96591,
-          "apelido": "Renan Lodi",
-          "pos": 2,
-          "clube": 282,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -4757,13 +4757,22 @@
           "situacao": "aguardando"
         },
         {
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
           "id": 63007,
           "apelido": "Neymar",
           "pos": 4,
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 84735,
@@ -4772,25 +4781,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 130209,
-          "apelido": "Renê",
-          "pos": 5,
-          "clube": 287,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 98873,
@@ -4799,7 +4790,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
+          "situacao": "nao_entrou",
           "cap": true
         },
         {
@@ -4812,13 +4803,22 @@
           "situacao": "aguardando"
         },
         {
+          "id": 130209,
+          "apelido": "Renê",
+          "pos": 5,
+          "clube": 287,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
           "id": 88963,
           "apelido": "Leonardo Jardim",
           "pos": 6,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 103183,
@@ -4899,15 +4899,6 @@
           "situacao": "aguardando"
         },
         {
-          "id": 94968,
-          "apelido": "Juninho Capixaba",
-          "pos": 2,
-          "clube": 280,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 107093,
           "apelido": "Luciano Juba",
           "pos": 2,
@@ -4917,28 +4908,28 @@
           "situacao": "jogou"
         },
         {
+          "id": 94968,
+          "apelido": "Juninho Capixaba",
+          "pos": 2,
+          "clube": 280,
+          "pts": null,
+          "conta": null,
+          "situacao": "aguardando"
+        },
+        {
           "id": 83528,
           "apelido": "Léo Pereira",
           "pos": 3,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 130307,
           "apelido": "Wallace",
           "pos": 3,
           "clube": 284,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 124552,
-          "apelido": "Lescano",
-          "pos": 4,
-          "clube": 267,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -4959,23 +4950,13 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando",
-          "cap": true
-        },
-        {
-          "id": 142004,
-          "apelido": "Amuzu",
-          "pos": 5,
-          "clube": 284,
+          "id": 124552,
+          "apelido": "Lescano",
+          "pos": 4,
+          "clube": 267,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -4988,6 +4969,25 @@
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
+        },
+        {
+          "id": 142004,
+          "apelido": "Amuzu",
+          "pos": 5,
+          "clube": 284,
+          "pts": null,
+          "conta": null,
+          "situacao": "aguardando"
+        },
+        {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou",
+          "cap": true
         },
         {
           "id": 41929,
@@ -5077,15 +5077,6 @@
           "situacao": "jogou"
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
-          "clube": 264,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 78850,
           "apelido": "Reinaldo",
           "pos": 2,
@@ -5095,10 +5086,10 @@
           "situacao": "aguardando"
         },
         {
-          "id": 141131,
-          "apelido": "Vitão",
-          "pos": 3,
-          "clube": 282,
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
+          "clube": 264,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -5113,19 +5104,10 @@
           "situacao": "aguardando"
         },
         {
-          "id": 107231,
-          "apelido": "Danilo",
-          "pos": 4,
-          "clube": 263,
-          "pts": 4.3,
-          "conta": 4.3,
-          "situacao": "jogou"
-        },
-        {
-          "id": 99440,
-          "apelido": "Baralhas",
-          "pos": 4,
-          "clube": 287,
+          "id": 141131,
+          "apelido": "Vitão",
+          "pos": 3,
+          "clube": 282,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -5137,16 +5119,25 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
-          "id": 98909,
-          "apelido": "Cuello",
-          "pos": 5,
-          "clube": 282,
+          "id": 99440,
+          "apelido": "Baralhas",
+          "pos": 4,
+          "clube": 287,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 107231,
+          "apelido": "Danilo",
+          "pos": 4,
+          "clube": 263,
+          "pts": 4.3,
+          "conta": 4.3,
+          "situacao": "jogou"
         },
         {
           "id": 118844,
@@ -5163,6 +5154,15 @@
           "apelido": "Renê",
           "pos": 5,
           "clube": 287,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 98909,
+          "apelido": "Cuello",
+          "pos": 5,
+          "clube": 282,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -5311,22 +5311,13 @@
           "situacao": "aguardando"
         },
         {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 63007,
           "apelido": "Neymar",
           "pos": 4,
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 68685,
@@ -5338,23 +5329,13 @@
           "situacao": "aguardando"
         },
         {
-          "id": 98873,
-          "apelido": "Samuel Lino",
-          "pos": 5,
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando",
-          "cap": true
-        },
-        {
-          "id": 130209,
-          "apelido": "Renê",
-          "pos": 5,
-          "clube": 287,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 118844,
@@ -5364,6 +5345,25 @@
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
+        },
+        {
+          "id": 130209,
+          "apelido": "Renê",
+          "pos": 5,
+          "clube": 287,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 98873,
+          "apelido": "Samuel Lino",
+          "pos": 5,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou",
+          "cap": true
         },
         {
           "id": 39850,
@@ -5528,19 +5528,19 @@
           "cap": true
         },
         {
-          "id": 118844,
-          "apelido": "Kaio César",
+          "id": 101960,
+          "apelido": "Vitinho",
           "pos": 5,
-          "clube": 264,
+          "clube": 285,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
         },
         {
-          "id": 101960,
-          "apelido": "Vitinho",
+          "id": 118844,
+          "apelido": "Kaio César",
           "pos": 5,
-          "clube": 285,
+          "clube": 264,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -5673,17 +5673,8 @@
           "jogo_invalido": true
         },
         {
-          "id": 87863,
-          "apelido": "Arrascaeta",
-          "pos": 4,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 96610,
-          "apelido": "Matheus Pereira",
+          "id": 141160,
+          "apelido": "Zé Lucas",
           "pos": 4,
           "clube": 283,
           "pts": null,
@@ -5692,8 +5683,17 @@
           "jogo_invalido": true
         },
         {
-          "id": 141160,
-          "apelido": "Zé Lucas",
+          "id": 87863,
+          "apelido": "Arrascaeta",
+          "pos": 4,
+          "clube": 262,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_entrou"
+        },
+        {
+          "id": 96610,
+          "apelido": "Matheus Pereira",
           "pos": 4,
           "clube": 283,
           "pts": null,
@@ -5708,7 +5708,7 @@
           "clube": 262,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_entrou"
         },
         {
           "id": 103445,
@@ -5789,15 +5789,6 @@
           "jogo_invalido": true
         },
         {
-          "id": 130307,
-          "apelido": "Wallace",
-          "pos": 3,
-          "clube": 284,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 71684,
           "apelido": "Gustavo Gómez",
           "pos": 3,
@@ -5806,6 +5797,15 @@
           "conta": null,
           "situacao": "nao_valido",
           "jogo_invalido": true
+        },
+        {
+          "id": 130307,
+          "apelido": "Wallace",
+          "pos": 3,
+          "clube": 284,
+          "pts": null,
+          "conta": null,
+          "situacao": "aguardando"
         },
         {
           "id": 70592,
@@ -5838,14 +5838,13 @@
           "jogo_invalido": true
         },
         {
-          "id": 114802,
-          "apelido": "Vitor Roque",
+          "id": 143193,
+          "apelido": "Viveros",
           "pos": 5,
-          "clube": 275,
+          "clube": 293,
           "pts": null,
           "conta": null,
-          "situacao": "nao_valido",
-          "jogo_invalido": true
+          "situacao": "aguardando"
         },
         {
           "id": 113103,
@@ -5859,13 +5858,14 @@
           "jogo_invalido": true
         },
         {
-          "id": 143193,
-          "apelido": "Viveros",
+          "id": 114802,
+          "apelido": "Vitor Roque",
           "pos": 5,
-          "clube": 293,
+          "clube": 275,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
+          "situacao": "nao_valido",
+          "jogo_invalido": true
         },
         {
           "id": 110506,
@@ -5905,6 +5905,16 @@
           "situacao": "jogou"
         },
         {
+          "id": 97868,
+          "apelido": "Iago",
+          "pos": 2,
+          "clube": 276,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_valido",
+          "jogo_invalido": true
+        },
+        {
           "id": 147090,
           "apelido": "Kauã Pascini",
           "pos": 2,
@@ -5914,14 +5924,13 @@
           "situacao": "aguardando"
         },
         {
-          "id": 97868,
-          "apelido": "Iago",
-          "pos": 2,
-          "clube": 276,
+          "id": 94214,
+          "apelido": "Léo Duarte",
+          "pos": 3,
+          "clube": 282,
           "pts": null,
           "conta": null,
-          "situacao": "nao_valido",
-          "jogo_invalido": true
+          "situacao": "aguardando"
         },
         {
           "id": 91866,
@@ -5934,13 +5943,13 @@
           "jogo_invalido": true
         },
         {
-          "id": 94214,
-          "apelido": "Léo Duarte",
-          "pos": 3,
-          "clube": 282,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
+          "id": 98517,
+          "apelido": "Jean Lucas",
+          "pos": 4,
+          "clube": 265,
+          "pts": 2.0,
+          "conta": 2.0,
+          "situacao": "jogou"
         },
         {
           "id": 107231,
@@ -5959,25 +5968,7 @@
           "clube": 277,
           "pts": null,
           "conta": null,
-          "situacao": "aguardando"
-        },
-        {
-          "id": 98517,
-          "apelido": "Jean Lucas",
-          "pos": 4,
-          "clube": 265,
-          "pts": 2.0,
-          "conta": 2.0,
-          "situacao": "jogou"
-        },
-        {
-          "id": 109401,
-          "apelido": "Erick Pulga",
-          "pos": 5,
-          "clube": 265,
-          "pts": 5.1,
-          "conta": 5.1,
-          "situacao": "jogou"
+          "situacao": "nao_entrou"
         },
         {
           "id": 105563,
@@ -5997,6 +5988,15 @@
           "conta": null,
           "situacao": "nao_valido",
           "jogo_invalido": true
+        },
+        {
+          "id": 109401,
+          "apelido": "Erick Pulga",
+          "pos": 5,
+          "clube": 265,
+          "pts": 5.1,
+          "conta": 5.1,
+          "situacao": "jogou"
         },
         {
           "id": 40990,
@@ -6037,15 +6037,6 @@
           "jogo_invalido": true
         },
         {
-          "id": 78850,
-          "apelido": "Reinaldo",
-          "pos": 2,
-          "clube": 2305,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 105664,
           "apelido": "Walter Clar",
           "pos": 2,
@@ -6055,10 +6046,10 @@
           "situacao": "aguardando"
         },
         {
-          "id": 117330,
-          "apelido": "Robert Renan",
-          "pos": 3,
-          "clube": 267,
+          "id": 78850,
+          "apelido": "Reinaldo",
+          "pos": 2,
+          "clube": 2305,
           "pts": null,
           "conta": null,
           "situacao": "aguardando"
@@ -6074,8 +6065,17 @@
           "jogo_invalido": true
         },
         {
-          "id": 142279,
-          "apelido": "Nuno Moreira",
+          "id": 117330,
+          "apelido": "Robert Renan",
+          "pos": 3,
+          "clube": 267,
+          "pts": null,
+          "conta": null,
+          "situacao": "aguardando"
+        },
+        {
+          "id": 71123,
+          "apelido": "Thiago Mendes",
           "pos": 4,
           "clube": 267,
           "pts": null,
@@ -6093,9 +6093,18 @@
           "jogo_invalido": true
         },
         {
-          "id": 71123,
-          "apelido": "Thiago Mendes",
+          "id": 142279,
+          "apelido": "Nuno Moreira",
           "pos": 4,
+          "clube": 267,
+          "pts": null,
+          "conta": null,
+          "situacao": "aguardando"
+        },
+        {
+          "id": 90309,
+          "apelido": "David",
+          "pos": 5,
           "clube": 267,
           "pts": null,
           "conta": null,
@@ -6120,15 +6129,6 @@
           "situacao": "nao_valido",
           "cap": true,
           "jogo_invalido": true
-        },
-        {
-          "id": 90309,
-          "apelido": "David",
-          "pos": 5,
-          "clube": 267,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
         },
         {
           "id": 41929,
