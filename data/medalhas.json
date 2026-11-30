@@ -1,5 +1,5 @@
 {
-  "rodada_referencia": 36,
+  "rodada_referencia": 37,
   "quadro": [
     {
       "posicao": 1,
@@ -38,7 +38,7 @@
       "dono": "Marcelo B Jagger",
       "ouro": 3,
       "prata": 2,
-      "bronze": 0,
+      "bronze": 1,
       "campeao": false
     },
     {
@@ -53,6 +53,16 @@
     },
     {
       "posicao": 6,
+      "time_id": 4981831,
+      "nome": "Cruzmaltinus",
+      "dono": "Wilson",
+      "ouro": 2,
+      "prata": 2,
+      "bronze": 2,
+      "campeao": false
+    },
+    {
+      "posicao": 7,
       "time_id": 3624709,
       "nome": "Hangoover Meus Ovos",
       "dono": "Arthur",
@@ -62,7 +72,7 @@
       "campeao": false
     },
     {
-      "posicao": 7,
+      "posicao": 8,
       "time_id": 18046434,
       "nome": "FLASTAR FC",
       "dono": "Amauri",
@@ -72,7 +82,7 @@
       "campeao": false
     },
     {
-      "posicao": 8,
+      "posicao": 9,
       "time_id": 13988691,
       "nome": "Big Head Mengão",
       "dono": "Flávio Henrique",
@@ -82,20 +92,10 @@
       "campeao": false
     },
     {
-      "posicao": 9,
+      "posicao": 10,
       "time_id": 1280429,
       "nome": "C.R.Fabio1982",
       "dono": "Fábio",
-      "ouro": 1,
-      "prata": 2,
-      "bronze": 2,
-      "campeao": false
-    },
-    {
-      "posicao": 10,
-      "time_id": 4981831,
-      "nome": "Cruzmaltinus",
-      "dono": "Wilson",
       "ouro": 1,
       "prata": 2,
       "bronze": 2,
@@ -143,6 +143,16 @@
     },
     {
       "posicao": 15,
+      "time_id": 25544980,
+      "nome": "Flagunner20",
+      "dono": "Tarek",
+      "ouro": 1,
+      "prata": 1,
+      "bronze": 0,
+      "campeao": false
+    },
+    {
+      "posicao": 16,
       "time_id": 14413433,
       "nome": "Canucs",
       "dono": "Marcelo Paz",
@@ -152,7 +162,7 @@
       "campeao": false
     },
     {
-      "posicao": 16,
+      "posicao": 17,
       "time_id": 133633,
       "nome": "Lusa Cruzmaltina J.R",
       "dono": "Juninho (Raimundo)",
@@ -162,7 +172,7 @@
       "campeao": false
     },
     {
-      "posicao": 17,
+      "posicao": 18,
       "time_id": 13981183,
       "nome": "FielMetal",
       "dono": "Rafael Candelária",
@@ -172,23 +182,13 @@
       "campeao": false
     },
     {
-      "posicao": 18,
+      "posicao": 19,
       "time_id": 2055,
       "nome": "Tricolor Bahia",
       "dono": "Rodrigo Silva",
       "ouro": 1,
       "prata": 0,
       "bronze": 1,
-      "campeao": false
-    },
-    {
-      "posicao": 19,
-      "time_id": 25544980,
-      "nome": "Flagunner20",
-      "dono": "Tarek",
-      "ouro": 1,
-      "prata": 0,
-      "bronze": 0,
       "campeao": false
     },
     {
@@ -223,9 +223,9 @@
     },
     {
       "posicao": 23,
-      "time_id": 25372106,
-      "nome": "FOX AVENGERS",
-      "dono": "Flávio Abreu",
+      "time_id": 14083410,
+      "nome": "Bebasso FC",
+      "dono": "Fábio Rabello",
       "ouro": 0,
       "prata": 2,
       "bronze": 1,
@@ -233,9 +233,9 @@
     },
     {
       "posicao": 24,
-      "time_id": 14083410,
-      "nome": "Bebasso FC",
-      "dono": "Fábio Rabello",
+      "time_id": 25372106,
+      "nome": "FOX AVENGERS",
+      "dono": "Flávio Abreu",
       "ouro": 0,
       "prata": 2,
       "bronze": 1,
@@ -263,9 +263,9 @@
     },
     {
       "posicao": 27,
-      "time_id": 28680430,
-      "nome": "Thunderbolt FC",
-      "dono": "Douglas",
+      "time_id": 29274098,
+      "nome": "Digaomd",
+      "dono": "Digão",
       "ouro": 0,
       "prata": 1,
       "bronze": 2,
@@ -273,9 +273,9 @@
     },
     {
       "posicao": 28,
-      "time_id": 29274098,
-      "nome": "Digaomd",
-      "dono": "Digão",
+      "time_id": 28680430,
+      "nome": "Thunderbolt FC",
+      "dono": "Douglas",
       "ouro": 0,
       "prata": 1,
       "bronze": 2,
@@ -1292,6 +1292,32 @@
           "nome": "ALANFEC1918",
           "dono": "Alan",
           "pontos": 88.23
+        }
+      ]
+    },
+    "37": {
+      "ouro": [
+        {
+          "time_id": 4981831,
+          "nome": "Cruzmaltinus",
+          "dono": "Wilson",
+          "pontos": 119.5601
+        }
+      ],
+      "prata": [
+        {
+          "time_id": 25544980,
+          "nome": "Flagunner20",
+          "dono": "Tarek",
+          "pontos": 110.9102
+        }
+      ],
+      "bronze": [
+        {
+          "time_id": 14773279,
+          "nome": "Bom Vasco F.C.",
+          "dono": "Marcelo B Jagger",
+          "pontos": 109.7998
         }
       ]
     }
