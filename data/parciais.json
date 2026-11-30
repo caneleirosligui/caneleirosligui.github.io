@@ -4,7 +4,7 @@
   "status_mercado_nome": "fechado",
   "bola_rolando": false,
   "em_andamento": true,
-  "atualizado_em": "2026-11-29T21:40:41-03:00",
+  "atualizado_em": "2026-11-29T21:51:12-03:00",
   "intervalo_atualizacao_minutos": 10,
   "capitao_fator": 1.5,
   "ultima_rodada_encerrada": 36,
@@ -101,12 +101,12 @@
           "situacao": "jogou"
         },
         {
-          "id": 68685,
-          "apelido": "Alan Patrick",
+          "id": 105436,
+          "apelido": "Carrascal",
           "pos": 4,
-          "clube": 285,
-          "pts": 4.8,
-          "conta": 4.8,
+          "clube": 262,
+          "pts": 6.6,
+          "conta": 6.6,
           "situacao": "jogou"
         },
         {
@@ -119,30 +119,12 @@
           "situacao": "jogou"
         },
         {
-          "id": 105436,
-          "apelido": "Carrascal",
+          "id": 68685,
+          "apelido": "Alan Patrick",
           "pos": 4,
-          "clube": 262,
-          "pts": 6.6,
-          "conta": 6.6,
-          "situacao": "jogou"
-        },
-        {
-          "id": 118844,
-          "apelido": "Kaio César",
-          "pos": 5,
-          "clube": 264,
-          "pts": 10.5,
-          "conta": 10.5,
-          "situacao": "jogou"
-        },
-        {
-          "id": 98873,
-          "apelido": "Samuel Lino",
-          "pos": 5,
-          "clube": 262,
-          "pts": 9.7,
-          "conta": 9.7,
+          "clube": 285,
+          "pts": 4.8,
+          "conta": 4.8,
           "situacao": "jogou"
         },
         {
@@ -154,6 +136,24 @@
           "conta": 18.45,
           "situacao": "jogou",
           "cap": true
+        },
+        {
+          "id": 98873,
+          "apelido": "Samuel Lino",
+          "pos": 5,
+          "clube": 262,
+          "pts": 9.7,
+          "conta": 9.7,
+          "situacao": "jogou"
+        },
+        {
+          "id": 118844,
+          "apelido": "Kaio César",
+          "pos": 5,
+          "clube": 264,
+          "pts": 10.5,
+          "conta": 10.5,
+          "situacao": "jogou"
         },
         {
           "id": 88963,
@@ -281,21 +281,21 @@
           "situacao": "jogou"
         },
         {
-          "id": 68685,
-          "apelido": "Alan Patrick",
-          "pos": 4,
-          "clube": 285,
-          "pts": 4.8,
-          "conta": 4.8,
-          "situacao": "jogou"
-        },
-        {
           "id": 63007,
           "apelido": "Neymar",
           "pos": 4,
           "clube": 277,
           "pts": 21.9,
           "conta": 21.9,
+          "situacao": "jogou"
+        },
+        {
+          "id": 68685,
+          "apelido": "Alan Patrick",
+          "pos": 4,
+          "clube": 285,
+          "pts": 4.8,
+          "conta": 4.8,
           "situacao": "jogou"
         },
         {
@@ -308,14 +308,13 @@
           "situacao": "jogou"
         },
         {
-          "id": 118844,
-          "apelido": "Kaio César",
+          "id": 94583,
+          "apelido": "Pedro",
           "pos": 5,
-          "clube": 264,
-          "pts": 10.5,
-          "conta": 15.75,
-          "situacao": "jogou",
-          "cap": true
+          "clube": 262,
+          "pts": 12.3,
+          "conta": 12.3,
+          "situacao": "jogou"
         },
         {
           "id": 98873,
@@ -327,13 +326,14 @@
           "situacao": "jogou"
         },
         {
-          "id": 94583,
-          "apelido": "Pedro",
+          "id": 118844,
+          "apelido": "Kaio César",
           "pos": 5,
-          "clube": 262,
-          "pts": 12.3,
-          "conta": 12.3,
-          "situacao": "jogou"
+          "clube": 264,
+          "pts": 10.5,
+          "conta": 15.75,
+          "situacao": "jogou",
+          "cap": true
         },
         {
           "id": 88963,
@@ -459,21 +459,21 @@
           "jogo_invalido": true
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
-          "clube": 264,
-          "pts": 3.1,
-          "conta": 3.1,
-          "situacao": "jogou"
-        },
-        {
           "id": 96591,
           "apelido": "Renan Lodi",
           "pos": 2,
           "clube": 282,
           "pts": 5.3,
           "conta": 5.3,
+          "situacao": "jogou"
+        },
+        {
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
+          "clube": 264,
+          "pts": 3.1,
+          "conta": 3.1,
           "situacao": "jogou"
         },
         {
@@ -522,14 +522,13 @@
           "situacao": "jogou"
         },
         {
-          "id": 83257,
-          "apelido": "Gabriel",
+          "id": 94583,
+          "apelido": "Pedro",
           "pos": 5,
-          "clube": 277,
-          "pts": 3.2,
-          "conta": null,
-          "situacao": "substituido",
-          "saiu_para": 98909
+          "clube": 262,
+          "pts": 12.3,
+          "conta": 12.3,
+          "situacao": "jogou"
         },
         {
           "id": 118844,
@@ -542,13 +541,14 @@
           "cap": true
         },
         {
-          "id": 94583,
-          "apelido": "Pedro",
+          "id": 83257,
+          "apelido": "Gabriel",
           "pos": 5,
-          "clube": 262,
-          "pts": 12.3,
-          "conta": 12.3,
-          "situacao": "jogou"
+          "clube": 277,
+          "pts": 3.2,
+          "conta": null,
+          "situacao": "substituido",
+          "saiu_para": 98909
         },
         {
           "id": 87211,
@@ -698,15 +698,6 @@
           "situacao": "jogou"
         },
         {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
-          "clube": 262,
-          "pts": 6.6,
-          "conta": 6.6,
-          "situacao": "jogou"
-        },
-        {
           "id": 63007,
           "apelido": "Neymar",
           "pos": 4,
@@ -722,6 +713,15 @@
           "clube": 285,
           "pts": 4.8,
           "conta": 4.8,
+          "situacao": "jogou"
+        },
+        {
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
+          "clube": 262,
+          "pts": 6.6,
+          "conta": 6.6,
           "situacao": "jogou"
         },
         {
@@ -1041,21 +1041,21 @@
           "situacao": "jogou"
         },
         {
-          "id": 96591,
-          "apelido": "Renan Lodi",
-          "pos": 2,
-          "clube": 282,
-          "pts": 5.3,
-          "conta": 5.3,
-          "situacao": "jogou"
-        },
-        {
           "id": 105531,
           "apelido": "Matheus Bidu",
           "pos": 2,
           "clube": 264,
           "pts": 3.1,
           "conta": 3.1,
+          "situacao": "jogou"
+        },
+        {
+          "id": 96591,
+          "apelido": "Renan Lodi",
+          "pos": 2,
+          "clube": 282,
+          "pts": 5.3,
+          "conta": 5.3,
           "situacao": "jogou"
         },
         {
@@ -1077,21 +1077,21 @@
           "situacao": "jogou"
         },
         {
-          "id": 94930,
-          "apelido": "Lucas Paquetá",
-          "pos": 4,
-          "clube": 262,
-          "pts": 8.2,
-          "conta": 8.2,
-          "situacao": "jogou"
-        },
-        {
           "id": 63007,
           "apelido": "Neymar",
           "pos": 4,
           "clube": 277,
           "pts": 21.9,
           "conta": 21.9,
+          "situacao": "jogou"
+        },
+        {
+          "id": 94930,
+          "apelido": "Lucas Paquetá",
+          "pos": 4,
+          "clube": 262,
+          "pts": 8.2,
+          "conta": 8.2,
           "situacao": "jogou"
         },
         {
@@ -1113,15 +1113,6 @@
           "situacao": "jogou"
         },
         {
-          "id": 118844,
-          "apelido": "Kaio César",
-          "pos": 5,
-          "clube": 264,
-          "pts": 10.5,
-          "conta": 10.5,
-          "situacao": "jogou"
-        },
-        {
           "id": 94583,
           "apelido": "Pedro",
           "pos": 5,
@@ -1130,6 +1121,15 @@
           "conta": 18.45,
           "situacao": "jogou",
           "cap": true
+        },
+        {
+          "id": 118844,
+          "apelido": "Kaio César",
+          "pos": 5,
+          "clube": 264,
+          "pts": 10.5,
+          "conta": 10.5,
+          "situacao": "jogou"
         },
         {
           "id": 88963,
@@ -1219,21 +1219,21 @@
           "situacao": "jogou"
         },
         {
-          "id": 106708,
-          "apelido": "Igor Formiga",
-          "pos": 2,
-          "clube": 2305,
-          "pts": 16.8,
-          "conta": 16.8,
-          "situacao": "jogou"
-        },
-        {
           "id": 105531,
           "apelido": "Matheus Bidu",
           "pos": 2,
           "clube": 264,
           "pts": 3.1,
           "conta": 3.1,
+          "situacao": "jogou"
+        },
+        {
+          "id": 106708,
+          "apelido": "Igor Formiga",
+          "pos": 2,
+          "clube": 2305,
+          "pts": 16.8,
+          "conta": 16.8,
           "situacao": "jogou"
         },
         {
@@ -1282,21 +1282,21 @@
           "situacao": "jogou"
         },
         {
-          "id": 98873,
-          "apelido": "Samuel Lino",
-          "pos": 5,
-          "clube": 262,
-          "pts": 9.7,
-          "conta": 9.7,
-          "situacao": "jogou"
-        },
-        {
           "id": 101960,
           "apelido": "Vitinho",
           "pos": 5,
           "clube": 285,
           "pts": 7.9,
           "conta": 7.9,
+          "situacao": "jogou"
+        },
+        {
+          "id": 98873,
+          "apelido": "Samuel Lino",
+          "pos": 5,
+          "clube": 262,
+          "pts": 9.7,
+          "conta": 9.7,
           "situacao": "jogou"
         },
         {
@@ -1945,22 +1945,6 @@
         {
           "tipo": "reserva",
           "sai": {
-            "atleta_id": 78445,
-            "apelido": "Renê",
-            "posicao_id": 2,
-            "pontos": 0.0
-          },
-          "entra": {
-            "atleta_id": 96591,
-            "apelido": "Renan Lodi",
-            "posicao_id": 2,
-            "pontos": 5.3
-          },
-          "capitao_herdado": false
-        },
-        {
-          "tipo": "reserva",
-          "sai": {
             "atleta_id": 37656,
             "apelido": "Fábio",
             "posicao_id": 1,
@@ -1971,6 +1955,22 @@
             "apelido": "Ronaldo",
             "posicao_id": 1,
             "pontos": 7.3
+          },
+          "capitao_herdado": false
+        },
+        {
+          "tipo": "reserva",
+          "sai": {
+            "atleta_id": 78445,
+            "apelido": "Renê",
+            "posicao_id": 2,
+            "pontos": 0.0
+          },
+          "entra": {
+            "atleta_id": 96591,
+            "apelido": "Renan Lodi",
+            "posicao_id": 2,
+            "pontos": 5.3
           },
           "capitao_herdado": false
         }
@@ -1988,6 +1988,15 @@
           "jogo_invalido": true
         },
         {
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
+          "clube": 264,
+          "pts": 3.1,
+          "conta": 3.1,
+          "situacao": "jogou"
+        },
+        {
           "id": 78445,
           "apelido": "Renê",
           "pos": 2,
@@ -1999,12 +2008,12 @@
           "jogo_invalido": true
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
-          "clube": 264,
-          "pts": 3.1,
-          "conta": 3.1,
+          "id": 97900,
+          "apelido": "Vitão",
+          "pos": 3,
+          "clube": 262,
+          "pts": 1.2,
+          "conta": 1.2,
           "situacao": "jogou"
         },
         {
@@ -2017,21 +2026,12 @@
           "situacao": "jogou"
         },
         {
-          "id": 97900,
-          "apelido": "Vitão",
-          "pos": 3,
-          "clube": 262,
-          "pts": 1.2,
-          "conta": 1.2,
-          "situacao": "jogou"
-        },
-        {
-          "id": 68685,
-          "apelido": "Alan Patrick",
+          "id": 105436,
+          "apelido": "Carrascal",
           "pos": 4,
-          "clube": 285,
-          "pts": 4.8,
-          "conta": 4.8,
+          "clube": 262,
+          "pts": 6.6,
+          "conta": 6.6,
           "situacao": "jogou"
         },
         {
@@ -2044,13 +2044,23 @@
           "situacao": "jogou"
         },
         {
-          "id": 105436,
-          "apelido": "Carrascal",
+          "id": 68685,
+          "apelido": "Alan Patrick",
           "pos": 4,
-          "clube": 262,
-          "pts": 6.6,
-          "conta": 6.6,
+          "clube": 285,
+          "pts": 4.8,
+          "conta": 4.8,
           "situacao": "jogou"
+        },
+        {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
+          "cap": true
         },
         {
           "id": 98873,
@@ -2069,16 +2079,6 @@
           "pts": 10.5,
           "conta": 10.5,
           "situacao": "jogou"
-        },
-        {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
-          "clube": 262,
-          "pts": 12.3,
-          "conta": 18.45,
-          "situacao": "jogou",
-          "cap": true
         },
         {
           "id": 88963,
@@ -2369,15 +2369,6 @@
           "saiu_para": 103183
         },
         {
-          "id": 101727,
-          "apelido": "Matheuzinho",
-          "pos": 2,
-          "clube": 264,
-          "pts": 7.5,
-          "conta": 7.5,
-          "situacao": "jogou"
-        },
-        {
           "id": 105531,
           "apelido": "Matheus Bidu",
           "pos": 2,
@@ -2387,12 +2378,12 @@
           "situacao": "jogou"
         },
         {
-          "id": 92182,
-          "apelido": "Juninho",
-          "pos": 3,
-          "clube": 285,
-          "pts": 10.0,
-          "conta": 10.0,
+          "id": 101727,
+          "apelido": "Matheuzinho",
+          "pos": 2,
+          "clube": 264,
+          "pts": 7.5,
+          "conta": 7.5,
           "situacao": "jogou"
         },
         {
@@ -2402,6 +2393,15 @@
           "clube": 262,
           "pts": 0.5,
           "conta": 0.5,
+          "situacao": "jogou"
+        },
+        {
+          "id": 92182,
+          "apelido": "Juninho",
+          "pos": 3,
+          "clube": 285,
+          "pts": 10.0,
+          "conta": 10.0,
           "situacao": "jogou"
         },
         {
@@ -2432,14 +2432,13 @@
           "situacao": "jogou"
         },
         {
-          "id": 94583,
-          "apelido": "Pedro",
+          "id": 118844,
+          "apelido": "Kaio César",
           "pos": 5,
-          "clube": 262,
-          "pts": 12.3,
-          "conta": 18.45,
-          "situacao": "jogou",
-          "cap": true
+          "clube": 264,
+          "pts": 10.5,
+          "conta": 10.5,
+          "situacao": "jogou"
         },
         {
           "id": 98873,
@@ -2451,13 +2450,14 @@
           "situacao": "jogou"
         },
         {
-          "id": 118844,
-          "apelido": "Kaio César",
+          "id": 94583,
+          "apelido": "Pedro",
           "pos": 5,
-          "clube": 264,
-          "pts": 10.5,
-          "conta": 10.5,
-          "situacao": "jogou"
+          "clube": 262,
+          "pts": 12.3,
+          "conta": 18.45,
+          "situacao": "jogou",
+          "cap": true
         },
         {
           "id": 86787,
@@ -2542,22 +2542,6 @@
         {
           "tipo": "reserva",
           "sai": {
-            "atleta_id": 83528,
-            "apelido": "Léo Pereira",
-            "posicao_id": 3,
-            "pontos": 0.0
-          },
-          "entra": {
-            "atleta_id": 92182,
-            "apelido": "Juninho",
-            "posicao_id": 3,
-            "pontos": 10.0
-          },
-          "capitao_herdado": false
-        },
-        {
-          "tipo": "reserva",
-          "sai": {
             "atleta_id": 99552,
             "apelido": "Rossi",
             "posicao_id": 1,
@@ -2568,6 +2552,22 @@
             "apelido": "Walter",
             "posicao_id": 1,
             "pontos": 11.5
+          },
+          "capitao_herdado": false
+        },
+        {
+          "tipo": "reserva",
+          "sai": {
+            "atleta_id": 83528,
+            "apelido": "Léo Pereira",
+            "posicao_id": 3,
+            "pontos": 0.0
+          },
+          "entra": {
+            "atleta_id": 92182,
+            "apelido": "Juninho",
+            "posicao_id": 3,
+            "pontos": 10.0
           },
           "capitao_herdado": false
         },
@@ -2600,15 +2600,6 @@
           "saiu_para": 51413
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
-          "clube": 264,
-          "pts": 3.1,
-          "conta": 3.1,
-          "situacao": "jogou"
-        },
-        {
           "id": 106708,
           "apelido": "Igor Formiga",
           "pos": 2,
@@ -2618,12 +2609,12 @@
           "situacao": "jogou"
         },
         {
-          "id": 78248,
-          "apelido": "Gustavo Henrique",
-          "pos": 3,
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
           "clube": 264,
-          "pts": 3.0,
-          "conta": 3.0,
+          "pts": 3.1,
+          "conta": 3.1,
           "situacao": "jogou"
         },
         {
@@ -2637,12 +2628,12 @@
           "saiu_para": 92182
         },
         {
-          "id": 68685,
-          "apelido": "Alan Patrick",
-          "pos": 4,
-          "clube": 285,
-          "pts": 4.8,
-          "conta": 4.8,
+          "id": 78248,
+          "apelido": "Gustavo Henrique",
+          "pos": 3,
+          "clube": 264,
+          "pts": 3.0,
+          "conta": 3.0,
           "situacao": "jogou"
         },
         {
@@ -2664,6 +2655,15 @@
           "situacao": "jogou"
         },
         {
+          "id": 68685,
+          "apelido": "Alan Patrick",
+          "pos": 4,
+          "clube": 285,
+          "pts": 4.8,
+          "conta": 4.8,
+          "situacao": "jogou"
+        },
+        {
           "id": 98873,
           "apelido": "Samuel Lino",
           "pos": 5,
@@ -2674,15 +2674,6 @@
           "cap": true
         },
         {
-          "id": 118844,
-          "apelido": "Kaio César",
-          "pos": 5,
-          "clube": 264,
-          "pts": 10.5,
-          "conta": 10.5,
-          "situacao": "jogou"
-        },
-        {
           "id": 101960,
           "apelido": "Vitinho",
           "pos": 5,
@@ -2691,6 +2682,15 @@
           "conta": null,
           "situacao": "substituido",
           "saiu_para": 138941
+        },
+        {
+          "id": 118844,
+          "apelido": "Kaio César",
+          "pos": 5,
+          "clube": 264,
+          "pts": 10.5,
+          "conta": 10.5,
+          "situacao": "jogou"
         },
         {
           "id": 88963,
@@ -3022,15 +3022,6 @@
           "situacao": "jogou"
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
-          "clube": 264,
-          "pts": 3.1,
-          "conta": 3.1,
-          "situacao": "jogou"
-        },
-        {
           "id": 107093,
           "apelido": "Luciano Juba",
           "pos": 2,
@@ -3040,12 +3031,12 @@
           "situacao": "jogou"
         },
         {
-          "id": 97867,
-          "apelido": "Léo Ortiz",
-          "pos": 3,
-          "clube": 262,
-          "pts": 0.5,
-          "conta": 0.5,
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
+          "clube": 264,
+          "pts": 3.1,
+          "conta": 3.1,
           "situacao": "jogou"
         },
         {
@@ -3058,12 +3049,12 @@
           "situacao": "jogou"
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
+          "id": 97867,
+          "apelido": "Léo Ortiz",
+          "pos": 3,
+          "clube": 262,
+          "pts": 0.5,
+          "conta": 0.5,
           "situacao": "jogou"
         },
         {
@@ -3085,14 +3076,13 @@
           "situacao": "jogou"
         },
         {
-          "id": 98873,
-          "apelido": "Samuel Lino",
-          "pos": 5,
-          "clube": 262,
-          "pts": 9.7,
-          "conta": null,
-          "situacao": "substituido",
-          "saiu_para": 130209
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
         },
         {
           "id": 94583,
@@ -3103,6 +3093,16 @@
           "conta": 18.45,
           "situacao": "jogou",
           "cap": true
+        },
+        {
+          "id": 98873,
+          "apelido": "Samuel Lino",
+          "pos": 5,
+          "clube": 262,
+          "pts": 9.7,
+          "conta": null,
+          "situacao": "substituido",
+          "saiu_para": 130209
         },
         {
           "id": 118844,
@@ -3223,21 +3223,21 @@
           "jogo_invalido": true
         },
         {
-          "id": 96591,
-          "apelido": "Renan Lodi",
-          "pos": 2,
-          "clube": 282,
-          "pts": 5.3,
-          "conta": 5.3,
-          "situacao": "jogou"
-        },
-        {
           "id": 105531,
           "apelido": "Matheus Bidu",
           "pos": 2,
           "clube": 264,
           "pts": 3.1,
           "conta": 3.1,
+          "situacao": "jogou"
+        },
+        {
+          "id": 96591,
+          "apelido": "Renan Lodi",
+          "pos": 2,
+          "clube": 282,
+          "pts": 5.3,
+          "conta": 5.3,
           "situacao": "jogou"
         },
         {
@@ -3259,6 +3259,15 @@
           "situacao": "nao_jogou"
         },
         {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
+        },
+        {
           "id": 117632,
           "apelido": "Garro",
           "pos": 4,
@@ -3277,12 +3286,12 @@
           "situacao": "jogou"
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
+          "id": 98909,
+          "apelido": "Cuello",
+          "pos": 5,
+          "clube": 282,
+          "pts": 6.7,
+          "conta": 6.7,
           "situacao": "jogou"
         },
         {
@@ -3294,15 +3303,6 @@
           "conta": 14.55,
           "situacao": "jogou",
           "cap": true
-        },
-        {
-          "id": 98909,
-          "apelido": "Cuello",
-          "pos": 5,
-          "clube": 282,
-          "pts": 6.7,
-          "conta": 6.7,
-          "situacao": "jogou"
         },
         {
           "id": 118844,
@@ -3403,15 +3403,6 @@
           "situacao": "jogou"
         },
         {
-          "id": 96591,
-          "apelido": "Renan Lodi",
-          "pos": 2,
-          "clube": 282,
-          "pts": 5.3,
-          "conta": 5.3,
-          "situacao": "jogou"
-        },
-        {
           "id": 101727,
           "apelido": "Matheuzinho",
           "pos": 2,
@@ -3421,12 +3412,12 @@
           "situacao": "jogou"
         },
         {
-          "id": 100842,
-          "apelido": "Ruan",
-          "pos": 3,
+          "id": 96591,
+          "apelido": "Renan Lodi",
+          "pos": 2,
           "clube": 282,
-          "pts": -0.3,
-          "conta": -0.3,
+          "pts": 5.3,
+          "conta": 5.3,
           "situacao": "jogou"
         },
         {
@@ -3436,6 +3427,15 @@
           "clube": 264,
           "pts": 3.0,
           "conta": 3.0,
+          "situacao": "jogou"
+        },
+        {
+          "id": 100842,
+          "apelido": "Ruan",
+          "pos": 3,
+          "clube": 282,
+          "pts": -0.3,
+          "conta": -0.3,
           "situacao": "jogou"
         },
         {
@@ -3467,8 +3467,8 @@
           "situacao": "jogou"
         },
         {
-          "id": 100652,
-          "apelido": "Yuri Alberto",
+          "id": 118844,
+          "apelido": "Kaio César",
           "pos": 5,
           "clube": 264,
           "pts": 10.5,
@@ -3476,8 +3476,8 @@
           "situacao": "jogou"
         },
         {
-          "id": 118844,
-          "apelido": "Kaio César",
+          "id": 100652,
+          "apelido": "Yuri Alberto",
           "pos": 5,
           "clube": 264,
           "pts": 10.5,
@@ -3581,15 +3581,6 @@
           "situacao": "jogou"
         },
         {
-          "id": 105531,
-          "apelido": "Matheus Bidu",
-          "pos": 2,
-          "clube": 264,
-          "pts": 3.1,
-          "conta": 3.1,
-          "situacao": "jogou"
-        },
-        {
           "id": 107093,
           "apelido": "Luciano Juba",
           "pos": 2,
@@ -3599,13 +3590,13 @@
           "situacao": "jogou"
         },
         {
-          "id": 83528,
-          "apelido": "Léo Pereira",
-          "pos": 3,
-          "clube": 262,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_jogou"
+          "id": 105531,
+          "apelido": "Matheus Bidu",
+          "pos": 2,
+          "clube": 264,
+          "pts": 3.1,
+          "conta": 3.1,
+          "situacao": "jogou"
         },
         {
           "id": 97867,
@@ -3617,13 +3608,13 @@
           "situacao": "jogou"
         },
         {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
+          "id": 83528,
+          "apelido": "Léo Pereira",
+          "pos": 3,
           "clube": 262,
-          "pts": 6.6,
-          "conta": 6.6,
-          "situacao": "jogou"
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_jogou"
         },
         {
           "id": 99440,
@@ -3644,12 +3635,21 @@
           "situacao": "jogou"
         },
         {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
           "clube": 262,
-          "pts": 12.3,
-          "conta": 12.3,
+          "pts": 6.6,
+          "conta": 6.6,
+          "situacao": "jogou"
+        },
+        {
+          "id": 130209,
+          "apelido": "Renê",
+          "pos": 5,
+          "clube": 287,
+          "pts": 17.3,
+          "conta": 17.3,
           "situacao": "jogou"
         },
         {
@@ -3663,12 +3663,12 @@
           "cap": true
         },
         {
-          "id": 130209,
-          "apelido": "Renê",
+          "id": 94583,
+          "apelido": "Pedro",
           "pos": 5,
-          "clube": 287,
-          "pts": 17.3,
-          "conta": 17.3,
+          "clube": 262,
+          "pts": 12.3,
+          "conta": 12.3,
           "situacao": "jogou"
         },
         {
@@ -3812,15 +3812,6 @@
           "situacao": "jogou"
         },
         {
-          "id": 97867,
-          "apelido": "Léo Ortiz",
-          "pos": 3,
-          "clube": 262,
-          "pts": 0.5,
-          "conta": 0.5,
-          "situacao": "jogou"
-        },
-        {
           "id": 97900,
           "apelido": "Vitão",
           "pos": 3,
@@ -3830,21 +3821,12 @@
           "situacao": "jogou"
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogou"
-        },
-        {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
+          "id": 97867,
+          "apelido": "Léo Ortiz",
+          "pos": 3,
           "clube": 262,
-          "pts": 6.6,
-          "conta": 6.6,
+          "pts": 0.5,
+          "conta": 0.5,
           "situacao": "jogou"
         },
         {
@@ -3857,6 +3839,24 @@
           "situacao": "jogou"
         },
         {
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
+          "clube": 262,
+          "pts": 6.6,
+          "conta": 6.6,
+          "situacao": "jogou"
+        },
+        {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
+        },
+        {
           "id": 118844,
           "apelido": "Kaio César",
           "pos": 5,
@@ -3864,16 +3864,6 @@
           "pts": 10.5,
           "conta": 10.5,
           "situacao": "jogou"
-        },
-        {
-          "id": 98873,
-          "apelido": "Samuel Lino",
-          "pos": 5,
-          "clube": 262,
-          "pts": 9.7,
-          "conta": null,
-          "situacao": "substituido",
-          "saiu_para": 130209
         },
         {
           "id": 94583,
@@ -3884,6 +3874,16 @@
           "conta": 18.45,
           "situacao": "jogou",
           "cap": true
+        },
+        {
+          "id": 98873,
+          "apelido": "Samuel Lino",
+          "pos": 5,
+          "clube": 262,
+          "pts": 9.7,
+          "conta": null,
+          "situacao": "substituido",
+          "saiu_para": 130209
         },
         {
           "id": 88963,
@@ -4013,21 +4013,21 @@
           "situacao": "jogou"
         },
         {
-          "id": 91158,
-          "apelido": "Kaio",
-          "pos": 3,
-          "clube": 263,
-          "pts": 2.0,
-          "conta": 2.0,
-          "situacao": "jogou"
-        },
-        {
           "id": 111412,
           "apelido": "Arthur Chaves",
           "pos": 3,
           "clube": 263,
           "pts": 0.1,
           "conta": 0.1,
+          "situacao": "jogou"
+        },
+        {
+          "id": 91158,
+          "apelido": "Kaio",
+          "pos": 3,
+          "clube": 263,
+          "pts": 2.0,
+          "conta": 2.0,
           "situacao": "jogou"
         },
         {
@@ -4230,6 +4230,15 @@
           "situacao": "jogou"
         },
         {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
+          "situacao": "jogou"
+        },
+        {
           "id": 68685,
           "apelido": "Alan Patrick",
           "pos": 4,
@@ -4248,12 +4257,12 @@
           "situacao": "jogou"
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
+          "id": 118844,
+          "apelido": "Kaio César",
+          "pos": 5,
+          "clube": 264,
+          "pts": 10.5,
+          "conta": 10.5,
           "situacao": "jogou"
         },
         {
@@ -4265,15 +4274,6 @@
           "conta": null,
           "situacao": "substituido",
           "saiu_para": 130209
-        },
-        {
-          "id": 118844,
-          "apelido": "Kaio César",
-          "pos": 5,
-          "clube": 264,
-          "pts": 10.5,
-          "conta": 10.5,
-          "situacao": "jogou"
         },
         {
           "id": 94583,
@@ -4393,15 +4393,6 @@
           "situacao": "jogou"
         },
         {
-          "id": 97867,
-          "apelido": "Léo Ortiz",
-          "pos": 3,
-          "clube": 262,
-          "pts": 0.5,
-          "conta": 0.5,
-          "situacao": "jogou"
-        },
-        {
           "id": 100842,
           "apelido": "Ruan",
           "pos": 3,
@@ -4411,12 +4402,21 @@
           "situacao": "jogou"
         },
         {
-          "id": 91473,
-          "apelido": "Erick Pulgar",
-          "pos": 4,
+          "id": 97867,
+          "apelido": "Léo Ortiz",
+          "pos": 3,
           "clube": 262,
-          "pts": 2.7,
-          "conta": 2.7,
+          "pts": 0.5,
+          "conta": 0.5,
+          "situacao": "jogou"
+        },
+        {
+          "id": 107231,
+          "apelido": "Danilo",
+          "pos": 4,
+          "clube": 263,
+          "pts": 4.3,
+          "conta": 4.3,
           "situacao": "jogou"
         },
         {
@@ -4430,12 +4430,21 @@
           "cap": true
         },
         {
-          "id": 107231,
-          "apelido": "Danilo",
+          "id": 91473,
+          "apelido": "Erick Pulgar",
           "pos": 4,
-          "clube": 263,
-          "pts": 4.3,
-          "conta": 4.3,
+          "clube": 262,
+          "pts": 2.7,
+          "conta": 2.7,
+          "situacao": "jogou"
+        },
+        {
+          "id": 94583,
+          "apelido": "Pedro",
+          "pos": 5,
+          "clube": 262,
+          "pts": 12.3,
+          "conta": 12.3,
           "situacao": "jogou"
         },
         {
@@ -4454,15 +4463,6 @@
           "clube": 264,
           "pts": 10.5,
           "conta": 10.5,
-          "situacao": "jogou"
-        },
-        {
-          "id": 94583,
-          "apelido": "Pedro",
-          "pos": 5,
-          "clube": 262,
-          "pts": 12.3,
-          "conta": 12.3,
           "situacao": "jogou"
         },
         {
@@ -4788,6 +4788,15 @@
           "situacao": "jogou"
         },
         {
+          "id": 68685,
+          "apelido": "Alan Patrick",
+          "pos": 4,
+          "clube": 285,
+          "pts": 4.8,
+          "conta": 4.8,
+          "situacao": "jogou"
+        },
+        {
           "id": 99440,
           "apelido": "Baralhas",
           "pos": 4,
@@ -4803,15 +4812,6 @@
           "clube": 277,
           "pts": 21.9,
           "conta": 21.9,
-          "situacao": "jogou"
-        },
-        {
-          "id": 68685,
-          "apelido": "Alan Patrick",
-          "pos": 4,
-          "clube": 285,
-          "pts": 4.8,
-          "conta": 4.8,
           "situacao": "jogou"
         },
         {
@@ -5001,21 +5001,21 @@
           "situacao": "jogou"
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
-          "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
-          "situacao": "jogou"
-        },
-        {
           "id": 84735,
           "apelido": "Jorginho",
           "pos": 4,
           "clube": 262,
           "pts": 4.9,
           "conta": 4.9,
+          "situacao": "jogou"
+        },
+        {
+          "id": 63007,
+          "apelido": "Neymar",
+          "pos": 4,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
           "situacao": "jogou"
         },
         {
@@ -5028,15 +5028,6 @@
           "situacao": "jogou"
         },
         {
-          "id": 130209,
-          "apelido": "Renê",
-          "pos": 5,
-          "clube": 287,
-          "pts": 17.3,
-          "conta": 17.3,
-          "situacao": "jogou"
-        },
-        {
           "id": 98873,
           "apelido": "Samuel Lino",
           "pos": 5,
@@ -5045,6 +5036,15 @@
           "conta": 14.55,
           "situacao": "jogou",
           "cap": true
+        },
+        {
+          "id": 130209,
+          "apelido": "Renê",
+          "pos": 5,
+          "clube": 287,
+          "pts": 17.3,
+          "conta": 17.3,
+          "situacao": "jogou"
         },
         {
           "id": 127871,
@@ -5166,21 +5166,21 @@
           "situacao": "jogou"
         },
         {
-          "id": 141131,
-          "apelido": "Vitão",
-          "pos": 3,
-          "clube": 282,
-          "pts": 3.9,
-          "conta": 3.9,
-          "situacao": "jogou"
-        },
-        {
           "id": 78248,
           "apelido": "Gustavo Henrique",
           "pos": 3,
           "clube": 264,
           "pts": 3.0,
           "conta": 3.0,
+          "situacao": "jogou"
+        },
+        {
+          "id": 141131,
+          "apelido": "Vitão",
+          "pos": 3,
+          "clube": 282,
+          "pts": 3.9,
+          "conta": 3.9,
           "situacao": "jogou"
         },
         {
@@ -5364,15 +5364,6 @@
           "situacao": "jogou"
         },
         {
-          "id": 130307,
-          "apelido": "Wallace",
-          "pos": 3,
-          "clube": 284,
-          "pts": -1.8,
-          "conta": -1.8,
-          "situacao": "jogou"
-        },
-        {
           "id": 78248,
           "apelido": "Gustavo Henrique",
           "pos": 3,
@@ -5382,12 +5373,12 @@
           "situacao": "jogou"
         },
         {
-          "id": 105436,
-          "apelido": "Carrascal",
-          "pos": 4,
-          "clube": 262,
-          "pts": 6.6,
-          "conta": 6.6,
+          "id": 130307,
+          "apelido": "Wallace",
+          "pos": 3,
+          "clube": 284,
+          "pts": -1.8,
+          "conta": -1.8,
           "situacao": "jogou"
         },
         {
@@ -5409,6 +5400,15 @@
           "situacao": "jogou"
         },
         {
+          "id": 105436,
+          "apelido": "Carrascal",
+          "pos": 4,
+          "clube": 262,
+          "pts": 6.6,
+          "conta": 6.6,
+          "situacao": "jogou"
+        },
+        {
           "id": 98873,
           "apelido": "Samuel Lino",
           "pos": 5,
@@ -5419,21 +5419,21 @@
           "cap": true
         },
         {
-          "id": 130209,
-          "apelido": "Renê",
-          "pos": 5,
-          "clube": 287,
-          "pts": 17.3,
-          "conta": 17.3,
-          "situacao": "jogou"
-        },
-        {
           "id": 118844,
           "apelido": "Kaio César",
           "pos": 5,
           "clube": 264,
           "pts": 10.5,
           "conta": 10.5,
+          "situacao": "jogou"
+        },
+        {
+          "id": 130209,
+          "apelido": "Renê",
+          "pos": 5,
+          "clube": 287,
+          "pts": 17.3,
+          "conta": 17.3,
           "situacao": "jogou"
         },
         {
@@ -6103,15 +6103,6 @@
           "jogo_invalido": true
         },
         {
-          "id": 116065,
-          "apelido": "Cuiabano",
-          "pos": 2,
-          "clube": 267,
-          "pts": 9.9,
-          "conta": 9.9,
-          "situacao": "jogou"
-        },
-        {
           "id": 89275,
           "apelido": "William",
           "pos": 2,
@@ -6120,6 +6111,15 @@
           "conta": null,
           "situacao": "nao_valido",
           "jogo_invalido": true
+        },
+        {
+          "id": 116065,
+          "apelido": "Cuiabano",
+          "pos": 2,
+          "clube": 267,
+          "pts": 9.9,
+          "conta": 9.9,
+          "situacao": "jogou"
         },
         {
           "id": 106593,
@@ -6152,6 +6152,15 @@
           "jogo_invalido": true
         },
         {
+          "id": 87863,
+          "apelido": "Arrascaeta",
+          "pos": 4,
+          "clube": 262,
+          "pts": 0.5,
+          "conta": 0.5,
+          "situacao": "jogou"
+        },
+        {
           "id": 141160,
           "apelido": "Zé Lucas",
           "pos": 4,
@@ -6160,15 +6169,6 @@
           "conta": null,
           "situacao": "nao_valido",
           "jogo_invalido": true
-        },
-        {
-          "id": 87863,
-          "apelido": "Arrascaeta",
-          "pos": 4,
-          "clube": 262,
-          "pts": 0.5,
-          "conta": 0.5,
-          "situacao": "jogou"
         },
         {
           "id": 103445,
@@ -6182,21 +6182,21 @@
           "jogo_invalido": true
         },
         {
-          "id": 116706,
-          "apelido": "Andrés Gómez",
-          "pos": 5,
-          "clube": 267,
-          "pts": 5.4,
-          "conta": 5.4,
-          "situacao": "jogou"
-        },
-        {
           "id": 94583,
           "apelido": "Pedro",
           "pos": 5,
           "clube": 262,
           "pts": 12.3,
           "conta": 12.3,
+          "situacao": "jogou"
+        },
+        {
+          "id": 116706,
+          "apelido": "Andrés Gómez",
+          "pos": 5,
+          "clube": 267,
+          "pts": 5.4,
+          "conta": 5.4,
           "situacao": "jogou"
         },
         {
@@ -6277,8 +6277,8 @@
           "situacao": "jogou"
         },
         {
-          "id": 105647,
-          "apelido": "Maurício",
+          "id": 70592,
+          "apelido": "Felipe Anderson",
           "pos": 4,
           "clube": 275,
           "pts": null,
@@ -6297,14 +6297,23 @@
           "jogo_invalido": true
         },
         {
-          "id": 70592,
-          "apelido": "Felipe Anderson",
+          "id": 105647,
+          "apelido": "Maurício",
           "pos": 4,
           "clube": 275,
           "pts": null,
           "conta": null,
           "situacao": "nao_valido",
           "jogo_invalido": true
+        },
+        {
+          "id": 143193,
+          "apelido": "Viveros",
+          "pos": 5,
+          "clube": 293,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_jogou"
         },
         {
           "id": 113103,
@@ -6326,15 +6335,6 @@
           "conta": null,
           "situacao": "nao_valido",
           "jogo_invalido": true
-        },
-        {
-          "id": 143193,
-          "apelido": "Viveros",
-          "pos": 5,
-          "clube": 293,
-          "pts": null,
-          "conta": null,
-          "situacao": "nao_jogou"
         },
         {
           "id": 110506,
@@ -6412,12 +6412,12 @@
           "jogo_invalido": true
         },
         {
-          "id": 63007,
-          "apelido": "Neymar",
+          "id": 98517,
+          "apelido": "Jean Lucas",
           "pos": 4,
-          "clube": 277,
-          "pts": 21.9,
-          "conta": 21.9,
+          "clube": 265,
+          "pts": 2.0,
+          "conta": 2.0,
           "situacao": "jogou"
         },
         {
@@ -6431,21 +6431,12 @@
           "cap": true
         },
         {
-          "id": 98517,
-          "apelido": "Jean Lucas",
+          "id": 63007,
+          "apelido": "Neymar",
           "pos": 4,
-          "clube": 265,
-          "pts": 2.0,
-          "conta": 2.0,
-          "situacao": "jogou"
-        },
-        {
-          "id": 109401,
-          "apelido": "Erick Pulga",
-          "pos": 5,
-          "clube": 265,
-          "pts": 5.1,
-          "conta": 5.1,
+          "clube": 277,
+          "pts": 21.9,
+          "conta": 21.9,
           "situacao": "jogou"
         },
         {
@@ -6466,6 +6457,15 @@
           "conta": null,
           "situacao": "nao_valido",
           "jogo_invalido": true
+        },
+        {
+          "id": 109401,
+          "apelido": "Erick Pulga",
+          "pos": 5,
+          "clube": 265,
+          "pts": 5.1,
+          "conta": 5.1,
+          "situacao": "jogou"
         },
         {
           "id": 40990,
@@ -6506,15 +6506,6 @@
           "jogo_invalido": true
         },
         {
-          "id": 105664,
-          "apelido": "Walter Clar",
-          "pos": 2,
-          "clube": 1,
-          "pts": null,
-          "conta": null,
-          "situacao": "aguardando"
-        },
-        {
           "id": 78850,
           "apelido": "Reinaldo",
           "pos": 2,
@@ -6524,13 +6515,13 @@
           "situacao": "jogou"
         },
         {
-          "id": 117330,
-          "apelido": "Robert Renan",
-          "pos": 3,
-          "clube": 267,
+          "id": 105664,
+          "apelido": "Walter Clar",
+          "pos": 2,
+          "clube": 1,
           "pts": null,
           "conta": null,
-          "situacao": "nao_jogou"
+          "situacao": "aguardando"
         },
         {
           "id": 97653,
@@ -6543,6 +6534,15 @@
           "jogo_invalido": true
         },
         {
+          "id": 117330,
+          "apelido": "Robert Renan",
+          "pos": 3,
+          "clube": 267,
+          "pts": null,
+          "conta": null,
+          "situacao": "nao_jogou"
+        },
+        {
           "id": 142279,
           "apelido": "Nuno Moreira",
           "pos": 4,
@@ -6550,6 +6550,15 @@
           "pts": null,
           "conta": null,
           "situacao": "nao_jogou"
+        },
+        {
+          "id": 71123,
+          "apelido": "Thiago Mendes",
+          "pos": 4,
+          "clube": 267,
+          "pts": 4.0,
+          "conta": 4.0,
+          "situacao": "jogou"
         },
         {
           "id": 93790,
@@ -6560,15 +6569,6 @@
           "conta": null,
           "situacao": "nao_valido",
           "jogo_invalido": true
-        },
-        {
-          "id": 71123,
-          "apelido": "Thiago Mendes",
-          "pos": 4,
-          "clube": 267,
-          "pts": 4.0,
-          "conta": 4.0,
-          "situacao": "jogou"
         },
         {
           "id": 142004,
