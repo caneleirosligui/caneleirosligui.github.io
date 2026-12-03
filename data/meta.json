@@ -3,13 +3,13 @@
   "liga": "CANELEIROS LIGUI",
   "temporada": 2026,
   "rodada_atual": 38,
-  "ultima_rodada_encerrada": 37,
+  "ultima_rodada_encerrada": 38,
   "rodada_parcial": null,
   "rodada_final": 38,
-  "status_mercado": 1,
-  "status_mercado_nome": "aberto",
+  "status_mercado": 6,
+  "status_mercado_nome": "desconhecido",
   "bola_rolando": false,
-  "atualizado_em": "2026-11-30T10:43:00-03:00",
+  "atualizado_em": "2026-12-03T17:33:10-03:00",
   "fonte_api": "https://api.cartola.globo.com",
   "nota_pontos": "O campo 'pontos' da API já inclui o capitão. O campo 'patrimonio' no endpoint /time/id/{id}/{rodada} é histórico daquela rodada. As rodadas 37 e 38 entram na classificação, nas medalhas e no recorde; as copas terminam na 36."
 }

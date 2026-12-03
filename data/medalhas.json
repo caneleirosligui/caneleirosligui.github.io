@@ -1,5 +1,5 @@
 {
-  "rodada_referencia": 37,
+  "rodada_referencia": 38,
   "quadro": [
     {
       "posicao": 1,
@@ -37,7 +37,7 @@
       "nome": "Bom Vasco F.C.",
       "dono": "Marcelo B Jagger",
       "ouro": 3,
-      "prata": 2,
+      "prata": 3,
       "bronze": 1,
       "campeao": false
     },
@@ -93,6 +93,16 @@
     },
     {
       "posicao": 10,
+      "time_id": 133633,
+      "nome": "Lusa Cruzmaltina J.R",
+      "dono": "Juninho (Raimundo)",
+      "ouro": 2,
+      "prata": 1,
+      "bronze": 0,
+      "campeao": false
+    },
+    {
+      "posicao": 11,
       "time_id": 1280429,
       "nome": "C.R.Fabio1982",
       "dono": "Fábio",
@@ -102,7 +112,7 @@
       "campeao": false
     },
     {
-      "posicao": 11,
+      "posicao": 12,
       "time_id": 25906859,
       "nome": "Albus SEP Ousado 2",
       "dono": "Luis Didi",
@@ -112,7 +122,7 @@
       "campeao": false
     },
     {
-      "posicao": 12,
+      "posicao": 13,
       "time_id": 114758,
       "nome": "CWB - BSB",
       "dono": "Marcelo Botelho",
@@ -122,7 +132,7 @@
       "campeao": false
     },
     {
-      "posicao": 13,
+      "posicao": 14,
       "time_id": 8895226,
       "nome": "CoelhoBsb",
       "dono": "Michael",
@@ -132,7 +142,7 @@
       "campeao": false
     },
     {
-      "posicao": 14,
+      "posicao": 15,
       "time_id": 13912141,
       "nome": "Luigi F.G.C.",
       "dono": "Luigi",
@@ -142,7 +152,7 @@
       "campeao": false
     },
     {
-      "posicao": 15,
+      "posicao": 16,
       "time_id": 25544980,
       "nome": "Flagunner20",
       "dono": "Tarek",
@@ -152,20 +162,10 @@
       "campeao": false
     },
     {
-      "posicao": 16,
+      "posicao": 17,
       "time_id": 14413433,
       "nome": "Canucs",
       "dono": "Marcelo Paz",
-      "ouro": 1,
-      "prata": 1,
-      "bronze": 0,
-      "campeao": false
-    },
-    {
-      "posicao": 17,
-      "time_id": 133633,
-      "nome": "Lusa Cruzmaltina J.R",
-      "dono": "Juninho (Raimundo)",
       "ouro": 1,
       "prata": 1,
       "bronze": 0,
@@ -178,7 +178,7 @@
       "dono": "Rafael Candelária",
       "ouro": 1,
       "prata": 0,
-      "bronze": 2,
+      "bronze": 3,
       "campeao": false
     },
     {
@@ -1318,6 +1318,32 @@
           "nome": "Bom Vasco F.C.",
           "dono": "Marcelo B Jagger",
           "pontos": 109.7998
+        }
+      ]
+    },
+    "38": {
+      "ouro": [
+        {
+          "time_id": 133633,
+          "nome": "Lusa Cruzmaltina J.R",
+          "dono": "Juninho (Raimundo)",
+          "pontos": 118.8101
+        }
+      ],
+      "prata": [
+        {
+          "time_id": 14773279,
+          "nome": "Bom Vasco F.C.",
+          "dono": "Marcelo B Jagger",
+          "pontos": 111.5098
+        }
+      ],
+      "bronze": [
+        {
+          "time_id": 13981183,
+          "nome": "FielMetal",
+          "dono": "Rafael Candelária",
+          "pontos": 109.25
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "rodada_referencia": 37,
+  "rodada_referencia": 38,
   "pontos": 145.4902,
   "vencedores": [
     {
@@ -459,6 +459,18 @@
           "nome": "Cruzmaltinus",
           "dono": "Wilson",
           "pontos": 119.5601
+        }
+      ]
+    },
+    {
+      "rodada": 38,
+      "pontos": 118.8101,
+      "times": [
+        {
+          "time_id": 133633,
+          "nome": "Lusa Cruzmaltina J.R",
+          "dono": "Juninho (Raimundo)",
+          "pontos": 118.8101
         }
       ]
     }

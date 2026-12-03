@@ -3,14 +3,14 @@
   "taxa": 100,
   "arrecadado": 3500,
   "total_distribuido": 3500,
-  "rodada_referencia": 37,
+  "rodada_referencia": 38,
   "itens": [
     {
       "id": "geral_1",
       "label": "1º na classificação geral",
       "valor": 800,
-      "status": "provisorio",
-      "situacao": "líder no momento",
+      "status": "definido",
+      "situacao": "campeão",
       "ganhadores": [
         {
           "time_id": 18046434,
@@ -23,22 +23,8 @@
       "id": "geral_2",
       "label": "2º na classificação geral",
       "valor": 600,
-      "status": "provisorio",
-      "situacao": "líder no momento",
-      "ganhadores": [
-        {
-          "time_id": 3057019,
-          "nome": "MarkPlay FC",
-          "dono": "Marquinhos"
-        }
-      ]
-    },
-    {
-      "id": "geral_3",
-      "label": "3º na classificação geral",
-      "valor": 400,
-      "status": "provisorio",
-      "situacao": "líder no momento",
+      "status": "definido",
+      "situacao": "campeão",
       "ganhadores": [
         {
           "time_id": 14773279,
@@ -48,11 +34,25 @@
       ]
     },
     {
+      "id": "geral_3",
+      "label": "3º na classificação geral",
+      "valor": 400,
+      "status": "definido",
+      "situacao": "campeão",
+      "ganhadores": [
+        {
+          "time_id": 3057019,
+          "nome": "MarkPlay FC",
+          "dono": "Marquinhos"
+        }
+      ]
+    },
+    {
       "id": "geral_4",
       "label": "4º na classificação geral",
       "valor": 300,
-      "status": "provisorio",
-      "situacao": "líder no momento",
+      "status": "definido",
+      "situacao": "campeão",
       "ganhadores": [
         {
           "time_id": 3384630,
@@ -65,8 +65,8 @@
       "id": "geral_5",
       "label": "5º na classificação geral",
       "valor": 200,
-      "status": "provisorio",
-      "situacao": "líder no momento",
+      "status": "definido",
+      "situacao": "campeão",
       "ganhadores": [
         {
           "time_id": 13979075,
@@ -135,8 +135,8 @@
       "id": "maior_pontuacao",
       "label": "Maior pontuação de uma rodada",
       "valor": 200,
-      "status": "provisorio",
-      "situacao": "líder no momento",
+      "status": "definido",
+      "situacao": "campeão",
       "ganhadores": [
         {
           "time_id": 1280429,
@@ -151,8 +151,8 @@
       "id": "quadro_medalhas",
       "label": "Quadro de medalhas",
       "valor": 200,
-      "status": "provisorio",
-      "situacao": "líder no momento",
+      "status": "definido",
+      "situacao": "campeão",
       "ganhadores": [
         {
           "time_id": 4822028,
