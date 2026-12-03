@@ -1,0 +1,27 @@
+{
+  "temporada": 2027,
+  "atualizado_em": "2026-12-03T20:10:00-03:00",
+  "inscritos": [
+    {
+      "ordem": 1,
+      "time_id": 3384630,
+      "nome": "MauroGalodoido",
+      "dono": "Mauro",
+      "escudo": "https://s2-cartola.glbimg.com/ukII-x1blJp0gB8m3yC__-ipqHE=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/f3/19/17/005cf60c98-25bf-4493-b95a-9556b1ecfaf320260116181917"
+    },
+    {
+      "ordem": 2,
+      "time_id": 14773279,
+      "nome": "Bom Vasco F.C.",
+      "dono": "Marcelo B Jagger",
+      "escudo": "https://s2-cartola.glbimg.com/yTL1FH77NEaPkupBzP3KfBfA8e8=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/ee/34/51/0026a84bab-6369-44d2-8875-c3798132cfee20260113133451"
+    },
+    {
+      "ordem": 3,
+      "time_id": 25372106,
+      "nome": "FOX AVENGERS",
+      "dono": "Flávio Abreu",
+      "escudo": "https://s2-cartola.glbimg.com/-Wj-bLhm62utA4OT1x-VnJYSJHg=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/59/06/28/005d3b3a48-adfa-40f9-99aa-b8b068c94b5920260113200628"
+    }
+  ]
+}

@@ -110,6 +110,7 @@
     if (!h || h === "inicio" || h === "home") return { view: "inicio" };
     if (h === "medalhas") return { view: "medalhas" };
     if (h === "parciais") return { view: "parciais" };
+    if (h === "2027") return { view: "2027" };
     const m = h.match(/^copa-([1-4])$/);
     if (m) return { view: "copa", n: Number(m[1]) };
     return { view: "inicio" };
@@ -125,6 +126,7 @@
     if (rota.view === "medalhas") return "Medalhas — Caneleiros Ligui 2026";
     if (rota.view === "parciais") return "Parciais — Caneleiros Ligui 2026";
     if (rota.view === "copa") return "Copa " + rota.n + " — Caneleiros Ligui 2026";
+    if (rota.view === "2027") return "Caneleiros Ligui 2027";
     return "Caneleiros Ligui 2026";
   }
 
@@ -139,18 +141,26 @@
   }
 
   function setNav(rota) {
+    const em2027 = rota.view === "2027";
+    const btn2027 = $("btn-2027");
+    if (btn2027) {
+      if (em2027) btn2027.setAttribute("aria-current", "page");
+      else btn2027.removeAttribute("aria-current");
+    }
     document.querySelectorAll(".nav > a").forEach((a) => {
-      const on = (rota.view === "inicio" && a.dataset.nav === "inicio") ||
+      const on = !em2027 && (
+        (rota.view === "inicio" && a.dataset.nav === "inicio") ||
         (rota.view === "medalhas" && a.dataset.nav === "medalhas") ||
-        (rota.view === "parciais" && a.dataset.nav === "parciais");
+        (rota.view === "parciais" && a.dataset.nav === "parciais")
+      );
       if (on) a.setAttribute("aria-current", "page");
       else a.removeAttribute("aria-current");
     });
     const wrap = document.querySelector(".nav-copas");
-    wrap.dataset.ativa = rota.view === "copa" ? "true" : "false";
+    wrap.dataset.ativa = (!em2027 && rota.view === "copa") ? "true" : "false";
     document.querySelectorAll("#menu-copas a").forEach((a) => {
       const n = Number(a.dataset.copa);
-      if (rota.view === "copa" && rota.n === n) a.setAttribute("aria-current", "page");
+      if (!em2027 && rota.view === "copa" && rota.n === n) a.setAttribute("aria-current", "page");
       else a.removeAttribute("aria-current");
     });
   }
@@ -632,16 +642,76 @@
     });
   }
 
+  const VERSAO_INSCRITOS_2027 = "20261203-2027";
+
+  async function carregarInscritos2027() {
+    if (ESTADO.inscritos2027) return ESTADO.inscritos2027;
+    const resp = await fetch("data/inscritos_2027.json?v=" + VERSAO_INSCRITOS_2027, { cache: "no-cache" });
+    if (!resp.ok) throw new Error("HTTP " + resp.status);
+    ESTADO.inscritos2027 = await resp.json();
+    return ESTADO.inscritos2027;
+  }
+
+  function render2027(dados) {
+    const dest = $("view-2027");
+    const lista = (dados && dados.inscritos) || [];
+    const n = lista.length;
+    const contador = n === 1 ? "1 inscrito confirmado" : n + " inscritos confirmados";
+    const items = lista.map((t, i) => {
+      const ordem = t.ordem != null ? t.ordem : i + 1;
+      return `<li>
+      <span class="pos">${esc(ordem)}</span>
+      ${escudo(t.escudo, t.nome)}
+      <span>
+        <span class="time-nome">${esc(t.nome)}</span>
+        ${t.dono ? `<span class="time-dono"><br>${esc(t.dono)}</span>` : ""}
+      </span>
+    </li>`;
+    }).join("");
+    dest.innerHTML = `
+      <section class="card hero-2027">
+        <p class="rotulo">Temporada 2027</p>
+        <h2>Caneleiros Ligui 2027</h2>
+        <p class="contador-2027">${esc(contador)}</p>
+      </section>
+      <section class="card">
+        <h2>Inscritos confirmados</h2>
+        ${n ? `<ol class="lista-inscritos">${items}</ol>` : "<p>Ainda não há inscritos confirmados.</p>"}
+      </section>
+      <p class="voltar-wrap"><a href="#inicio" class="voltar-2026">Voltar para 2026</a></p>`;
+  }
+
+  async function render2027View() {
+    const dest = $("view-2027");
+    dest.innerHTML = `<p class="status-msg">Carregando inscritos…</p>`;
+    try {
+      const dados = await carregarInscritos2027();
+      if (parseHash().view !== "2027") return;
+      render2027(dados);
+    } catch (err) {
+      if (parseHash().view !== "2027") return;
+      dest.innerHTML = `<p class="status-msg erro">Não foi possível carregar os inscritos de 2027.</p>`;
+      console.error(err);
+    }
+  }
+
   function mostrar(rota) {
     setNav(rota);
     $("view-inicio").hidden = rota.view !== "inicio";
     $("view-medalhas").hidden = rota.view !== "medalhas";
     $("view-copa").hidden = rota.view !== "copa";
     $("view-parciais").hidden = rota.view !== "parciais";
-    if (rota.view === "inicio") renderInicio(ESTADO.dados);
-    if (rota.view === "medalhas") renderMedalhas(ESTADO.dados);
-    if (rota.view === "copa") renderCopa(ESTADO.dados, rota.n);
-    if (rota.view === "parciais") renderParciais(ESTADO.dados, ESTADO.parciais);
+    $("view-2027").hidden = rota.view !== "2027";
+    if (rota.view === "2027") {
+      $("meta-linha").textContent = "Inscrições da temporada 2027";
+      render2027View();
+    } else {
+      if (ESTADO.dados) renderMeta(ESTADO.dados);
+      if (rota.view === "inicio") renderInicio(ESTADO.dados);
+      if (rota.view === "medalhas") renderMedalhas(ESTADO.dados);
+      if (rota.view === "copa") renderCopa(ESTADO.dados, rota.n);
+      if (rota.view === "parciais") renderParciais(ESTADO.dados, ESTADO.parciais);
+    }
     fecharMenu();
     window.scrollTo(0, 0);
   }
