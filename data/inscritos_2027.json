@@ -1,6 +1,6 @@
 {
   "temporada": 2027,
-  "atualizado_em": "2026-12-03T20:10:00-03:00",
+  "atualizado_em": "2026-12-03T20:24:00-03:00",
   "inscritos": [
     {
       "ordem": 1,
@@ -22,6 +22,20 @@
       "nome": "FOX AVENGERS",
       "dono": "Flávio Abreu",
       "escudo": "https://s2-cartola.glbimg.com/-Wj-bLhm62utA4OT1x-VnJYSJHg=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/59/06/28/005d3b3a48-adfa-40f9-99aa-b8b068c94b5920260113200628"
+    },
+    {
+      "ordem": 4,
+      "time_id": 3057019,
+      "nome": "MarkPlay FC",
+      "dono": "Marquinhos",
+      "escudo": "https://s2-cartola.glbimg.com/wmOGOb5Q5I7KxE2ZrYkQRX7kwxM=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/54/22/35/009cbf33b8-2b22-4544-9c25-50c73a57345420260122132235"
+    },
+    {
+      "ordem": 5,
+      "time_id": 13979075,
+      "nome": "Hysterical Dog",
+      "dono": "Renato",
+      "escudo": "https://s2-cartola.glbimg.com/_ffgFO0zA_iQOMn1pV9l8HsGBgs=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_svg_163/escudo/f9/17/25/005a9b1e7c-b7f1-4ce7-96a9-52d96c3112f920200721191725"
     }
   ]
 }
