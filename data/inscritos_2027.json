@@ -1,6 +1,6 @@
 {
   "temporada": 2027,
-  "atualizado_em": "2026-12-03T20:24:00-03:00",
+  "atualizado_em": "2026-12-03T21:10:19-03:00",
   "inscritos": [
     {
       "ordem": 1,
@@ -36,6 +36,22 @@
       "nome": "Hysterical Dog",
       "dono": "Renato",
       "escudo": "https://s2-cartola.glbimg.com/_ffgFO0zA_iQOMn1pV9l8HsGBgs=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_svg_163/escudo/f9/17/25/005a9b1e7c-b7f1-4ce7-96a9-52d96c3112f920200721191725"
+    },
+    {
+      "ordem": 6,
+      "time_id": 4822028,
+      "nome": "Rangel Madrid CF",
+      "dono": "Fábio Rangel",
+      "escudo": "https://s2-cartola.glbimg.com/2HFvF_mZfHE4uQF2dRIRtzdpdtI=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/66/38/10/00154ee3d9-f196-4ab4-9209-8a36d741cb6620260114073810",
+      "pago": true
+    },
+    {
+      "ordem": 7,
+      "time_id": 18046434,
+      "nome": "FLASTAR FC",
+      "dono": "Amauri",
+      "escudo": "https://s2-cartola.glbimg.com/g2MztGrMsh4OyjgDM8eZ85NJ19k=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/de/22/02/00aaf1bb21-6c66-465b-ba30-964f0603e3de20260113172202",
+      "pago": true
     }
   ]
 }
