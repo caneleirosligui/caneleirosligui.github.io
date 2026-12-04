@@ -722,3 +722,131 @@ h3 {
   border-color: var(--gold-dim);
   color: var(--gold);
 }
+
+/* Formulário de inscrição 2027 e modo admin */
+.sub-i27 { margin: 0.35rem 0 0.8rem; color: var(--muted); font-size: 0.9rem; }
+.form-i27 label,
+.editor-i27 label,
+.admin-i27.login label {
+  display: block;
+  margin: 0.6rem 0 0.25rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+.form-i27 input,
+.editor-i27 input[type="text"],
+.editor-i27 input:not([type]),
+.editor-i27 select,
+.admin-i27.login input {
+  display: block;
+  width: 100%;
+  min-height: 2.7rem;
+  padding: 0.5rem 0.7rem;
+  border-radius: 0.6rem;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 1rem; /* evita zoom no iOS */
+  margin-top: 0.2rem;
+}
+.form-i27 input:focus-visible,
+.editor-i27 input:focus-visible,
+.editor-i27 select:focus-visible,
+.admin-i27.login input:focus-visible { outline: 2px solid var(--gold); outline-offset: 1px; }
+.btn-inscrever {
+  display: block;
+  width: 100%;
+  min-height: 2.9rem;
+  margin-top: 1rem;
+  border-radius: 999px;
+  border: 1px solid #f6e09a;
+  background: linear-gradient(180deg, #ffe38a 0%, #e2b039 48%, #c48a12 100%);
+  color: #102116;
+  font: inherit;
+  font-weight: 800;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.btn-inscrever:disabled { opacity: 0.55; cursor: not-allowed; }
+.dica-i27 { margin: 0.5rem 0 0; color: var(--muted); font-size: 0.82rem; text-align: center; }
+
+.msg-i27 {
+  margin: 0.8rem 0 0;
+  padding: 0.6rem 0.75rem;
+  border-radius: 0.6rem;
+  border: 1px solid var(--line);
+  background: var(--bg-2);
+  font-size: 0.9rem;
+}
+.msg-i27.ok { border-color: #4f8f5c; color: var(--win); }
+.msg-i27.erro { border-color: #a35a5a; color: var(--danger); }
+
+.topo-lista-i27 { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; }
+.topo-lista-i27 h2 { margin: 0; }
+.topo-lista-i27 .contador-2027 { margin: 0; }
+.aviso-i27 { margin: 0.5rem 0 0; font-size: 0.82rem; color: var(--muted); }
+
+.lista-i27 li { grid-template-columns: 1.7rem 2.1rem 1fr; }
+.lista-i27 li > .acoes-i27,
+.lista-i27 li > .editor-i27 { grid-column: 1 / -1; }
+.badges-i27 { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.3rem; }
+.badge-i27 {
+  display: inline-block;
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.4;
+  border: 1px solid transparent;
+}
+.badge-i27.pago { background: #1f4d2b; border-color: #4f8f5c; color: var(--win); }
+.badge-i27.aguardando { background: #4a3a10; border-color: var(--gold-dim); color: var(--prize-ink); }
+.badge-i27.revisao { background: transparent; border-color: var(--line); color: var(--muted); font-weight: 600; }
+
+.acoes-i27 { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.2rem; }
+.btn-i27 {
+  min-height: 2.5rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--bg-2);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.btn-i27.prim { background: var(--gold); border-color: #f6e09a; color: #102116; }
+.btn-i27.perigo { border-color: #a35a5a; color: var(--danger); }
+.btn-i27:disabled { opacity: 0.55; }
+
+.editor-i27 {
+  padding: 0.3rem 0 0.6rem;
+}
+.editor-i27 .check-i27 { display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; color: var(--text); }
+.editor-i27 .check-i27 input { width: 1.2rem; height: 1.2rem; min-height: 0; margin: 0; }
+
+.admin-i27 { margin: 0.6rem 0 0; display: flex; justify-content: center; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+.admin-i27.login,
+.admin-i27.ativo {
+  display: block;
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+  background: var(--surface);
+}
+.admin-i27.ativo { display: flex; justify-content: space-between; }
+.btn-admin-i27 {
+  background: transparent;
+  border: 0;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.8rem;
+  padding: 0.5rem 0.8rem;
+  min-height: 2.4rem;
+  cursor: pointer;
+  opacity: 0.8;
+}
+.btn-admin-i27:hover, .btn-admin-i27:focus-visible { opacity: 1; color: var(--text); }
