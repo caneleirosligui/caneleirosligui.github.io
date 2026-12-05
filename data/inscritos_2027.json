@@ -1,57 +1,96 @@
 {
   "temporada": 2027,
-  "atualizado_em": "2026-12-03T21:10:19-03:00",
+  "atualizado_em": "2026-12-04T21:37:50-03:00",
   "inscritos": [
     {
       "ordem": 1,
+      "id": "seed-3384630",
       "time_id": 3384630,
       "nome": "MauroGalodoido",
       "dono": "Mauro",
-      "escudo": "https://s2-cartola.glbimg.com/ukII-x1blJp0gB8m3yC__-ipqHE=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/f3/19/17/005cf60c98-25bf-4493-b95a-9556b1ecfaf320260116181917"
+      "escudo": "https://s2-cartola.glbimg.com/ukII-x1blJp0gB8m3yC__-ipqHE=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/f3/19/17/005cf60c98-25bf-4493-b95a-9556b1ecfaf320260116181917",
+      "pago": true,
+      "precisa_revisao": false
     },
     {
       "ordem": 2,
+      "id": "seed-14773279",
       "time_id": 14773279,
       "nome": "Bom Vasco F.C.",
       "dono": "Marcelo B Jagger",
-      "escudo": "https://s2-cartola.glbimg.com/yTL1FH77NEaPkupBzP3KfBfA8e8=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/ee/34/51/0026a84bab-6369-44d2-8875-c3798132cfee20260113133451"
+      "escudo": "https://s2-cartola.glbimg.com/yTL1FH77NEaPkupBzP3KfBfA8e8=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/ee/34/51/0026a84bab-6369-44d2-8875-c3798132cfee20260113133451",
+      "pago": true,
+      "precisa_revisao": false
     },
     {
       "ordem": 3,
+      "id": "seed-25372106",
       "time_id": 25372106,
       "nome": "FOX AVENGERS",
       "dono": "Flávio Abreu",
-      "escudo": "https://s2-cartola.glbimg.com/-Wj-bLhm62utA4OT1x-VnJYSJHg=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/59/06/28/005d3b3a48-adfa-40f9-99aa-b8b068c94b5920260113200628"
+      "escudo": "https://s2-cartola.glbimg.com/-Wj-bLhm62utA4OT1x-VnJYSJHg=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/59/06/28/005d3b3a48-adfa-40f9-99aa-b8b068c94b5920260113200628",
+      "pago": true,
+      "precisa_revisao": false
     },
     {
       "ordem": 4,
+      "id": "seed-3057019",
       "time_id": 3057019,
       "nome": "MarkPlay FC",
       "dono": "Marquinhos",
-      "escudo": "https://s2-cartola.glbimg.com/wmOGOb5Q5I7KxE2ZrYkQRX7kwxM=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/54/22/35/009cbf33b8-2b22-4544-9c25-50c73a57345420260122132235"
+      "escudo": "https://s2-cartola.glbimg.com/wmOGOb5Q5I7KxE2ZrYkQRX7kwxM=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/54/22/35/009cbf33b8-2b22-4544-9c25-50c73a57345420260122132235",
+      "pago": true,
+      "precisa_revisao": false
     },
     {
       "ordem": 5,
+      "id": "seed-13979075",
       "time_id": 13979075,
       "nome": "Hysterical Dog",
       "dono": "Renato",
-      "escudo": "https://s2-cartola.glbimg.com/_ffgFO0zA_iQOMn1pV9l8HsGBgs=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_svg_163/escudo/f9/17/25/005a9b1e7c-b7f1-4ce7-96a9-52d96c3112f920200721191725"
+      "escudo": "https://s2-cartola.glbimg.com/_ffgFO0zA_iQOMn1pV9l8HsGBgs=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_svg_163/escudo/f9/17/25/005a9b1e7c-b7f1-4ce7-96a9-52d96c3112f920200721191725",
+      "pago": true,
+      "precisa_revisao": false
     },
     {
       "ordem": 6,
+      "id": "imx885qql038s",
       "time_id": 4822028,
       "nome": "Rangel Madrid CF",
       "dono": "Fábio Rangel",
       "escudo": "https://s2-cartola.glbimg.com/2HFvF_mZfHE4uQF2dRIRtzdpdtI=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/66/38/10/00154ee3d9-f196-4ab4-9209-8a36d741cb6620260114073810",
-      "pago": true
+      "pago": true,
+      "precisa_revisao": false
     },
     {
       "ordem": 7,
+      "id": "imx888zztizbf",
       "time_id": 18046434,
       "nome": "FLASTAR FC",
       "dono": "Amauri",
       "escudo": "https://s2-cartola.glbimg.com/g2MztGrMsh4OyjgDM8eZ85NJ19k=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/de/22/02/00aaf1bb21-6c66-465b-ba30-964f0603e3de20260113172202",
-      "pago": true
+      "pago": true,
+      "precisa_revisao": false
+    },
+    {
+      "ordem": 8,
+      "id": "imx89tyod2alt",
+      "time_id": 13988691,
+      "nome": "Big Head Mengão",
+      "dono": "Flavio Henrique",
+      "escudo": "https://s2-cartola.glbimg.com/3UuqoLB8Pofp-JCFAaDAkB6j3rY=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/c4/28/51/008f0fc10b-24bd-4a11-a022-36a1deda3fc420260113212851",
+      "pago": true,
+      "precisa_revisao": false
+    },
+    {
+      "ordem": 9,
+      "id": "imx8azrjosv1i",
+      "time_id": 222961,
+      "nome": "Bocó H7 FC",
+      "dono": "Hugo",
+      "escudo": "https://s2-cartola.glbimg.com/1p6D5s0cLw7wM8CfnRtQ_SE2_R0=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/fe/37/51/00b5d29339-2f0e-42e4-b91f-c7483a9f76fe20260119183751",
+      "pago": false,
+      "precisa_revisao": false
     }
   ]
 }
