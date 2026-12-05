@@ -850,3 +850,23 @@ h3 {
   opacity: 0.8;
 }
 .btn-admin-i27:hover, .btn-admin-i27:focus-visible { opacity: 1; color: var(--text); }
+
+.carregando-i27 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  min-height: 6.5rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.spinner-i27 {
+  width: 1.15rem;
+  height: 1.15rem;
+  border: 2px solid var(--line);
+  border-top-color: var(--gold);
+  border-radius: 50%;
+  animation: spin-i27 0.7s linear infinite;
+  flex: 0 0 auto;
+}
+@keyframes spin-i27 { to { transform: rotate(360deg); } }

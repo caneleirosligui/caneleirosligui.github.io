@@ -646,18 +646,19 @@
 
   /* URL do Web App do Google Apps Script (trocar após o deploy). */
   const INSCRICOES_2027_API = "https://script.google.com/macros/s/AKfycbyrFejDaJiwBSu5NWcIWkc-yNlW7z9qxnGwMhOxaPjRLj7IjJXddvjLoA4fDqOjXVxH/exec";
-  const VERSAO_INSCRITOS_2027 = "20261203-2027b";
+  const VERSAO_INSCRITOS_2027 = "20261204-2027c";
   const CHAVE_PIN = "caneleiros2027_admin_pin";
 
   const I27 = {
     entries: null,      // lista atual (API ou fallback)
-    fonte: null,        // "api" | "arquivo"
+    fonte: null,        // "api" | "arquivo" | null (carregando)
     teams: [],          // 35 times de 2026
     pin: null,          // PIN do admin (somente sessionStorage)
     editId: null,
     abrirLogin: false,
     busy: false,
     msg: null,          // { tipo: "ok" | "erro" | "info", html }
+    apiPromise: null,   // prefetch da API, iniciado no carregamento da página
   };
 
   try { I27.pin = sessionStorage.getItem(CHAVE_PIN) || null; } catch (e) { I27.pin = null; }
@@ -738,20 +739,34 @@
     if (!resp.ok) throw new Error("HTTP " + resp.status);
     const j = await resp.json();
     return (j.inscritos || []).map((t) => ({
-      id: "seed-" + t.time_id,
+      id: t.id || (t.time_id != null ? "seed-" + t.time_id : ""),
       nome_pessoa: t.dono || "",
       nome_time: t.nome,
       time_id: t.time_id || null,
       escudo: t.escudo || "",
-      encontrado_2026: true,
-      precisa_revisao: false,
-      pago: true,
+      encontrado_2026: t.encontrado_2026 !== false,
+      precisa_revisao: !!t.precisa_revisao,
+      pago: Object.prototype.hasOwnProperty.call(t, "pago") ? !!t.pago : true,
     }));
+  }
+
+  function precarregarInscritos2027() {
+    if (!apiConfigurada()) return null;
+    if (I27.apiPromise) return I27.apiPromise;
+    I27.apiPromise = apiGet().then((entries) => {
+      I27.entries = entries;
+      I27.fonte = "api";
+      return entries;
+    }).catch((err) => {
+      I27.apiPromise = null;
+      throw err;
+    });
+    return I27.apiPromise;
   }
 
   async function apiGet() {
     const ctl = new AbortController();
-    const tm = setTimeout(() => ctl.abort(), 12000);
+    const tm = setTimeout(() => ctl.abort(), 8000);
     try {
       const resp = await fetch(INSCRICOES_2027_API + (INSCRICOES_2027_API.includes("?") ? "&" : "?") + "t=" + Date.now(), { signal: ctl.signal });
       if (!resp.ok) throw new Error("HTTP " + resp.status);
@@ -867,20 +882,32 @@
   function renderLista27() {
     const dest = $("lista-i27");
     if (!dest) return;
+    const carregando = I27.fonte == null;
     const lista = I27.entries || [];
     const n = lista.length;
     const pagos = lista.filter((t) => t.pago).length;
     const cont = $("contador-i27");
-    if (cont) cont.textContent = `${n} ${n === 1 ? "inscrito" : "inscritos"} · ${pagos} ${pagos === 1 ? "pago" : "pagos"}`;
-    dest.innerHTML = n
-      ? `<ol class="lista-inscritos lista-i27">${lista.map(htmlItem).join("")}</ol>`
-      : "<p>Ainda não há inscritos.</p>";
+    if (cont) {
+      cont.textContent = carregando
+        ? "…"
+        : `${n} ${n === 1 ? "inscrito" : "inscritos"} · ${pagos} ${pagos === 1 ? "pago" : "pagos"}`;
+    }
+    if (carregando) {
+      dest.innerHTML = `<div class="carregando-i27" role="status"><span class="spinner-i27" aria-hidden="true"></span> Carregando inscritos…</div>`;
+    } else {
+      dest.innerHTML = n
+        ? `<ol class="lista-inscritos lista-i27">${lista.map(htmlItem).join("")}</ol>`
+        : "<p>Ainda não há inscritos.</p>";
+    }
     const aviso = $("aviso-fonte-i27");
     if (aviso) {
-      aviso.hidden = I27.fonte !== "arquivo";
-      aviso.textContent = apiConfigurada()
-        ? "Não foi possível atualizar a lista agora. Mostrando os inscritos confirmados até o momento."
-        : "Mostrando os inscritos confirmados até o momento.";
+      const fallback = I27.fonte === "arquivo";
+      aviso.hidden = !fallback;
+      if (fallback) {
+        aviso.textContent = apiConfigurada()
+          ? "Não foi possível atualizar a lista agora. Mostrando os inscritos confirmados até o momento."
+          : "Mostrando os inscritos confirmados até o momento.";
+      }
     }
     const msg = $("msg-i27");
     if (msg) msg.innerHTML = htmlMsg();
@@ -921,34 +948,44 @@
     renderLista27();
   }
 
+  async function esperarOuFalharApi() {
+    if (!apiConfigurada()) throw new Error("API não configurada");
+    return await precarregarInscritos2027();
+  }
+
+  async function usarFallbackArquivo() {
+    try {
+      I27.entries = await carregarArquivo2027();
+    } catch (err) {
+      console.error(err);
+      I27.entries = [];
+    }
+    I27.fonte = "arquivo";
+  }
+
   async function render2027View() {
-    const dest = $("view-2027");
-    if (!I27.entries) dest.innerHTML = `<p class="status-msg">Carregando inscritos…</p>`;
     await carregarTimes2026();
-    // Lista imediata (cache em memória ou arquivo), depois tenta atualizar pela API.
-    if (!I27.entries) {
-      try {
-        I27.entries = await carregarArquivo2027();
-        I27.fonte = "arquivo";
-      } catch (err) {
-        console.error(err);
-        I27.entries = [];
-        I27.fonte = "arquivo";
-      }
+    if (!dentro2027()) return;
+
+    /* Já temos a lista completa da API (prefetch ou visita anterior): mostra de uma vez. */
+    if (I27.fonte === "api" && Array.isArray(I27.entries)) {
+      render2027();
+      return;
+    }
+
+    /* Primeira visita: casca + “carregando”, nunca o JSON parcial, até a API responder ou estourar o tempo. */
+    I27.fonte = null;
+    render2027();
+    try {
+      const entries = await esperarOuFalharApi();
+      I27.entries = entries;
+      I27.fonte = "api";
+    } catch (err) {
+      console.error(err);
+      await usarFallbackArquivo();
     }
     if (!dentro2027()) return;
-    render2027();
-    if (apiConfigurada()) {
-      try {
-        const entries = await apiGet();
-        I27.entries = entries;
-        I27.fonte = "api";
-      } catch (err) {
-        console.error(err);
-        if (I27.fonte !== "api") I27.fonte = "arquivo";
-      }
-      if (dentro2027() && !I27.editId) renderLista27();
-    }
+    renderLista27();
   }
 
   function aplicar(resp) {
@@ -1180,6 +1217,11 @@
     if (!location.hash) location.replace("#inicio");
     else onHash();
   }
+
+  /* Dispara a API já no carregamento da página, para a aba 2027 abrir com a lista pronta.
+     A lista não é gravada em sessionStorage/localStorage: um cache antigo voltaria a trocar 7 por N. */
+  precarregarInscritos2027();
+  carregarTimes2026();
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciar);
   else iniciar();
