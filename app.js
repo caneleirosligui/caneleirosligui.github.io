@@ -642,501 +642,36 @@
     });
   }
 
-  /* ====== Inscrições 2027 (formulário + modo admin) ====== */
+  /* ====== Temporada 2027 (mensagem estática + lista de inscrições devolvidas) ====== */
 
-  /* URL do Web App do Google Apps Script (trocar após o deploy). */
-  const INSCRICOES_2027_API = "https://script.google.com/macros/s/AKfycbyrFejDaJiwBSu5NWcIWkc-yNlW7z9qxnGwMhOxaPjRLj7IjJXddvjLoA4fDqOjXVxH/exec";
-  const VERSAO_INSCRITOS_2027 = "20261204-2027c";
-  const CHAVE_PIN = "caneleiros2027_admin_pin";
-
-  const I27 = {
-    entries: null,      // lista atual (API ou fallback)
-    fonte: null,        // "api" | "arquivo" | null (carregando)
-    teams: [],          // 35 times de 2026
-    pin: null,          // PIN do admin (somente sessionStorage)
-    editId: null,
-    abrirLogin: false,
-    busy: false,
-    msg: null,          // { tipo: "ok" | "erro" | "info", html }
-    apiPromise: null,   // prefetch da API, iniciado no carregamento da página
-  };
-
-  try { I27.pin = sessionStorage.getItem(CHAVE_PIN) || null; } catch (e) { I27.pin = null; }
-
-  function apiConfigurada() {
-    return /^https:\/\//.test(INSCRICOES_2027_API);
-  }
-
-  function normTxt(s) {
-    return String(s == null ? "" : s)
-      .toLowerCase()
-      .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-      .replace(/[^a-z0-9]+/g, " ")
-      .replace(/\s+/g, " ")
-      .trim();
-  }
-  function semEsp(s) { return normTxt(s).replace(/ /g, ""); }
-
-  function lev(a, b) {
-    const m = a.length, n = b.length;
-    if (!m) return n;
-    if (!n) return m;
-    let prev = Array.from({ length: n + 1 }, (_, j) => j);
-    for (let i = 1; i <= m; i++) {
-      const cur = [i];
-      for (let j = 1; j <= n; j++) {
-        cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
-      }
-      prev = cur;
-    }
-    return prev[n];
-  }
-
-  /* Mesma regra do Apps Script: nome exato > sem espaços > parcial único > aproximado > dono único. */
-  function acharTime2026(nomeTime, nomePessoa, teams) {
-    const q = normTxt(nomeTime), qs = semEsp(nomeTime);
-    if (q) {
-      let t = teams.find((x) => normTxt(x.nome) === q) || teams.find((x) => semEsp(x.nome) === qs);
-      if (t) return { time: t, metodo: "nome" };
-      if (qs.length >= 5) {
-        const subs = teams.filter((x) => {
-          const ns = semEsp(x.nome);
-          return ns.includes(qs) || (ns.length >= 5 && qs.includes(ns));
-        });
-        if (subs.length === 1) return { time: subs[0], metodo: "parcial" };
-        const cand = teams
-          .map((x) => { const ns = semEsp(x.nome); return { t: x, sim: 1 - lev(qs, ns) / Math.max(qs.length, ns.length) }; })
-          .filter((c) => c.sim >= 0.8)
-          .sort((a, b) => b.sim - a.sim);
-        if (cand.length === 1 || (cand.length > 1 && cand[0].sim - cand[1].sim >= 0.1)) {
-          return { time: cand[0].t, metodo: "aproximado" };
-        }
-      }
-    }
-    const p = normTxt(nomePessoa);
-    if (p) {
-      const donos = teams.filter((x) => normTxt(x.dono) === p);
-      if (donos.length === 1) return { time: donos[0], metodo: "dono" };
-    }
-    return null;
-  }
-
-  async function carregarTimes2026() {
-    if (I27.teams.length) return I27.teams;
-    try {
-      const resp = await fetch("data/teams.json?v=" + VERSAO_INSCRITOS_2027);
-      if (!resp.ok) throw new Error("HTTP " + resp.status);
-      const j = await resp.json();
-      I27.teams = (j.teams || []).slice().sort((a, b) => a.nome.localeCompare(b.nome, "pt-BR"));
-    } catch (err) {
-      console.error(err);
-    }
-    return I27.teams;
-  }
-
-  async function carregarArquivo2027() {
-    const resp = await fetch("data/inscritos_2027.json?v=" + VERSAO_INSCRITOS_2027, { cache: "no-cache" });
-    if (!resp.ok) throw new Error("HTTP " + resp.status);
-    const j = await resp.json();
-    return (j.inscritos || []).map((t) => ({
-      id: t.id || (t.time_id != null ? "seed-" + t.time_id : ""),
-      nome_pessoa: t.dono || "",
-      nome_time: t.nome,
-      time_id: t.time_id || null,
-      escudo: t.escudo || "",
-      encontrado_2026: t.encontrado_2026 !== false,
-      precisa_revisao: !!t.precisa_revisao,
-      pago: Object.prototype.hasOwnProperty.call(t, "pago") ? !!t.pago : true,
-    }));
-  }
-
-  function precarregarInscritos2027() {
-    if (!apiConfigurada()) return null;
-    if (I27.apiPromise) return I27.apiPromise;
-    I27.apiPromise = apiGet().then((entries) => {
-      I27.entries = entries;
-      I27.fonte = "api";
-      return entries;
-    }).catch((err) => {
-      I27.apiPromise = null;
-      throw err;
-    });
-    return I27.apiPromise;
-  }
-
-  async function apiGet() {
-    const ctl = new AbortController();
-    const tm = setTimeout(() => ctl.abort(), 8000);
-    try {
-      const resp = await fetch(INSCRICOES_2027_API + (INSCRICOES_2027_API.includes("?") ? "&" : "?") + "t=" + Date.now(), { signal: ctl.signal });
-      if (!resp.ok) throw new Error("HTTP " + resp.status);
-      const j = await resp.json();
-      if (!j || !j.ok || !Array.isArray(j.entries)) throw new Error("Resposta inesperada");
-      return j.entries;
-    } finally {
-      clearTimeout(tm);
-    }
-  }
-
-  /* POST como text/plain evita preflight CORS no GitHub Pages. */
-  async function apiPost(payload) {
-    const ctl = new AbortController();
-    const tm = setTimeout(() => ctl.abort(), 20000);
-    try {
-      const resp = await fetch(INSCRICOES_2027_API, {
-        method: "POST",
-        headers: { "Content-Type": "text/plain;charset=utf-8" },
-        body: JSON.stringify(payload),
-        signal: ctl.signal,
-      });
-      if (!resp.ok) throw new Error("HTTP " + resp.status);
-      return await resp.json();
-    } finally {
-      clearTimeout(tm);
-    }
-  }
-
-  function setPin(pin) {
-    I27.pin = pin || null;
-    try {
-      if (pin) sessionStorage.setItem(CHAVE_PIN, pin);
-      else sessionStorage.removeItem(CHAVE_PIN);
-    } catch (e) { /* sessionStorage indisponível: vale só até recarregar */ }
-  }
-
-  function dentro2027() { return parseHash().view === "2027"; }
-
-  function formEscudo(t) {
-    return escudo(t.escudo, t.nome_time);
-  }
-
-  function htmlItem(t, i) {
-    const admin = !!I27.pin;
-    const status = t.pago
-      ? `<span class="badge-i27 pago">Pago</span>`
-      : `<span class="badge-i27 aguardando">Aguardando pagamento</span>`;
-    const rev = t.precisa_revisao ? `<span class="badge-i27 revisao">Em revisão</span>` : "";
-    let acoes = "";
-    if (admin) {
-      acoes = `<div class="acoes-i27">
-        <button type="button" class="btn-i27 ${t.pago ? "sec" : "prim"}" data-i27="pago" data-id="${esc(t.id)}">${t.pago ? "Desmarcar pago" : "Marcar pago"}</button>
-        <button type="button" class="btn-i27 sec" data-i27="editar" data-id="${esc(t.id)}">Editar</button>
-        <button type="button" class="btn-i27 perigo" data-i27="remover" data-id="${esc(t.id)}">Remover</button>
-      </div>`;
-    }
-    const editor = admin && I27.editId === t.id ? htmlEditor(t) : "";
-    return `<li data-id="${esc(t.id)}">
-      <span class="pos">${i + 1}</span>
-      ${formEscudo(t)}
-      <span class="info-i27">
-        <span class="time-nome">${esc(t.nome_time)}</span>
-        <span class="time-dono"><br>${esc(t.nome_pessoa)}</span>
-        <span class="badges-i27">${status}${rev}</span>
-      </span>
-      ${acoes}${editor}
-    </li>`;
-  }
-
-  function htmlEditor(t) {
-    const opts = [`<option value="">— Sem vínculo (time novo) —</option>`]
-      .concat(I27.teams.map((x) => `<option value="${esc(x.time_id)}"${Number(t.time_id) === x.time_id ? " selected" : ""}>${esc(x.nome)} (${esc(x.dono)})</option>`))
-      .join("");
-    return `<form class="editor-i27" data-i27-form="editar" data-id="${esc(t.id)}" autocomplete="off">
-      <label>Nome da pessoa<input name="nome_pessoa" maxlength="60" required value="${esc(t.nome_pessoa)}"></label>
-      <label>Nome do time<input name="nome_time" maxlength="60" required value="${esc(t.nome_time)}"></label>
-      <label>Vincular a um time de 2026<select name="time_id">${opts}</select></label>
-      <label class="check-i27"><input type="checkbox" name="revisao"${t.precisa_revisao ? " checked" : ""}> Precisa de revisão</label>
-      <div class="acoes-i27">
-        <button type="submit" class="btn-i27 prim">Salvar</button>
-        <button type="button" class="btn-i27 sec" data-i27="cancelar-edicao">Cancelar</button>
-      </div>
-    </form>`;
-  }
-
-  function htmlMsg() {
-    if (!I27.msg) return "";
-    return `<p class="msg-i27 ${esc(I27.msg.tipo)}" role="status">${I27.msg.html}</p>`;
-  }
-
-  function htmlAdmin() {
-    if (I27.pin) {
-      return `<div class="admin-i27 ativo">
-        <span>🔒 Modo admin ativo</span>
-        <button type="button" class="btn-i27 sec" data-i27="sair">Sair do admin</button>
-      </div>`;
-    }
-    if (I27.abrirLogin) {
-      return `<form class="admin-i27 login" data-i27-form="login" autocomplete="off">
-        <label>Senha de admin
-          <input type="password" name="pin" inputmode="text" autocomplete="current-password" required autofocus>
-        </label>
-        <div class="acoes-i27">
-          <button type="submit" class="btn-i27 prim">Entrar</button>
-          <button type="button" class="btn-i27 sec" data-i27="fechar-login">Cancelar</button>
-        </div>
-      </form>`;
-    }
-    return `<div class="admin-i27"><button type="button" class="btn-admin-i27" data-i27="abrir-login">🔒 Admin</button></div>`;
-  }
-
-  function renderLista27() {
-    const dest = $("lista-i27");
-    if (!dest) return;
-    const carregando = I27.fonte == null;
-    const lista = I27.entries || [];
-    const n = lista.length;
-    const pagos = lista.filter((t) => t.pago).length;
-    const cont = $("contador-i27");
-    if (cont) {
-      cont.textContent = carregando
-        ? "…"
-        : `${n} ${n === 1 ? "inscrito" : "inscritos"} · ${pagos} ${pagos === 1 ? "pago" : "pagos"}`;
-    }
-    if (carregando) {
-      dest.innerHTML = `<div class="carregando-i27" role="status"><span class="spinner-i27" aria-hidden="true"></span> Carregando inscritos…</div>`;
-    } else {
-      dest.innerHTML = n
-        ? `<ol class="lista-inscritos lista-i27">${lista.map(htmlItem).join("")}</ol>`
-        : "<p>Ainda não há inscritos.</p>";
-    }
-    const aviso = $("aviso-fonte-i27");
-    if (aviso) {
-      const fallback = I27.fonte === "arquivo";
-      aviso.hidden = !fallback;
-      if (fallback) {
-        aviso.textContent = apiConfigurada()
-          ? "Não foi possível atualizar a lista agora. Mostrando os inscritos confirmados até o momento."
-          : "Mostrando os inscritos confirmados até o momento.";
-      }
-    }
-    const msg = $("msg-i27");
-    if (msg) msg.innerHTML = htmlMsg();
-    const admin = $("admin-i27");
-    if (admin) admin.innerHTML = htmlAdmin();
-    const pin = admin && admin.querySelector("input[name=pin]");
-    if (pin) pin.focus();
-  }
+  /* Lista fixa: times que haviam pago a inscrição de 2027 e tiveram o valor devolvido. */
+  const DEVOLVIDOS_2027 = [
+    { nome: "MauroGalodoido", dono: "Mauro", escudo: "https://s2-cartola.glbimg.com/ukII-x1blJp0gB8m3yC__-ipqHE=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/f3/19/17/005cf60c98-25bf-4493-b95a-9556b1ecfaf320260116181917" },
+    { nome: "Bom Vasco F.C.", dono: "Marcelo B Jagger", escudo: "https://s2-cartola.glbimg.com/yTL1FH77NEaPkupBzP3KfBfA8e8=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/ee/34/51/0026a84bab-6369-44d2-8875-c3798132cfee20260113133451" },
+    { nome: "FOX AVENGERS", dono: "Flávio Abreu", escudo: "https://s2-cartola.glbimg.com/-Wj-bLhm62utA4OT1x-VnJYSJHg=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/59/06/28/005d3b3a48-adfa-40f9-99aa-b8b068c94b5920260113200628" },
+    { nome: "MarkPlay FC", dono: "Marquinhos", escudo: "https://s2-cartola.glbimg.com/wmOGOb5Q5I7KxE2ZrYkQRX7kwxM=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/54/22/35/009cbf33b8-2b22-4544-9c25-50c73a57345420260122132235" },
+    { nome: "Hysterical Dog", dono: "Renato", escudo: "https://s2-cartola.glbimg.com/_ffgFO0zA_iQOMn1pV9l8HsGBgs=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_svg_163/escudo/f9/17/25/005a9b1e7c-b7f1-4ce7-96a9-52d96c3112f920200721191725" },
+    { nome: "Rangel Madrid CF", dono: "Fábio Rangel", escudo: "https://s2-cartola.glbimg.com/2HFvF_mZfHE4uQF2dRIRtzdpdtI=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/66/38/10/00154ee3d9-f196-4ab4-9209-8a36d741cb6620260114073810" },
+    { nome: "FLASTAR FC", dono: "Amauri", escudo: "https://s2-cartola.glbimg.com/g2MztGrMsh4OyjgDM8eZ85NJ19k=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/de/22/02/00aaf1bb21-6c66-465b-ba30-964f0603e3de20260113172202" },
+    { nome: "Big Head Mengão", dono: "Flavio Henrique", escudo: "https://s2-cartola.glbimg.com/3UuqoLB8Pofp-JCFAaDAkB6j3rY=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/c4/28/51/008f0fc10b-24bd-4a11-a022-36a1deda3fc420260113212851" }
+  ];
 
   function render2027() {
     const dest = $("view-2027");
-    const pode = apiConfigurada();
+    const itens = DEVOLVIDOS_2027.map((t) => `<li>
+      ${escudo(t.escudo, t.nome)}
+      <span><span class="time-nome">${esc(t.nome)}</span><span class="time-dono"><br>${esc(t.dono)}</span></span>
+    </li>`).join("");
     dest.innerHTML = `
       <section class="card hero-2027">
         <p class="rotulo">Temporada 2027</p>
-        <h2>Vai participar em 2027?</h2>
-        <p class="sub-i27">Preencha seu nome e o nome do time no Cartola para entrar na lista.</p>
-        <form id="form-i27" class="form-i27" autocomplete="off" novalidate>
-          <label for="i27-nome">Seu nome</label>
-          <input id="i27-nome" name="nome_pessoa" type="text" maxlength="60" autocomplete="name" required>
-          <label for="i27-time">Nome do time no Cartola</label>
-          <input id="i27-time" name="nome_time" type="text" maxlength="60" required>
-          <button type="submit" class="btn-inscrever"${pode ? "" : " disabled"}>Inscrever</button>
-          ${pode ? "" : `<p class="dica-i27">As inscrições online abrem em breve.</p>`}
-        </form>
-        <div id="msg-i27" aria-live="polite">${htmlMsg()}</div>
+        <p class="mensagem-2027">Estamos avaliando uma alternativa de disputa para 2027 após o fim do Cartola FC. Por hora, o bolão do Brasileirão via aplicativo Dacopa é a melhor alternativa.</p>
       </section>
       <section class="card">
-        <div class="topo-lista-i27">
-          <h2>Inscritos</h2>
-          <p class="contador-2027" id="contador-i27"></p>
-        </div>
-        <p class="aviso-i27" id="aviso-fonte-i27" hidden></p>
-        <div id="lista-i27"></div>
+        <p class="nota-devolucao-2027">Os times abaixo haviam pago a inscrição de 2027 e o valor foi devolvido a todos:</p>
+        <ul class="lista-inscritos lista-devolvidos-2027">${itens}</ul>
       </section>
-      <div id="admin-i27"></div>
       <p class="voltar-wrap"><a href="#inicio" class="voltar-2026">Voltar para 2026</a></p>`;
-    renderLista27();
-  }
-
-  async function esperarOuFalharApi() {
-    if (!apiConfigurada()) throw new Error("API não configurada");
-    return await precarregarInscritos2027();
-  }
-
-  async function usarFallbackArquivo() {
-    try {
-      I27.entries = await carregarArquivo2027();
-    } catch (err) {
-      console.error(err);
-      I27.entries = [];
-    }
-    I27.fonte = "arquivo";
-  }
-
-  async function render2027View() {
-    await carregarTimes2026();
-    if (!dentro2027()) return;
-
-    /* Já temos a lista completa da API (prefetch ou visita anterior): mostra de uma vez. */
-    if (I27.fonte === "api" && Array.isArray(I27.entries)) {
-      render2027();
-      return;
-    }
-
-    /* Primeira visita: casca + “carregando”, nunca o JSON parcial, até a API responder ou estourar o tempo. */
-    I27.fonte = null;
-    render2027();
-    try {
-      const entries = await esperarOuFalharApi();
-      I27.entries = entries;
-      I27.fonte = "api";
-    } catch (err) {
-      console.error(err);
-      await usarFallbackArquivo();
-    }
-    if (!dentro2027()) return;
-    renderLista27();
-  }
-
-  function aplicar(resp) {
-    if (resp && Array.isArray(resp.entries)) {
-      I27.entries = resp.entries;
-      I27.fonte = "api";
-    }
-  }
-
-  function sairAdmin(msg) {
-    setPin(null);
-    I27.editId = null;
-    I27.abrirLogin = false;
-    I27.msg = msg || null;
-  }
-
-  async function acaoAdmin(payload, okMsg) {
-    if (I27.busy) return;
-    I27.busy = true;
-    try {
-      const r = await apiPost(Object.assign({ pin: I27.pin }, payload));
-      if (!r.ok) {
-        if (/PIN/i.test(r.error || "")) sairAdmin({ tipo: "erro", html: "Sessão de admin expirada. Entre novamente." });
-        else I27.msg = { tipo: "erro", html: esc(r.error || "Não foi possível concluir.") };
-      } else {
-        aplicar(r);
-        I27.editId = null;
-        I27.msg = okMsg ? { tipo: "ok", html: esc(okMsg) } : null;
-      }
-    } catch (err) {
-      console.error(err);
-      I27.msg = { tipo: "erro", html: "Sem conexão com o servidor. Tente novamente." };
-    } finally {
-      I27.busy = false;
-    }
-    renderLista27();
-  }
-
-  async function enviarInscricao(form) {
-    if (I27.busy) return;
-    const nome = form.nome_pessoa.value.trim();
-    const timeNome = form.nome_time.value.trim();
-    if (!nome || !timeNome) {
-      I27.msg = { tipo: "erro", html: "Preencha seu nome e o nome do time." };
-      $("msg-i27").innerHTML = htmlMsg();
-      return;
-    }
-    const btn = form.querySelector(".btn-inscrever");
-    I27.busy = true;
-    btn.disabled = true;
-    btn.textContent = "Enviando…";
-    const achado = acharTime2026(timeNome, nome, I27.teams);
-    const payload = { action: "register", nome_pessoa: nome, nome_time: timeNome };
-    if (achado) payload.time_id = achado.time.time_id;
-    try {
-      const r = await apiPost(payload);
-      if (r.ok && r.entry) {
-        aplicar(r);
-        const e = r.entry;
-        if (e.encontrado_2026 && !e.precisa_revisao) {
-          I27.msg = { tipo: "ok", html: `Inscrição recebida! Encontramos seu time: <strong>${esc(e.nome_time)}</strong>. Falta confirmar o pagamento.` };
-        } else if (e.encontrado_2026) {
-          I27.msg = { tipo: "ok", html: `Inscrição recebida! Vinculamos você ao time <strong>${esc(e.nome_time)}</strong> de 2026 e o administrador vai confirmar. Falta confirmar o pagamento.` };
-        } else {
-          I27.msg = { tipo: "ok", html: `Inscrição recebida! Não achamos esse time entre os de 2026, então cadastramos como você digitou (<strong>${esc(e.nome_time)}</strong>) e o administrador vai revisar. Falta confirmar o pagamento.` };
-        }
-        form.reset();
-      } else if (r.duplicate) {
-        aplicar(r);
-        I27.msg = { tipo: "info", html: esc(r.error || "Esse time já está na lista.") };
-      } else {
-        I27.msg = { tipo: "erro", html: esc(r.error || "Não foi possível enviar. Tente novamente.") };
-      }
-    } catch (err) {
-      console.error(err);
-      I27.msg = { tipo: "erro", html: "Não foi possível enviar agora. Verifique a conexão e tente novamente." };
-    } finally {
-      I27.busy = false;
-      btn.disabled = false;
-      btn.textContent = "Inscrever";
-    }
-    renderLista27();
-  }
-
-  async function entrarAdmin(form) {
-    if (I27.busy) return;
-    const pin = form.pin.value;
-    if (!pin) return;
-    I27.busy = true;
-    const btn = form.querySelector("button[type=submit]");
-    btn.disabled = true;
-    try {
-      const r = await apiPost({ action: "verify_pin", pin });
-      if (r.ok) {
-        setPin(pin);
-        I27.abrirLogin = false;
-        I27.msg = null;
-      } else {
-        I27.msg = { tipo: "erro", html: esc(r.error || "PIN inválido") };
-      }
-    } catch (err) {
-      console.error(err);
-      I27.msg = { tipo: "erro", html: "Sem conexão com o servidor. Tente novamente." };
-    } finally {
-      I27.busy = false;
-    }
-    renderLista27();
-  }
-
-  function salvarEdicao(form) {
-    const id = form.dataset.id;
-    const tid = form.time_id.value;
-    const oficial = tid ? I27.teams.find((x) => String(x.time_id) === tid) : null;
-    const atual = (I27.entries || []).find((x) => x.id === id) || {};
-    const payload = {
-      action: "update_entry",
-      id,
-      nome_pessoa: form.nome_pessoa.value.trim(),
-      nome_time: form.nome_time.value.trim(),
-      time_id: oficial ? oficial.time_id : null,
-      precisa_revisao: form.revisao.checked,
-    };
-    payload.escudo = oficial ? oficial.escudo : (tid ? atual.escudo : "");
-    acaoAdmin(payload, "Inscrição atualizada.");
-  }
-
-  function iniciar2027() {
-    const dest = $("view-2027");
-    dest.addEventListener("submit", (ev) => {
-      const f = ev.target;
-      if (f.id === "form-i27") { ev.preventDefault(); enviarInscricao(f); return; }
-      const tipo = f.dataset && f.dataset.i27Form;
-      if (tipo === "login") { ev.preventDefault(); entrarAdmin(f); }
-      if (tipo === "editar") { ev.preventDefault(); salvarEdicao(f); }
-    });
-    dest.addEventListener("click", (ev) => {
-      const b = ev.target.closest("[data-i27]");
-      if (!b) return;
-      const acao = b.dataset.i27;
-      const id = b.dataset.id;
-      const e = (I27.entries || []).find((x) => x.id === id);
-      if (acao === "abrir-login") { I27.abrirLogin = true; I27.msg = null; renderLista27(); }
-      else if (acao === "fechar-login") { I27.abrirLogin = false; I27.msg = null; renderLista27(); }
-      else if (acao === "sair") { sairAdmin({ tipo: "info", html: "Você saiu do modo admin." }); renderLista27(); }
-      else if (acao === "editar") { I27.editId = id; renderLista27(); }
-      else if (acao === "cancelar-edicao") { I27.editId = null; renderLista27(); }
-      else if (acao === "pago" && e) acaoAdmin({ action: "toggle_paid", id, pago: !e.pago }, e.pago ? "Pagamento desmarcado." : "Marcado como pago.");
-      else if (acao === "remover" && e) {
-        if (window.confirm(`Remover "${e.nome_time}" (${e.nome_pessoa}) da lista?`)) acaoAdmin({ action: "delete_entry", id }, "Inscrição removida.");
-      }
-    });
   }
 
   function mostrar(rota) {
@@ -1147,8 +682,8 @@
     $("view-parciais").hidden = rota.view !== "parciais";
     $("view-2027").hidden = rota.view !== "2027";
     if (rota.view === "2027") {
-      $("meta-linha").textContent = "Inscrições da temporada 2027";
-      render2027View();
+      $("meta-linha").textContent = "Temporada 2027";
+      render2027();
     } else {
       if (ESTADO.dados) renderMeta(ESTADO.dados);
       if (rota.view === "inicio") renderInicio(ESTADO.dados);
@@ -1195,7 +730,6 @@
 
   async function iniciar() {
     ligarNav();
-    iniciar2027();
     try {
       const resp = await fetch("data/site.json", { cache: "no-cache" });
       if (!resp.ok) throw new Error("HTTP " + resp.status);
@@ -1217,11 +751,6 @@
     if (!location.hash) location.replace("#inicio");
     else onHash();
   }
-
-  /* Dispara a API já no carregamento da página, para a aba 2027 abrir com a lista pronta.
-     A lista não é gravada em sessionStorage/localStorage: um cache antigo voltaria a trocar 7 por N. */
-  precarregarInscritos2027();
-  carregarTimes2026();
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciar);
   else iniciar();
