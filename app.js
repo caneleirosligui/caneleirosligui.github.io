@@ -642,36 +642,100 @@
     });
   }
 
-  /* ====== Temporada 2027 (mensagem estática + lista de inscrições devolvidas) ====== */
+  /* ====== Temporada 2027 (liga teste no Catimba) ====== */
 
-  /* Lista fixa: times que haviam pago a inscrição de 2027 e tiveram o valor devolvido. */
-  const DEVOLVIDOS_2027 = [
-    { nome: "MauroGalodoido", dono: "Mauro", escudo: "https://s2-cartola.glbimg.com/ukII-x1blJp0gB8m3yC__-ipqHE=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/f3/19/17/005cf60c98-25bf-4493-b95a-9556b1ecfaf320260116181917" },
-    { nome: "Bom Vasco F.C.", dono: "Marcelo B Jagger", escudo: "https://s2-cartola.glbimg.com/yTL1FH77NEaPkupBzP3KfBfA8e8=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/ee/34/51/0026a84bab-6369-44d2-8875-c3798132cfee20260113133451" },
-    { nome: "FOX AVENGERS", dono: "Flávio Abreu", escudo: "https://s2-cartola.glbimg.com/-Wj-bLhm62utA4OT1x-VnJYSJHg=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/59/06/28/005d3b3a48-adfa-40f9-99aa-b8b068c94b5920260113200628" },
-    { nome: "MarkPlay FC", dono: "Marquinhos", escudo: "https://s2-cartola.glbimg.com/wmOGOb5Q5I7KxE2ZrYkQRX7kwxM=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/54/22/35/009cbf33b8-2b22-4544-9c25-50c73a57345420260122132235" },
-    { nome: "Hysterical Dog", dono: "Renato", escudo: "https://s2-cartola.glbimg.com/_ffgFO0zA_iQOMn1pV9l8HsGBgs=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_svg_163/escudo/f9/17/25/005a9b1e7c-b7f1-4ce7-96a9-52d96c3112f920200721191725" },
-    { nome: "Rangel Madrid CF", dono: "Fábio Rangel", escudo: "https://s2-cartola.glbimg.com/2HFvF_mZfHE4uQF2dRIRtzdpdtI=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/66/38/10/00154ee3d9-f196-4ab4-9209-8a36d741cb6620260114073810" },
-    { nome: "FLASTAR FC", dono: "Amauri", escudo: "https://s2-cartola.glbimg.com/g2MztGrMsh4OyjgDM8eZ85NJ19k=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/de/22/02/00aaf1bb21-6c66-465b-ba30-964f0603e3de20260113172202" },
-    { nome: "Big Head Mengão", dono: "Flavio Henrique", escudo: "https://s2-cartola.glbimg.com/3UuqoLB8Pofp-JCFAaDAkB6j3rY=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_assets_2/escudo/c4/28/51/008f0fc10b-24bd-4a11-a022-36a1deda3fc420260113212851" }
-  ];
+  /* Liga teste "CANALEIROS LIGUI" no Catimba (La Liga, mensal, rodadas 18 a 22). */
+  const CATIMBA_2027 = {
+    rankingUrl: "https://dados.catimba.com.br/ranking/5d413e4396a8f7529b392f73ecb0643fefbd5bf4/873e26f9-210d-45ab-84d8-4993b79c8fa6.json",
+    conviteUrl: "https://catimbascores.com.br/fantasy/home?liga=regularidade&convite=GAHDVXX5",
+  };
+
+  /* Lista de reserva, usada enquanto a consulta ao Catimba não responde ou se ela falhar. */
+  const CATIMBA_2027_FALLBACK = {
+    total: 3,
+    atualizadoEm: "2026-12-20T17:25:54Z",
+    times: [
+      { timeId: "19afaaf9-0d92-4376-817c-97d65010bbdd", nome: "Fox Avengers", escudoUrl: "https://img.catimba.com.br/escudos/montados/16b5a24468c75161952adb6b158d3ae5d6b47ece.png" },
+      { timeId: "cfdca1d6-ee8f-4d38-8f45-745990ef301d", nome: "Big Head Mengão", escudoUrl: "https://img.catimba.com.br/escudos/montados/155490f3ef7a8db7dad0690a0ed519445efd2ac4.png" },
+      { timeId: "29225571-2c29-4254-a39d-c74dc26f8345", nome: "MarkPlay FC", escudoUrl: "https://img.catimba.com.br/escudos/montados/dd30b0285d65f933a72d101b612c0b7bd2ea1e2e.png" }
+    ]
+  };
+
+  const CATIMBA_ESTADO = { dados: null, aoVivo: false, falhou: false, carregando: false };
+
+  function escudoCatimba(url) {
+    return typeof url === "string" && url.startsWith("https://img.catimba.com.br/") ? url : "";
+  }
+
+  function listaCatimbaHtml() {
+    const d = CATIMBA_ESTADO.dados || CATIMBA_2027_FALLBACK;
+    const times = Array.isArray(d.times) ? d.times : [];
+    const total = Number.isFinite(Number(d.total)) ? Number(d.total) : times.length;
+    const itens = times.map((t) => `<li>
+      ${escudo(escudoCatimba(t.escudoUrl), t.nome)}
+      <span><span class="time-nome">${esc(t.nome)}</span></span>
+    </li>`).join("");
+    let status;
+    if (CATIMBA_ESTADO.aoVivo) {
+      const q = fmtQuando(d.atualizadoEm);
+      status = q ? `Atualizado no Catimba em ${esc(q)} (horário de Brasília).` : "Dados lidos do Catimba.";
+    } else if (CATIMBA_ESTADO.falhou) {
+      status = "Não foi possível consultar o Catimba agora. Mostrando a última lista salva.";
+    } else {
+      status = "Consultando o Catimba…";
+    }
+    return `
+      <p class="total-catimba-2027"><strong>${total}</strong> ${total === 1 ? "time inscrito" : "times inscritos"}</p>
+      ${times.length ? `<ul class="lista-inscritos lista-catimba-2027">${itens}</ul>` : `<p class="nota-devolucao-2027">Nenhum time inscrito ainda.</p>`}
+      <p class="status-catimba-2027" aria-live="polite">${status}</p>`;
+  }
+
+  function atualizarListaCatimba() {
+    const el = $("lista-catimba-2027");
+    if (el) el.innerHTML = listaCatimbaHtml();
+  }
+
+  async function carregarCatimba2027() {
+    if (CATIMBA_ESTADO.carregando) return;
+    CATIMBA_ESTADO.carregando = true;
+    try {
+      const url = CATIMBA_2027.rankingUrl + "?t=" + Date.now();
+      const resp = await fetch(url, { cache: "no-store" });
+      if (!resp.ok) throw new Error("HTTP " + resp.status);
+      const d = await resp.json();
+      if (!d || !Array.isArray(d.times)) throw new Error("formato inesperado");
+      CATIMBA_ESTADO.dados = d;
+      CATIMBA_ESTADO.aoVivo = true;
+      CATIMBA_ESTADO.falhou = false;
+    } catch (err) {
+      CATIMBA_ESTADO.falhou = !CATIMBA_ESTADO.aoVivo;
+      console.error(err);
+    } finally {
+      CATIMBA_ESTADO.carregando = false;
+    }
+    if (parseHash().view === "2027") atualizarListaCatimba();
+  }
 
   function render2027() {
     const dest = $("view-2027");
-    const itens = DEVOLVIDOS_2027.map((t) => `<li>
-      ${escudo(t.escudo, t.nome)}
-      <span><span class="time-nome">${esc(t.nome)}</span><span class="time-dono"><br>${esc(t.dono)}</span></span>
-    </li>`).join("");
     dest.innerHTML = `
       <section class="card hero-2027">
-        <p class="rotulo">Temporada 2027</p>
-        <p class="mensagem-2027">Estamos avaliando uma alternativa de disputa para 2027 após o fim do Cartola FC. Por hora, o bolão do Brasileirão via aplicativo Dacopa é a melhor alternativa.</p>
+        <p class="rotulo">Temporada 2027 · Teste</p>
+        <h2 class="titulo-catimba-2027">Caneleiros Ligui no Catimba</h2>
+        <p class="mensagem-2027">Liga teste do mês de janeiro da La Liga, no Catimba.</p>
+        <ul class="detalhes-catimba-2027">
+          <li>Liga mensal e fechada, formato clássico</li>
+          <li>Rodadas 18 a 22 da La Liga</li>
+          <li>Inscrições até 02/01/2027 às 09h59 (horário de Brasília)</li>
+        </ul>
+        <p class="link-catimba-2027"><a href="${esc(CATIMBA_2027.conviteUrl)}" target="_blank" rel="noopener noreferrer">Ver a liga no Catimba</a></p>
       </section>
       <section class="card">
-        <p class="nota-devolucao-2027">Os times abaixo haviam pago a inscrição de 2027 e o valor foi devolvido a todos:</p>
-        <ul class="lista-inscritos lista-devolvidos-2027">${itens}</ul>
+        <h2>Times inscritos</h2>
+        <div id="lista-catimba-2027">${listaCatimbaHtml()}</div>
       </section>
       <p class="voltar-wrap"><a href="#inicio" class="voltar-2026">Voltar para 2026</a></p>`;
+    carregarCatimba2027();
   }
 
   function mostrar(rota) {

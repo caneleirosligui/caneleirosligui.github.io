@@ -724,3 +724,34 @@ h3 {
   font-size: 0.92rem;
 }
 .lista-devolvidos-2027 li { grid-template-columns: 2.1rem 1fr; }
+
+/* Liga teste do Catimba na temporada 2027 */
+.titulo-catimba-2027 {
+  margin: 0 0 0.35rem;
+  color: var(--gold);
+}
+.detalhes-catimba-2027 {
+  margin: 0.55rem 0 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.link-catimba-2027 {
+  margin: 0.7rem 0 0;
+  font-size: 0.9rem;
+}
+.link-catimba-2027 a {
+  color: var(--gold);
+  font-weight: 700;
+}
+.total-catimba-2027 {
+  margin: 0 0 0.5rem;
+  font-size: 0.95rem;
+}
+.lista-catimba-2027 li { grid-template-columns: 2.1rem 1fr; }
+.status-catimba-2027 {
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
